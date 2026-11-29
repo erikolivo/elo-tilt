@@ -1,7 +1,7 @@
 {
-  "generado": "2026-11-29T13:53:51.212393Z",
+  "generado": "2026-11-29T19:52:44.126742Z",
   "fecha_consulta": "2026-11-29",
-  "total": 143,
+  "total": 144,
   "predicciones": [
     {
       "fixture_id": "401877541",
@@ -10033,7 +10033,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 9.8,
+        "overperformance": 9.3,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -10163,7 +10163,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 5.1,
+        "overperformance": 4.9,
         "vol": 0.06
       },
       "prediccion": {
@@ -10363,13 +10363,13 @@
       "fecha": "2026-11-29T15:00:00-05:00",
       "fecha_display": "2026-11-29",
       "hora": "15:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
+      "liga": "arg.3",
+      "liga_pais": "Argentina",
+      "liga_slug": "arg.3",
       "equipo_local": {
         "id": "10152",
         "nombre": "Armenio",
-        "pais": "",
+        "pais": "Argentina",
         "rating": 1641.09,
         "rd": 108.36,
         "partidos_jugados": 16,
@@ -10407,7 +10407,7 @@
       "equipo_visitante": {
         "id": "2635",
         "nombre": "Arsenal Sarandi",
-        "pais": "",
+        "pais": "Argentina",
         "rating": 1678.51,
         "rd": 104.69,
         "partidos_jugados": 16,
@@ -11413,7 +11413,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 6.1,
+        "overperformance": 6.2,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -11881,7 +11881,7 @@
         "nombre": "Vermont",
         "pais": "EE.UU.",
         "rating": 1667.48,
-        "rd": 149.2825185046068,
+        "rd": 149.6459147917104,
         "partidos_jugados": 10,
         "pj_reales": 10,
         "form_score": 51.2,
@@ -11911,7 +11911,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 5.5,
+        "overperformance": 5.6,
         "vol": 0.06
       },
       "prediccion": {
@@ -12518,7 +12518,7 @@
         "nombre": "U Concepción",
         "pais": "Chile",
         "rating": 1282.45,
-        "rd": 163.47454389253286,
+        "rd": 163.80648102590314,
         "partidos_jugados": 9,
         "pj_reales": 9,
         "form_score": 15.8,
@@ -12834,6 +12834,86 @@
       },
       "diff_elo": 58.4,
       "confianza": 29.2
+    },
+    {
+      "fixture_id": "401937450",
+      "fecha": "2026-11-29T21:00:00-05:00",
+      "fecha_display": "2026-11-29",
+      "hora": "21:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "6915",
+        "nombre": "Montedio Yam",
+        "pais": "",
+        "rating": 1458.38,
+        "rd": 108.01,
+        "partidos_jugados": 17,
+        "pj_reales": 17,
+        "form_score": 50.0,
+        "form_local": 50.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "N/A",
+          "cantidad": 0
+        },
+        "ultimos5": {
+          "texto": "N/A",
+          "resultados": []
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 0.0,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "6918",
+        "nombre": "Vegalta Sendai",
+        "pais": "",
+        "rating": 1500.0,
+        "rd": 350.0,
+        "partidos_jugados": 0,
+        "pj_reales": 0,
+        "form_score": 50.0,
+        "form_local": 50.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "N/A",
+          "cantidad": 0
+        },
+        "ultimos5": {
+          "texto": "N/A",
+          "resultados": []
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 0.0,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.0,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 50.1,
+        "prob_empate": 22.2,
+        "prob_visitante": 27.7
+      },
+      "diff_elo": -41.6,
+      "confianza": 20.8
     },
     {
       "fixture_id": "401932618",
