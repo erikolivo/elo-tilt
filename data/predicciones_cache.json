@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-29T11:26:37.496812Z",
+  "generado": "2026-11-29T13:53:51.212393Z",
   "fecha_consulta": "2026-11-29",
   "total": 143,
   "predicciones": [
@@ -2162,98 +2162,6 @@
       "confianza": 100.0
     },
     {
-      "fixture_id": "401882787",
-      "fecha": "2026-11-29T08:00:00-05:00",
-      "fecha_display": "2026-11-29",
-      "hora": "08:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "94",
-        "nombre": "Valencia",
-        "pais": "",
-        "rating": 1475.6,
-        "rd": 113.23,
-        "partidos_jugados": 15,
-        "pj_reales": 15,
-        "form_score": 76.7,
-        "form_local": 7.6,
-        "form_visitante": 89.0,
-        "momentum": "stable",
-        "momentum_diff": 4.1,
-        "streak": {
-          "tipo": "W",
-          "cantidad": 2
-        },
-        "ultimos5": {
-          "texto": "3V 1D 1E",
-          "resultados": [
-            "V",
-            "V",
-            "D",
-            "V",
-            "E"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.07,
-          "goles_contra": 1.53,
-          "diferencia": -0.46
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": -4.6,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "97",
-        "nombre": "Osasuna",
-        "pais": "",
-        "rating": 1465.82,
-        "rd": 106.9,
-        "partidos_jugados": 15,
-        "pj_reales": 15,
-        "form_score": 64.3,
-        "form_local": 77.7,
-        "form_visitante": 27.5,
-        "momentum": "stable",
-        "momentum_diff": 1.1,
-        "streak": {
-          "tipo": "W",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "2V 2D 1E",
-          "resultados": [
-            "V",
-            "E",
-            "D",
-            "V",
-            "D"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.47,
-          "goles_contra": 1.6,
-          "diferencia": -0.13
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 8.0,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 54.9,
-        "prob_empate": 22.9,
-        "prob_visitante": 22.2
-      },
-      "diff_elo": 9.8,
-      "confianza": 4.9
-    },
-    {
       "fixture_id": "401934503",
       "fecha": "2026-11-29T08:00:00-05:00",
       "fecha_display": "2026-11-29",
@@ -2389,7 +2297,7 @@
         "nombre": "Rugby",
         "pais": "",
         "rating": 1555.38,
-        "rd": 274.0901982255397,
+        "rd": 274.2883101954005,
         "partidos_jugados": 2,
         "pj_reales": 2,
         "form_score": 100.0,
@@ -2425,6 +2333,98 @@
       },
       "diff_elo": -139.9,
       "confianza": 69.9
+    },
+    {
+      "fixture_id": "401882787",
+      "fecha": "2026-11-29T08:00:00-05:00",
+      "fecha_display": "2026-11-29",
+      "hora": "08:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "94",
+        "nombre": "Valencia",
+        "pais": "",
+        "rating": 1475.6,
+        "rd": 113.23,
+        "partidos_jugados": 15,
+        "pj_reales": 15,
+        "form_score": 76.7,
+        "form_local": 7.6,
+        "form_visitante": 89.0,
+        "momentum": "stable",
+        "momentum_diff": 4.1,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 1D 1E",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "V",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.07,
+          "goles_contra": 1.53,
+          "diferencia": -0.46
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -4.6,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "97",
+        "nombre": "Osasuna",
+        "pais": "",
+        "rating": 1465.82,
+        "rd": 106.9,
+        "partidos_jugados": 15,
+        "pj_reales": 15,
+        "form_score": 64.3,
+        "form_local": 77.7,
+        "form_visitante": 27.5,
+        "momentum": "stable",
+        "momentum_diff": 1.1,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "V",
+            "E",
+            "D",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.47,
+          "goles_contra": 1.6,
+          "diferencia": -0.13
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 8.0,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 54.9,
+        "prob_empate": 22.9,
+        "prob_visitante": 22.2
+      },
+      "diff_elo": 9.8,
+      "confianza": 4.9
     },
     {
       "fixture_id": "401888242",
@@ -3742,7 +3742,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 6.4,
+        "overperformance": 6.1,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -3780,7 +3780,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 2.1,
+        "overperformance": 1.9,
         "vol": 0.06
       },
       "prediccion": {
@@ -5598,7 +5598,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 5.4,
+        "overperformance": 5.5,
         "vol": 0.06
       },
       "prediccion": {
@@ -5690,7 +5690,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 4.8,
+        "overperformance": 5.1,
         "vol": 0.06
       },
       "prediccion": {
@@ -6868,7 +6868,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -6.8,
+        "overperformance": -7.0,
         "vol": 0.06
       },
       "prediccion": {
@@ -7260,7 +7260,7 @@
         "nombre": "Petro de Luanda",
         "pais": "",
         "rating": 1664.45,
-        "rd": 190.42948180028452,
+        "rd": 190.71450034721653,
         "partidos_jugados": 5,
         "pj_reales": 5,
         "form_score": 67.3,
@@ -7298,7 +7298,7 @@
         "nombre": "FC Nouadhibo",
         "pais": "",
         "rating": 1485.71,
-        "rd": 192.51786158808216,
+        "rd": 192.79980227081634,
         "partidos_jugados": 4,
         "pj_reales": 4,
         "form_score": 59.0,
@@ -7327,7 +7327,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -3.6,
+        "overperformance": -3.5,
         "vol": 0.06
       },
       "prediccion": {
@@ -7351,7 +7351,7 @@
         "nombre": "Al Ahly",
         "pais": "",
         "rating": 1638.76,
-        "rd": 238.259350772321,
+        "rd": 238.48722178696664,
         "partidos_jugados": 3,
         "pj_reales": 3,
         "form_score": 50.4,
@@ -7388,7 +7388,7 @@
         "nombre": "CD Primeiro",
         "pais": "",
         "rating": 1789.94,
-        "rd": 214.01473957944492,
+        "rd": 214.26837055173021,
         "partidos_jugados": 4,
         "pj_reales": 4,
         "form_score": 100.0,
@@ -7417,7 +7417,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 16.1,
+        "overperformance": 16.2,
         "vol": 0.06
       },
       "prediccion": {
@@ -7441,7 +7441,7 @@
         "nombre": "Club Sportif",
         "pais": "",
         "rating": 1634.65,
-        "rd": 180.93156703316836,
+        "rd": 181.2315033616226,
         "partidos_jugados": 5,
         "pj_reales": 5,
         "form_score": 78.2,
@@ -7471,7 +7471,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 7.3,
+        "overperformance": 7.4,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -7479,7 +7479,7 @@
         "nombre": "Black Bulls",
         "pais": "",
         "rating": 1619.44,
-        "rd": 204.65291776341203,
+        "rd": 204.91813636355818,
         "partidos_jugados": 4,
         "pj_reales": 4,
         "form_score": 68.9,
@@ -8114,7 +8114,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 2.6,
+        "overperformance": 2.8,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -8152,7 +8152,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -10.5,
+        "overperformance": -10.1,
         "vol": 0.06
       },
       "prediccion": {
@@ -9157,7 +9157,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 5.1,
+        "overperformance": 4.8,
         "vol": 0.06
       },
       "prediccion": {
@@ -9211,7 +9211,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -2.0,
+        "overperformance": -1.8,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -9641,7 +9641,7 @@
         "nombre": "Omdurman",
         "pais": "",
         "rating": 1789.75,
-        "rd": 211.37447585008522,
+        "rd": 211.63127108850003,
         "partidos_jugados": 4,
         "pj_reales": 4,
         "form_score": 100.0,
@@ -9670,7 +9670,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 16.0,
+        "overperformance": 16.1,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -9678,7 +9678,7 @@
         "nombre": "Horoya",
         "pais": "",
         "rating": 1511.64,
-        "rd": 201.84248234772852,
+        "rd": 202.11144269841876,
         "partidos_jugados": 4,
         "pj_reales": 4,
         "form_score": 44.3,
@@ -9707,7 +9707,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 2.8,
+        "overperformance": 2.7,
         "vol": 0.06
       },
       "prediccion": {
@@ -9731,7 +9731,7 @@
         "nombre": "USM Alger",
         "pais": "",
         "rating": 1653.67,
-        "rd": 235.52794787550775,
+        "rd": 235.75845892706758,
         "partidos_jugados": 2,
         "pj_reales": 2,
         "form_score": 81.1,
@@ -9766,7 +9766,7 @@
         "nombre": "Réal Bamako",
         "pais": "",
         "rating": 1630.15,
-        "rd": 204.1248055702146,
+        "rd": 204.39070945303226,
         "partidos_jugados": 4,
         "pj_reales": 4,
         "form_score": 68.9,
@@ -9849,7 +9849,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 9.5,
+        "overperformance": 9.3,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -9887,7 +9887,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -4.1,
+        "overperformance": -4.3,
         "vol": 0.06
       },
       "prediccion": {
@@ -11881,7 +11881,7 @@
         "nombre": "Vermont",
         "pais": "EE.UU.",
         "rating": 1667.48,
-        "rd": 148.91823544586038,
+        "rd": 149.2825185046068,
         "partidos_jugados": 10,
         "pj_reales": 10,
         "form_score": 51.2,
@@ -12518,7 +12518,7 @@
         "nombre": "U Concepción",
         "pais": "Chile",
         "rating": 1282.45,
-        "rd": 163.1419313838528,
+        "rd": 163.47454389253286,
         "partidos_jugados": 9,
         "pj_reales": 9,
         "form_score": 15.8,
