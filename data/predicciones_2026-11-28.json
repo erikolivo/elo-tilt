@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-29T01:00:33.599314Z",
+  "generado": "2026-11-29T01:53:02.485900Z",
   "fecha_consulta": "2026-11-28",
   "total": 244,
   "predicciones": [
@@ -20891,98 +20891,6 @@
       "confianza": 52.4
     },
     {
-      "fixture_id": "401926704",
-      "fecha": "2026-11-28T20:00:00-05:00",
-      "fecha_display": "2026-11-28",
-      "hora": "20:00",
-      "liga": "hon.1",
-      "liga_pais": "Honduras",
-      "liga_slug": "hon.1",
-      "equipo_local": {
-        "id": "132448",
-        "nombre": "CA Indep",
-        "pais": "Honduras",
-        "rating": 1334.17,
-        "rd": 149.32,
-        "partidos_jugados": 9,
-        "pj_reales": 9,
-        "form_score": 18.9,
-        "form_local": 63.4,
-        "form_visitante": 18.0,
-        "momentum": "stable",
-        "momentum_diff": -0.8,
-        "streak": {
-          "tipo": "L",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "3D 2E",
-          "resultados": [
-            "D",
-            "E",
-            "D",
-            "E",
-            "D"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 0.93,
-          "goles_contra": 1.29,
-          "diferencia": -0.36
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 4.3,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "7243",
-        "nombre": "Platense",
-        "pais": "Honduras",
-        "rating": 1344.31,
-        "rd": 146.93,
-        "partidos_jugados": 9,
-        "pj_reales": 9,
-        "form_score": 30.4,
-        "form_local": 39.3,
-        "form_visitante": 0.0,
-        "momentum": "stable",
-        "momentum_diff": -3.2,
-        "streak": {
-          "tipo": "D",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "1V 3D 1E",
-          "resultados": [
-            "E",
-            "D",
-            "D",
-            "D",
-            "V"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.0,
-          "goles_contra": 1.92,
-          "diferencia": -0.92
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": -1.8,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 53.9,
-        "prob_empate": 22.9,
-        "prob_visitante": 23.2
-      },
-      "diff_elo": -10.1,
-      "confianza": 5.1
-    },
-    {
       "fixture_id": "401926721",
       "fecha": "2026-11-28T20:00:00-05:00",
       "fecha_display": "2026-11-28",
@@ -21627,6 +21535,98 @@
       "confianza": 2.9
     },
     {
+      "fixture_id": "401926704",
+      "fecha": "2026-11-28T21:00:00-05:00",
+      "fecha_display": "2026-11-28",
+      "hora": "21:00",
+      "liga": "hon.1",
+      "liga_pais": "Honduras",
+      "liga_slug": "hon.1",
+      "equipo_local": {
+        "id": "132448",
+        "nombre": "CA Indep",
+        "pais": "Honduras",
+        "rating": 1334.17,
+        "rd": 149.32,
+        "partidos_jugados": 9,
+        "pj_reales": 9,
+        "form_score": 18.9,
+        "form_local": 63.4,
+        "form_visitante": 18.0,
+        "momentum": "stable",
+        "momentum_diff": -0.8,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "3D 2E",
+          "resultados": [
+            "D",
+            "E",
+            "D",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.93,
+          "goles_contra": 1.29,
+          "diferencia": -0.36
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 4.3,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "7243",
+        "nombre": "Platense",
+        "pais": "Honduras",
+        "rating": 1344.31,
+        "rd": 146.93,
+        "partidos_jugados": 9,
+        "pj_reales": 9,
+        "form_score": 30.4,
+        "form_local": 39.3,
+        "form_visitante": 0.0,
+        "momentum": "stable",
+        "momentum_diff": -3.2,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 3D 1E",
+          "resultados": [
+            "E",
+            "D",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.0,
+          "goles_contra": 1.92,
+          "diferencia": -0.92
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -1.8,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 53.9,
+        "prob_empate": 22.9,
+        "prob_visitante": 23.2
+      },
+      "diff_elo": -10.1,
+      "confianza": 5.1
+    },
+    {
       "fixture_id": "401930956",
       "fecha": "2026-11-28T22:00:00-05:00",
       "fecha_display": "2026-11-28",
@@ -21674,7 +21674,7 @@
         "nombre": "Philippines",
         "pais": "",
         "rating": 1182.56,
-        "rd": 154.4630320981887,
+        "rd": 154.81422183883245,
         "partidos_jugados": 22,
         "pj_reales": 4,
         "form_score": 62.2,
@@ -21725,7 +21725,7 @@
         "nombre": "CA La Paz",
         "pais": "México",
         "rating": 1774.06,
-        "rd": 204.1154424822543,
+        "rd": 204.3813674053876,
         "partidos_jugados": 6,
         "pj_reales": 6,
         "form_score": 83.7,
@@ -21817,7 +21817,7 @@
         "nombre": "América",
         "pais": "",
         "rating": 1656.13,
-        "rd": 216.82992362466226,
+        "rd": 217.08030713766865,
         "partidos_jugados": 8,
         "pj_reales": 8,
         "form_score": 99.4,
@@ -21885,13 +21885,13 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 11.1,
+        "overperformance": 10.3,
         "vol": 0.06
       },
       "prediccion": {
-        "prob_local": 75.5,
+        "prob_local": 75.6,
         "prob_empate": 19.8,
-        "prob_visitante": 4.6
+        "prob_visitante": 4.5
       },
       "diff_elo": 143.1,
       "confianza": 71.6
