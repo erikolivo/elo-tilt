@@ -1,0 +1,3264 @@
+{
+  "generado": "2026-11-29T11:24:10.368769Z",
+  "fecha_consulta": "2026-11-30",
+  "total": 36,
+  "predicciones": [
+    {
+      "fixture_id": "401936395",
+      "fecha": "2026-11-30T04:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "04:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "21481",
+        "nombre": "Cyprus",
+        "pais": "",
+        "rating": 1301.34,
+        "rd": 99.83,
+        "partidos_jugados": 31,
+        "pj_reales": 10,
+        "form_score": 50.0,
+        "form_local": 50.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1E",
+          "resultados": [
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.0,
+          "goles_contra": 2.0,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 17.9,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "20967",
+        "nombre": "Luxembourg",
+        "pais": "",
+        "rating": 1280.51,
+        "rd": 94.2,
+        "partidos_jugados": 37,
+        "pj_reales": 14,
+        "form_score": 25.3,
+        "form_local": 0.0,
+        "form_visitante": 31.1,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2D 1E",
+          "resultados": [
+            "E",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.67,
+          "goles_contra": 2.33,
+          "diferencia": -1.66
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -13.7,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 60.0,
+        "prob_empate": 22.7,
+        "prob_visitante": 17.3
+      },
+      "diff_elo": 20.8,
+      "confianza": 10.4
+    },
+    {
+      "fixture_id": "401930683",
+      "fecha": "2026-11-30T05:30:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "05:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "21311",
+        "nombre": "Sreenidi",
+        "pais": "",
+        "rating": 1650.03,
+        "rd": 185.15,
+        "partidos_jugados": 5,
+        "pj_reales": 5,
+        "form_score": 66.4,
+        "form_local": 100.0,
+        "form_visitante": 41.3,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 1D 2E",
+          "resultados": [
+            "V",
+            "E",
+            "D",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.4,
+          "goles_contra": 1.2,
+          "diferencia": 0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.8,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "18896",
+        "nombre": "Gokulam",
+        "pais": "",
+        "rating": 1851.18,
+        "rd": 211.42,
+        "partidos_jugados": 4,
+        "pj_reales": 4,
+        "form_score": 100.0,
+        "form_local": 100.0,
+        "form_visitante": 100.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "4V",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.5,
+          "goles_contra": 1.0,
+          "diferencia": 1.5
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 17.4,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 33.2,
+        "prob_empate": 18.5,
+        "prob_visitante": 48.3
+      },
+      "diff_elo": -201.2,
+      "confianza": 100.0
+    },
+    {
+      "fixture_id": "401937028",
+      "fecha": "2026-11-30T07:30:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "07:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "16287",
+        "nombre": "Croatia",
+        "pais": "",
+        "rating": 1631.17,
+        "rd": 77.79,
+        "partidos_jugados": 37,
+        "pj_reales": 14,
+        "form_score": 90.7,
+        "form_local": 100.0,
+        "form_visitante": 81.1,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 1E",
+          "resultados": [
+            "V",
+            "V",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 4.0,
+          "goles_contra": 0.33,
+          "diferencia": 3.67
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 21.1,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "16445",
+        "nombre": "Uruguay",
+        "pais": "",
+        "rating": 1712.75,
+        "rd": 100.66,
+        "partidos_jugados": 29,
+        "pj_reales": 8,
+        "form_score": 49.4,
+        "form_local": 37.8,
+        "form_visitante": 100.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 1D",
+          "resultados": [
+            "D",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.33,
+          "goles_contra": 2.0,
+          "diferencia": 0.33
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -2.4,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 47.8,
+        "prob_empate": 21.3,
+        "prob_visitante": 30.9
+      },
+      "diff_elo": -81.6,
+      "confianza": 40.8
+    },
+    {
+      "fixture_id": "401937003",
+      "fecha": "2026-11-30T07:30:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "07:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "16218",
+        "nombre": "Italy",
+        "pais": "",
+        "rating": 1777.36,
+        "rd": 79.13,
+        "partidos_jugados": 36,
+        "pj_reales": 15,
+        "form_score": 100.0,
+        "form_local": 100.0,
+        "form_visitante": 100.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 3
+        },
+        "ultimos5": {
+          "texto": "3V",
+          "resultados": [
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 3.67,
+          "goles_contra": 0.67,
+          "diferencia": 3.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 25.9,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "8425",
+        "nombre": "Tajikistan ",
+        "pais": "",
+        "rating": 1523.03,
+        "rd": 115.07,
+        "partidos_jugados": 26,
+        "pj_reales": 5,
+        "form_score": 44.0,
+        "form_local": 31.1,
+        "form_visitante": 100.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 1D 1E",
+          "resultados": [
+            "E",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.0,
+          "goles_contra": 2.67,
+          "diferencia": -0.67
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -2.2,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 82.4,
+        "prob_empate": 16.6,
+        "prob_visitante": 1.0
+      },
+      "diff_elo": 254.3,
+      "confianza": 100.0
+    },
+    {
+      "fixture_id": "401937027",
+      "fecha": "2026-11-30T08:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "08:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "5377",
+        "nombre": "Brazil",
+        "pais": "",
+        "rating": 1743.2,
+        "rd": 78.43,
+        "partidos_jugados": 37,
+        "pj_reales": 16,
+        "form_score": 100.0,
+        "form_local": 100.0,
+        "form_visitante": 100.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 3
+        },
+        "ultimos5": {
+          "texto": "3V",
+          "resultados": [
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.0,
+          "goles_contra": 0.33,
+          "diferencia": 1.67
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 28.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "131745",
+        "nombre": "Mozambique",
+        "pais": "",
+        "rating": 1543.35,
+        "rd": 106.74,
+        "partidos_jugados": 30,
+        "pj_reales": 8,
+        "form_score": 44.0,
+        "form_local": 100.0,
+        "form_visitante": 31.1,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 1D 1E",
+          "resultados": [
+            "E",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.33,
+          "goles_contra": 1.33,
+          "diferencia": 1.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -4.1,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 81.0,
+        "prob_empate": 18.1,
+        "prob_visitante": 1.0
+      },
+      "diff_elo": 199.9,
+      "confianza": 99.9
+    },
+    {
+      "fixture_id": "401930682",
+      "fecha": "2026-11-30T08:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "08:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "134034",
+        "nombre": "Nagaland",
+        "pais": "",
+        "rating": 1698.92,
+        "rd": 197.05,
+        "partidos_jugados": 4,
+        "pj_reales": 4,
+        "form_score": 83.3,
+        "form_local": 0.0,
+        "form_visitante": 100.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 1D",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.0,
+          "goles_contra": 1.0,
+          "diferencia": 1.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 13.8,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "22473",
+        "nombre": "Dempo SC",
+        "pais": "",
+        "rating": 1637.29,
+        "rd": 180.89,
+        "partidos_jugados": 6,
+        "pj_reales": 6,
+        "form_score": 43.4,
+        "form_local": 69.3,
+        "form_visitante": 49.4,
+        "momentum": "stable",
+        "momentum_diff": -2.0,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "3V 2D",
+          "resultados": [
+            "D",
+            "V",
+            "D",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.5,
+          "goles_contra": 1.17,
+          "diferencia": 0.33
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 3.4,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 60.4,
+        "prob_empate": 21.7,
+        "prob_visitante": 17.8
+      },
+      "diff_elo": 61.6,
+      "confianza": 30.8
+    },
+    {
+      "fixture_id": "401937001",
+      "fecha": "2026-11-30T08:30:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "08:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "6649",
+        "nombre": "Belgium",
+        "pais": "",
+        "rating": 1693.93,
+        "rd": 81.22,
+        "partidos_jugados": 36,
+        "pj_reales": 13,
+        "form_score": 69.3,
+        "form_local": 100.0,
+        "form_visitante": 62.2,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 1D",
+          "resultados": [
+            "V",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 3.33,
+          "goles_contra": 1.33,
+          "diferencia": 2.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -0.9,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "130889",
+        "nombre": "Saudi Arabia",
+        "pais": "",
+        "rating": 1713.43,
+        "rd": 84.07,
+        "partidos_jugados": 30,
+        "pj_reales": 11,
+        "form_score": 81.4,
+        "form_local": 0.0,
+        "form_visitante": 100.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 1D",
+          "resultados": [
+            "V",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.67,
+          "goles_contra": 1.33,
+          "diferencia": 0.34
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -2.5,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 50.7,
+        "prob_empate": 22.7,
+        "prob_visitante": 26.6
+      },
+      "diff_elo": -19.5,
+      "confianza": 9.8
+    },
+    {
+      "fixture_id": "401925402",
+      "fecha": "2026-11-30T09:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "09:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "18004",
+        "nombre": "NorthEast",
+        "pais": "",
+        "rating": 1495.09,
+        "rd": 95.44,
+        "partidos_jugados": 22,
+        "pj_reales": 22,
+        "form_score": 47.8,
+        "form_local": 44.7,
+        "form_visitante": 81.1,
+        "momentum": "stable",
+        "momentum_diff": -2.9,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 1D 3E",
+          "resultados": [
+            "E",
+            "D",
+            "V",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.29,
+          "goles_contra": 0.57,
+          "diferencia": 0.72
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 11.2,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "18894",
+        "nombre": "Punjab FC",
+        "pais": "",
+        "rating": 1454.2,
+        "rd": 162.06,
+        "partidos_jugados": 7,
+        "pj_reales": 7,
+        "form_score": 47.8,
+        "form_local": 68.9,
+        "form_visitante": 44.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 1D 2E",
+          "resultados": [
+            "E",
+            "D",
+            "V",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.6,
+          "goles_contra": 1.4,
+          "diferencia": 0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 2.3,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 59.5,
+        "prob_empate": 22.2,
+        "prob_visitante": 18.3
+      },
+      "diff_elo": 40.9,
+      "confianza": 20.4
+    },
+    {
+      "fixture_id": "401937002",
+      "fecha": "2026-11-30T09:30:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "09:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "130891",
+        "nombre": "Rep Ireland",
+        "pais": "",
+        "rating": 1578.45,
+        "rd": 83.4,
+        "partidos_jugados": 36,
+        "pj_reales": 13,
+        "form_score": 81.4,
+        "form_local": 100.0,
+        "form_visitante": 62.2,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 1D",
+          "resultados": [
+            "V",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.0,
+          "goles_contra": 1.0,
+          "diferencia": 1.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 9.3,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "5351",
+        "nombre": "Ivory Coast",
+        "pais": "",
+        "rating": 1776.46,
+        "rd": 102.02,
+        "partidos_jugados": 30,
+        "pj_reales": 7,
+        "form_score": 69.3,
+        "form_local": 100.0,
+        "form_visitante": 62.2,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 1D",
+          "resultados": [
+            "V",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.0,
+          "goles_contra": 1.33,
+          "diferencia": 0.67
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -7.2,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 33.1,
+        "prob_empate": 18.6,
+        "prob_visitante": 48.3
+      },
+      "diff_elo": -198.0,
+      "confianza": 99.0
+    },
+    {
+      "fixture_id": "401937026",
+      "fecha": "2026-11-30T10:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "5379",
+        "nombre": "Mexico",
+        "pais": "",
+        "rating": 1652.0,
+        "rd": 99.78,
+        "partidos_jugados": 18,
+        "pj_reales": 18,
+        "form_score": 74.7,
+        "form_local": 100.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 1E",
+          "resultados": [
+            "E",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.67,
+          "goles_contra": 0.0,
+          "diferencia": 1.67
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 19.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "8412",
+        "nombre": "Argentina",
+        "pais": "",
+        "rating": 1754.14,
+        "rd": 79.22,
+        "partidos_jugados": 34,
+        "pj_reales": 12,
+        "form_score": 56.0,
+        "form_local": 62.2,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 1D 1E",
+          "resultados": [
+            "E",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.67,
+          "goles_contra": 2.0,
+          "diferencia": -0.33
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -22.4,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 45.8,
+        "prob_empate": 20.8,
+        "prob_visitante": 33.4
+      },
+      "diff_elo": -102.1,
+      "confianza": 51.1
+    },
+    {
+      "fixture_id": "401937025",
+      "fecha": "2026-11-30T10:30:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "10:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "17976",
+        "nombre": "Chile ",
+        "pais": "",
+        "rating": 1700.89,
+        "rd": 84.65,
+        "partidos_jugados": 27,
+        "pj_reales": 27,
+        "form_score": 69.3,
+        "form_local": 100.0,
+        "form_visitante": 62.2,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 1D",
+          "resultados": [
+            "V",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.0,
+          "goles_contra": 1.33,
+          "diferencia": 0.67
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -1.5,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "16295",
+        "nombre": "Morocco",
+        "pais": "",
+        "rating": 1695.78,
+        "rd": 97.45,
+        "partidos_jugados": 18,
+        "pj_reales": 18,
+        "form_score": 34.0,
+        "form_local": 18.9,
+        "form_visitante": 100.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 1D 1E",
+          "resultados": [
+            "D",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.67,
+          "goles_contra": 1.33,
+          "diferencia": 1.34
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -17.7,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 57.9,
+        "prob_empate": 23.0,
+        "prob_visitante": 19.1
+      },
+      "diff_elo": 5.1,
+      "confianza": 2.6
+    },
+    {
+      "fixture_id": "401937000",
+      "fecha": "2026-11-30T10:30:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "10:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "18767",
+        "nombre": "Spain ",
+        "pais": "",
+        "rating": 1844.01,
+        "rd": 83.08,
+        "partidos_jugados": 40,
+        "pj_reales": 18,
+        "form_score": 100.0,
+        "form_local": 100.0,
+        "form_visitante": 100.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 3
+        },
+        "ultimos5": {
+          "texto": "3V",
+          "resultados": [
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 7.33,
+          "goles_contra": 0.0,
+          "diferencia": 7.33
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 21.3,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "16301",
+        "nombre": "Uzbekistan",
+        "pais": "",
+        "rating": 1688.46,
+        "rd": 89.94,
+        "partidos_jugados": 32,
+        "pj_reales": 10,
+        "form_score": 30.7,
+        "form_local": 37.8,
+        "form_visitante": 0.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 2D",
+          "resultados": [
+            "D",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.67,
+          "goles_contra": 2.33,
+          "diferencia": 0.34
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -33.8,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 79.7,
+        "prob_empate": 19.4,
+        "prob_visitante": 1.0
+      },
+      "diff_elo": 155.5,
+      "confianza": 77.8
+    },
+    {
+      "fixture_id": "401888239",
+      "fecha": "2026-11-30T11:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "11:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "789",
+        "nombre": "Goztepe",
+        "pais": "",
+        "rating": 1605.08,
+        "rd": 117.1,
+        "partidos_jugados": 13,
+        "pj_reales": 13,
+        "form_score": 72.8,
+        "form_local": 32.7,
+        "form_visitante": 91.1,
+        "momentum": "stable",
+        "momentum_diff": 0.8,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "4V 1D",
+          "resultados": [
+            "V",
+            "D",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.87,
+          "goles_contra": 1.73,
+          "diferencia": 0.14
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -16.9,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "997",
+        "nombre": "Trabzonspor",
+        "pais": "",
+        "rating": 1639.7,
+        "rd": 100.73,
+        "partidos_jugados": 21,
+        "pj_reales": 21,
+        "form_score": 80.0,
+        "form_local": 72.4,
+        "form_visitante": 73.4,
+        "momentum": "stable",
+        "momentum_diff": -1.7,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2D",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.07,
+          "goles_contra": 0.8,
+          "diferencia": 1.27
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 8.5,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 46.3,
+        "prob_empate": 22.3,
+        "prob_visitante": 31.4
+      },
+      "diff_elo": -34.6,
+      "confianza": 17.3
+    },
+    {
+      "fixture_id": "401879792",
+      "fecha": "2026-11-30T11:30:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "11:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "21539",
+        "nombre": "Voronezh",
+        "pais": "",
+        "rating": 1355.53,
+        "rd": 116.83,
+        "partidos_jugados": 14,
+        "pj_reales": 14,
+        "form_score": 47.1,
+        "form_local": 12.5,
+        "form_visitante": 56.6,
+        "momentum": "stable",
+        "momentum_diff": 1.4,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 3D",
+          "resultados": [
+            "V",
+            "D",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.6,
+          "goles_contra": 1.27,
+          "diferencia": -0.67
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 1.3,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "1941",
+        "nombre": "Spartak",
+        "pais": "",
+        "rating": 1642.19,
+        "rd": 117.39,
+        "partidos_jugados": 13,
+        "pj_reales": 13,
+        "form_score": 68.8,
+        "form_local": 95.6,
+        "form_visitante": 54.8,
+        "momentum": "stable",
+        "momentum_diff": 0.2,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "3V 1D 1E",
+          "resultados": [
+            "E",
+            "V",
+            "V",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.8,
+          "goles_contra": 0.73,
+          "diferencia": 1.07
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 10.4,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 21.5,
+        "prob_empate": 16.5,
+        "prob_visitante": 62.0
+      },
+      "diff_elo": -286.7,
+      "confianza": 100.0
+    },
+    {
+      "fixture_id": "401934137",
+      "fecha": "2026-11-30T12:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "12:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "21302",
+        "nombre": "Algeria",
+        "pais": "",
+        "rating": 1629.31,
+        "rd": 340.72241540434146,
+        "partidos_jugados": 4,
+        "pj_reales": 4,
+        "form_score": 44.1,
+        "form_local": 0.0,
+        "form_visitante": 66.7,
+        "momentum": "stable",
+        "momentum_diff": -3.9,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "1V 2D 2E",
+          "resultados": [
+            "E",
+            "E",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.5,
+          "goles_contra": 1.25,
+          "diferencia": 0.25
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 12.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "2761",
+        "nombre": "Nigeria",
+        "pais": "",
+        "rating": 1595.27,
+        "rd": 77.82,
+        "partidos_jugados": 40,
+        "pj_reales": 13,
+        "form_score": 9.0,
+        "form_local": 50.0,
+        "form_visitante": 9.0,
+        "momentum": "stable",
+        "momentum_diff": -3.2,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "1V 4D",
+          "resultados": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.33,
+          "goles_contra": 1.67,
+          "diferencia": 0.66
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -12.1,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 59.4,
+        "prob_empate": 22.4,
+        "prob_visitante": 18.2
+      },
+      "diff_elo": 34.0,
+      "confianza": 17.0
+    },
+    {
+      "fixture_id": "401875095",
+      "fecha": "2026-11-30T12:30:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "12:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "113",
+        "nombre": "Lecce",
+        "pais": "",
+        "rating": 1389.65,
+        "rd": 110.67,
+        "partidos_jugados": 14,
+        "pj_reales": 14,
+        "form_score": 16.0,
+        "form_local": 9.2,
+        "form_visitante": 24.1,
+        "momentum": "stable",
+        "momentum_diff": -3.0,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "4D 1E",
+          "resultados": [
+            "D",
+            "E",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.93,
+          "goles_contra": 2.07,
+          "diferencia": -1.14
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -0.3,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "105",
+        "nombre": "Atalanta",
+        "pais": "",
+        "rating": 1570.57,
+        "rd": 98.76,
+        "partidos_jugados": 20,
+        "pj_reales": 20,
+        "form_score": 73.5,
+        "form_local": 46.6,
+        "form_visitante": 72.6,
+        "momentum": "stable",
+        "momentum_diff": 2.7,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 1D 2E",
+          "resultados": [
+            "V",
+            "E",
+            "V",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.73,
+          "goles_contra": 1.93,
+          "diferencia": -0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -4.2,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 28.6,
+        "prob_empate": 19.0,
+        "prob_visitante": 52.4
+      },
+      "diff_elo": -180.9,
+      "confianza": 90.5
+    },
+    {
+      "fixture_id": "401888237",
+      "fecha": "2026-11-30T13:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "13:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "1895",
+        "nombre": "Besiktas",
+        "pais": "",
+        "rating": 1654.32,
+        "rd": 100.96,
+        "partidos_jugados": 21,
+        "pj_reales": 21,
+        "form_score": 86.1,
+        "form_local": 95.5,
+        "form_visitante": 55.5,
+        "momentum": "stable",
+        "momentum_diff": 1.2,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 3
+        },
+        "ultimos5": {
+          "texto": "3V 1D 1E",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "D",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.6,
+          "goles_contra": 1.47,
+          "diferencia": 1.13
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 9.6,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "432",
+        "nombre": "Galatasaray",
+        "pais": "",
+        "rating": 1791.59,
+        "rd": 101.02,
+        "partidos_jugados": 19,
+        "pj_reales": 19,
+        "form_score": 98.9,
+        "form_local": 96.7,
+        "form_visitante": 86.7,
+        "momentum": "stable",
+        "momentum_diff": 0.7,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 8
+        },
+        "ultimos5": {
+          "texto": "5V",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.13,
+          "goles_contra": 1.6,
+          "diferencia": 0.53
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 5.7,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 37.4,
+        "prob_empate": 20.0,
+        "prob_visitante": 42.7
+      },
+      "diff_elo": -137.3,
+      "confianza": 68.6
+    },
+    {
+      "fixture_id": "401874578",
+      "fecha": "2026-11-30T13:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "13:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "11550",
+        "nombre": "Odense",
+        "pais": "",
+        "rating": 1547.94,
+        "rd": 109.6,
+        "partidos_jugados": 16,
+        "pj_reales": 16,
+        "form_score": 56.0,
+        "form_local": 46.6,
+        "form_visitante": 56.7,
+        "momentum": "stable",
+        "momentum_diff": -0.9,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "V",
+            "D",
+            "D",
+            "V",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.53,
+          "goles_contra": 1.87,
+          "diferencia": -0.34
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -0.5,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "3101",
+        "nombre": "Nordsjælland",
+        "pais": "",
+        "rating": 1672.81,
+        "rd": 100.37,
+        "partidos_jugados": 22,
+        "pj_reales": 22,
+        "form_score": 81.6,
+        "form_local": 77.3,
+        "form_visitante": 54.8,
+        "momentum": "stable",
+        "momentum_diff": 2.6,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 3
+        },
+        "ultimos5": {
+          "texto": "3V 2D",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.87,
+          "goles_contra": 1.73,
+          "diferencia": 0.14
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -14.3,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 39.1,
+        "prob_empate": 20.3,
+        "prob_visitante": 40.7
+      },
+      "diff_elo": -124.9,
+      "confianza": 62.4
+    },
+    {
+      "fixture_id": "401843496",
+      "fecha": "2026-11-30T13:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "13:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "987",
+        "nombre": "Lillestrom",
+        "pais": "",
+        "rating": 1600.61,
+        "rd": 99.33,
+        "partidos_jugados": 19,
+        "pj_reales": 19,
+        "form_score": 68.5,
+        "form_local": 59.5,
+        "form_visitante": 73.6,
+        "momentum": "stable",
+        "momentum_diff": 0.2,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "3V 1D 1E",
+          "resultados": [
+            "E",
+            "V",
+            "V",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.33,
+          "goles_contra": 1.6,
+          "diferencia": -0.27
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -3.5,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "21380",
+        "nombre": "Hamarkameratene",
+        "pais": "",
+        "rating": 1448.23,
+        "rd": 127.41,
+        "partidos_jugados": 12,
+        "pj_reales": 12,
+        "form_score": 54.4,
+        "form_local": 47.6,
+        "form_visitante": 45.8,
+        "momentum": "stable",
+        "momentum_diff": 0.7,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 2D 2E",
+          "resultados": [
+            "E",
+            "V",
+            "E",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.2,
+          "goles_contra": 2.2,
+          "diferencia": -1.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -6.9,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 72.0,
+        "prob_empate": 19.6,
+        "prob_visitante": 8.4
+      },
+      "diff_elo": 152.4,
+      "confianza": 76.2
+    },
+    {
+      "fixture_id": "401883303",
+      "fecha": "2026-11-30T14:30:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "14:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "92",
+        "nombre": "Real Oviedo",
+        "pais": "",
+        "rating": 1553.74,
+        "rd": 101.58,
+        "partidos_jugados": 17,
+        "pj_reales": 17,
+        "form_score": 22.7,
+        "form_local": 28.2,
+        "form_visitante": 43.5,
+        "momentum": "stable",
+        "momentum_diff": -3.8,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "1V 3D 1E",
+          "resultados": [
+            "D",
+            "D",
+            "V",
+            "D",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.4,
+          "goles_contra": 1.33,
+          "diferencia": 0.07
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 6.2,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "131858",
+        "nombre": "Celta Fortuna",
+        "pais": "",
+        "rating": 1454.3,
+        "rd": 101.18,
+        "partidos_jugados": 16,
+        "pj_reales": 16,
+        "form_score": 28.2,
+        "form_local": 51.6,
+        "form_visitante": 3.4,
+        "momentum": "stable",
+        "momentum_diff": -2.0,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "3D 2E",
+          "resultados": [
+            "E",
+            "D",
+            "D",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.4,
+          "goles_contra": 1.93,
+          "diferencia": -0.53
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -6.0,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 66.0,
+        "prob_empate": 20.8,
+        "prob_visitante": 13.2
+      },
+      "diff_elo": 99.4,
+      "confianza": 49.7
+    },
+    {
+      "fixture_id": "401899526",
+      "fecha": "2026-11-30T14:30:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "14:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "3257",
+        "nombre": "Catanzaro",
+        "pais": "",
+        "rating": 1429.33,
+        "rd": 115.96,
+        "partidos_jugados": 14,
+        "pj_reales": 14,
+        "form_score": 71.7,
+        "form_local": 61.7,
+        "form_visitante": 51.3,
+        "momentum": "stable",
+        "momentum_diff": 4.3,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 1D 2E",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.33,
+          "goles_contra": 2.0,
+          "diferencia": -0.67
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -12.5,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "4055",
+        "nombre": "Avellino",
+        "pais": "",
+        "rating": 1589.64,
+        "rd": 106.54,
+        "partidos_jugados": 15,
+        "pj_reales": 15,
+        "form_score": 84.8,
+        "form_local": 80.7,
+        "form_visitante": 69.6,
+        "momentum": "stable",
+        "momentum_diff": 4.4,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2E",
+          "resultados": [
+            "V",
+            "V",
+            "E",
+            "V",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.67,
+          "goles_contra": 0.93,
+          "diferencia": 0.74
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -2.2,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 33.5,
+        "prob_empate": 19.4,
+        "prob_visitante": 47.1
+      },
+      "diff_elo": -160.3,
+      "confianza": 80.2
+    },
+    {
+      "fixture_id": "401875019",
+      "fecha": "2026-11-30T14:45:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "14:45",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "2925",
+        "nombre": "Cagliari",
+        "pais": "",
+        "rating": 1551.66,
+        "rd": 110.07,
+        "partidos_jugados": 15,
+        "pj_reales": 15,
+        "form_score": 27.3,
+        "form_local": 57.1,
+        "form_visitante": 11.9,
+        "momentum": "stable",
+        "momentum_diff": -1.4,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 4D",
+          "resultados": [
+            "D",
+            "V",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.8,
+          "goles_contra": 1.33,
+          "diferencia": -0.53
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -3.2,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "103",
+        "nombre": "Milan",
+        "pais": "",
+        "rating": 1744.56,
+        "rd": 94.37,
+        "partidos_jugados": 20,
+        "pj_reales": 20,
+        "form_score": 86.5,
+        "form_local": 64.3,
+        "form_visitante": 87.8,
+        "momentum": "stable",
+        "momentum_diff": 3.7,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 3
+        },
+        "ultimos5": {
+          "texto": "4V 1D",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.13,
+          "goles_contra": 1.47,
+          "diferencia": 0.66
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 1.5,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 28.3,
+        "prob_empate": 18.7,
+        "prob_visitante": 53.0
+      },
+      "diff_elo": -192.9,
+      "confianza": 96.4
+    },
+    {
+      "fixture_id": "401882792",
+      "fecha": "2026-11-30T15:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "15:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "88",
+        "nombre": "Espanyol",
+        "pais": "",
+        "rating": 1412.14,
+        "rd": 113.29,
+        "partidos_jugados": 15,
+        "pj_reales": 15,
+        "form_score": 67.3,
+        "form_local": 25.3,
+        "form_visitante": 68.6,
+        "momentum": "stable",
+        "momentum_diff": 4.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "V",
+            "E",
+            "V",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.07,
+          "goles_contra": 1.47,
+          "diferencia": -0.4
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -3.2,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "2922",
+        "nombre": "Getafe",
+        "pais": "",
+        "rating": 1417.08,
+        "rd": 96.55,
+        "partidos_jugados": 22,
+        "pj_reales": 22,
+        "form_score": 9.3,
+        "form_local": 22.4,
+        "form_visitante": 17.7,
+        "momentum": "stable",
+        "momentum_diff": -3.4,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "1V 4D",
+          "resultados": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.87,
+          "goles_contra": 1.8,
+          "diferencia": -0.93
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.5,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 56.2,
+        "prob_empate": 23.0,
+        "prob_visitante": 20.7
+      },
+      "diff_elo": -4.9,
+      "confianza": 2.5
+    },
+    {
+      "fixture_id": "401936537",
+      "fecha": "2026-11-30T15:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "15:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "21301",
+        "nombre": "Tunisia",
+        "pais": "",
+        "rating": 1615.04,
+        "rd": 117.48,
+        "partidos_jugados": 26,
+        "pj_reales": 4,
+        "form_score": 50.0,
+        "form_local": 50.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "N/A",
+          "cantidad": 0
+        },
+        "ultimos5": {
+          "texto": "N/A",
+          "resultados": []
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 0.0,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "2763",
+        "nombre": "Russia",
+        "pais": "",
+        "rating": 1886.89,
+        "rd": 89.32,
+        "partidos_jugados": 27,
+        "pj_reales": 27,
+        "form_score": 100.0,
+        "form_local": 50.0,
+        "form_visitante": 100.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V",
+          "resultados": [
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 6.0,
+          "goles_contra": 0.0,
+          "diferencia": 6.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 18.8,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 19.6,
+        "prob_empate": 16.9,
+        "prob_visitante": 63.6
+      },
+      "diff_elo": -271.9,
+      "confianza": 100.0
+    },
+    {
+      "fixture_id": "401885386",
+      "fecha": "2026-11-30T15:15:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "15:15",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "1929",
+        "nombre": "Benfica",
+        "pais": "",
+        "rating": 1849.39,
+        "rd": 108.61,
+        "partidos_jugados": 21,
+        "pj_reales": 21,
+        "form_score": 60.2,
+        "form_local": 100.0,
+        "form_visitante": 56.9,
+        "momentum": "stable",
+        "momentum_diff": -2.8,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "4V 1D",
+          "resultados": [
+            "D",
+            "V",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.47,
+          "goles_contra": 1.07,
+          "diferencia": 1.4
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 6.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "12698",
+        "nombre": "FC Famalicao",
+        "pais": "",
+        "rating": 1519.21,
+        "rd": 126.73,
+        "partidos_jugados": 12,
+        "pj_reales": 12,
+        "form_score": 59.3,
+        "form_local": 55.3,
+        "form_visitante": 36.6,
+        "momentum": "stable",
+        "momentum_diff": -1.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 3D",
+          "resultados": [
+            "V",
+            "D",
+            "V",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.07,
+          "goles_contra": 1.2,
+          "diferencia": -0.13
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -11.3,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 84.3,
+        "prob_empate": 14.8,
+        "prob_visitante": 1.0
+      },
+      "diff_elo": 330.2,
+      "confianza": 100.0
+    },
+    {
+      "fixture_id": "401885391",
+      "fecha": "2026-11-30T15:15:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "15:15",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "21581",
+        "nombre": "Casa Pia",
+        "pais": "",
+        "rating": 1425.13,
+        "rd": 130.07,
+        "partidos_jugados": 13,
+        "pj_reales": 13,
+        "form_score": 28.4,
+        "form_local": 0.0,
+        "form_visitante": 42.9,
+        "momentum": "stable",
+        "momentum_diff": -0.1,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "D",
+            "E",
+            "D",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.47,
+          "goles_contra": 2.0,
+          "diferencia": -1.53
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -5.6,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "2994",
+        "nombre": "Braga",
+        "pais": "",
+        "rating": 1603.81,
+        "rd": 98.1,
+        "partidos_jugados": 21,
+        "pj_reales": 21,
+        "form_score": 89.8,
+        "form_local": 85.5,
+        "form_visitante": 74.6,
+        "momentum": "up",
+        "momentum_diff": 5.2,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 3
+        },
+        "ultimos5": {
+          "texto": "4V 1E",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.27,
+          "goles_contra": 0.8,
+          "diferencia": 0.47
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -0.6,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 25.6,
+        "prob_empate": 19.0,
+        "prob_visitante": 55.4
+      },
+      "diff_elo": -178.7,
+      "confianza": 89.3
+    },
+    {
+      "fixture_id": "401921362",
+      "fecha": "2026-11-30T15:30:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "15:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "17176",
+        "nombre": "Mushuc Runa",
+        "pais": "",
+        "rating": 1374.74,
+        "rd": 130.23,
+        "partidos_jugados": 11,
+        "pj_reales": 11,
+        "form_score": 69.4,
+        "form_local": 65.3,
+        "form_visitante": 52.1,
+        "momentum": "stable",
+        "momentum_diff": 2.4,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "D",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.2,
+          "goles_contra": 0.87,
+          "diferencia": 0.33
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 11.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "9292",
+        "nombre": "Tecnico U.",
+        "pais": "",
+        "rating": 1322.85,
+        "rd": 116.58,
+        "partidos_jugados": 13,
+        "pj_reales": 13,
+        "form_score": 58.3,
+        "form_local": 68.0,
+        "form_visitante": 29.3,
+        "momentum": "stable",
+        "momentum_diff": 1.9,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "V",
+            "D",
+            "E",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.47,
+          "goles_contra": 1.33,
+          "diferencia": 0.14
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 2.4,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 62.5,
+        "prob_empate": 21.9,
+        "prob_visitante": 15.6
+      },
+      "diff_elo": 51.9,
+      "confianza": 25.9
+    },
+    {
+      "fixture_id": "401932680",
+      "fecha": "2026-11-30T16:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "16:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "20336",
+        "nombre": "Virginia",
+        "pais": "",
+        "rating": 1916.05,
+        "rd": 110.53,
+        "partidos_jugados": 16,
+        "pj_reales": 16,
+        "form_score": 81.7,
+        "form_local": 94.6,
+        "form_visitante": 49.3,
+        "momentum": "stable",
+        "momentum_diff": -0.5,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 1D 1E",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "V",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.6,
+          "goles_contra": 0.4,
+          "diferencia": 1.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -0.8,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "20317",
+        "nombre": "Duke",
+        "pais": "",
+        "rating": 1949.37,
+        "rd": 115.49,
+        "partidos_jugados": 14,
+        "pj_reales": 14,
+        "form_score": 79.6,
+        "form_local": 90.0,
+        "form_visitante": 49.2,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 1D 1E",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.73,
+          "goles_contra": 0.53,
+          "diferencia": 2.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 7.9,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 51.2,
+        "prob_empate": 22.4,
+        "prob_visitante": 26.4
+      },
+      "diff_elo": -33.3,
+      "confianza": 16.7
+    },
+    {
+      "fixture_id": "401936047",
+      "fecha": "2026-11-30T18:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "18:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "18772",
+        "nombre": "Bolivia",
+        "pais": "",
+        "rating": 1608.57,
+        "rd": 84.21,
+        "partidos_jugados": 28,
+        "pj_reales": 28,
+        "form_score": 15.4,
+        "form_local": 0.0,
+        "form_visitante": 31.1,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2D 1E",
+          "resultados": [
+            "D",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 5.0,
+          "diferencia": -5.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -43.5,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "19960",
+        "nombre": "Uruguay",
+        "pais": "",
+        "rating": 1712.75,
+        "rd": 100.66,
+        "partidos_jugados": 29,
+        "pj_reales": 8,
+        "form_score": 100.0,
+        "form_local": 50.0,
+        "form_visitante": 100.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V",
+          "resultados": [
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 8.0,
+          "goles_contra": 0.0,
+          "diferencia": 8.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 31.0,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 32.0,
+        "prob_empate": 20.7,
+        "prob_visitante": 47.3
+      },
+      "diff_elo": -104.2,
+      "confianza": 52.1
+    },
+    {
+      "fixture_id": "401932686",
+      "fecha": "2026-11-30T18:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "18:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "20425",
+        "nombre": "Michigan St",
+        "pais": "",
+        "rating": 1875.91,
+        "rd": 102.19,
+        "partidos_jugados": 18,
+        "pj_reales": 18,
+        "form_score": 83.8,
+        "form_local": 95.5,
+        "form_visitante": 49.4,
+        "momentum": "stable",
+        "momentum_diff": 0.4,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "4V 1D",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.33,
+          "goles_contra": 1.13,
+          "diferencia": 1.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 5.9,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "20494",
+        "nombre": "Kansas",
+        "pais": "",
+        "rating": 1709.47,
+        "rd": 113.64,
+        "partidos_jugados": 14,
+        "pj_reales": 14,
+        "form_score": 37.8,
+        "form_local": 66.7,
+        "form_visitante": 25.4,
+        "momentum": "stable",
+        "momentum_diff": -3.8,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 2D 2E",
+          "resultados": [
+            "E",
+            "D",
+            "D",
+            "V",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.6,
+          "goles_contra": 1.33,
+          "diferencia": 0.27
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 4.8,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 76.9,
+        "prob_empate": 19.3,
+        "prob_visitante": 3.8
+      },
+      "diff_elo": 166.4,
+      "confianza": 83.2
+    },
+    {
+      "fixture_id": "401932679",
+      "fecha": "2026-11-30T18:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "18:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "20334",
+        "nombre": "North Carolina",
+        "pais": "",
+        "rating": 1971.24,
+        "rd": 111.25,
+        "partidos_jugados": 16,
+        "pj_reales": 16,
+        "form_score": 96.0,
+        "form_local": 98.1,
+        "form_visitante": 70.3,
+        "momentum": "stable",
+        "momentum_diff": 3.8,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 5
+        },
+        "ultimos5": {
+          "texto": "5V",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.2,
+          "goles_contra": 0.8,
+          "diferencia": 1.4
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 4.2,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "20396",
+        "nombre": "Stanford",
+        "pais": "",
+        "rating": 1872.4,
+        "rd": 133.68,
+        "partidos_jugados": 10,
+        "pj_reales": 10,
+        "form_score": 73.5,
+        "form_local": 60.4,
+        "form_visitante": 74.7,
+        "momentum": "stable",
+        "momentum_diff": 1.4,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2D",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.87,
+          "goles_contra": 0.6,
+          "diferencia": 2.27
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 14.6,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 65.4,
+        "prob_empate": 20.9,
+        "prob_visitante": 13.8
+      },
+      "diff_elo": 98.8,
+      "confianza": 49.4
+    },
+    {
+      "fixture_id": "401932685",
+      "fecha": "2026-11-30T18:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "18:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "20328",
+        "nombre": "Notre Dame",
+        "pais": "",
+        "rating": 1851.41,
+        "rd": 117.13,
+        "partidos_jugados": 13,
+        "pj_reales": 13,
+        "form_score": 83.9,
+        "form_local": 84.4,
+        "form_visitante": 86.3,
+        "momentum": "stable",
+        "momentum_diff": 0.2,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "4V 1D",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.6,
+          "goles_contra": 0.93,
+          "diferencia": 1.67
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 9.3,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "20558",
+        "nombre": "Utah State",
+        "pais": "",
+        "rating": 1745.98,
+        "rd": 125.58,
+        "partidos_jugados": 11,
+        "pj_reales": 11,
+        "form_score": 84.1,
+        "form_local": 87.4,
+        "form_visitante": 81.4,
+        "momentum": "stable",
+        "momentum_diff": 0.2,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "4V 1D",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.8,
+          "goles_contra": 0.53,
+          "diferencia": 1.27
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 13.7,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 64.5,
+        "prob_empate": 20.7,
+        "prob_visitante": 14.8
+      },
+      "diff_elo": 105.4,
+      "confianza": 52.7
+    },
+    {
+      "fixture_id": "401932684",
+      "fecha": "2026-11-30T18:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "18:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "20331",
+        "nombre": "Ohio State",
+        "pais": "",
+        "rating": 1980.45,
+        "rd": 127.28,
+        "partidos_jugados": 14,
+        "pj_reales": 14,
+        "form_score": 65.6,
+        "form_local": 65.6,
+        "form_visitante": 90.4,
+        "momentum": "stable",
+        "momentum_diff": -2.8,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "3V 1D 1E",
+          "resultados": [
+            "E",
+            "V",
+            "D",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.27,
+          "goles_contra": 0.73,
+          "diferencia": 1.54
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 5.1,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "20519",
+        "nombre": "Purdue",
+        "pais": "",
+        "rating": 1976.72,
+        "rd": 112.0,
+        "partidos_jugados": 17,
+        "pj_reales": 17,
+        "form_score": 97.5,
+        "form_local": 94.6,
+        "form_visitante": 87.0,
+        "momentum": "stable",
+        "momentum_diff": 2.3,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 6
+        },
+        "ultimos5": {
+          "texto": "5V",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.87,
+          "goles_contra": 0.93,
+          "diferencia": 1.94
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 3.1,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 51.9,
+        "prob_empate": 23.1,
+        "prob_visitante": 25.0
+      },
+      "diff_elo": 3.7,
+      "confianza": 1.9
+    },
+    {
+      "fixture_id": "401932683",
+      "fecha": "2026-11-30T18:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "18:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "20337",
+        "nombre": "Wake Forest",
+        "pais": "",
+        "rating": 1970.4,
+        "rd": 115.04,
+        "partidos_jugados": 15,
+        "pj_reales": 15,
+        "form_score": 95.1,
+        "form_local": 91.1,
+        "form_visitante": 83.1,
+        "momentum": "stable",
+        "momentum_diff": 5.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 5
+        },
+        "ultimos5": {
+          "texto": "5V",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.87,
+          "goles_contra": 0.67,
+          "diferencia": 1.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 5.5,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "20540",
+        "nombre": "Texas Tech",
+        "pais": "",
+        "rating": 1997.95,
+        "rd": 105.39,
+        "partidos_jugados": 16,
+        "pj_reales": 8,
+        "form_score": 99.5,
+        "form_local": 99.4,
+        "form_visitante": 86.6,
+        "momentum": "stable",
+        "momentum_diff": 0.4,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 8
+        },
+        "ultimos5": {
+          "texto": "5V",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.87,
+          "goles_contra": 0.6,
+          "diferencia": 1.27
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 6.2,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 50.3,
+        "prob_empate": 22.5,
+        "prob_visitante": 27.2
+      },
+      "diff_elo": -27.5,
+      "confianza": 13.8
+    },
+    {
+      "fixture_id": "401932681",
+      "fecha": "2026-11-30T19:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "19:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "20370",
+        "nombre": "Vanderbilt",
+        "pais": "",
+        "rating": 2033.49,
+        "rd": 128.29,
+        "partidos_jugados": 13,
+        "pj_reales": 13,
+        "form_score": 76.1,
+        "form_local": 75.7,
+        "form_visitante": 100.0,
+        "momentum": "stable",
+        "momentum_diff": -2.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "4V 1D",
+          "resultados": [
+            "V",
+            "D",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.73,
+          "goles_contra": 0.67,
+          "diferencia": 2.06
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 11.6,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "20505",
+        "nombre": "Florida St",
+        "pais": "",
+        "rating": 1851.77,
+        "rd": 113.42,
+        "partidos_jugados": 14,
+        "pj_reales": 14,
+        "form_score": 69.5,
+        "form_local": 62.6,
+        "form_visitante": 75.3,
+        "momentum": "stable",
+        "momentum_diff": -0.8,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "3V 1D 1E",
+          "resultados": [
+            "E",
+            "V",
+            "V",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.6,
+          "goles_contra": 0.87,
+          "diferencia": 0.73
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -1.2,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 75.1,
+        "prob_empate": 18.9,
+        "prob_visitante": 6.0
+      },
+      "diff_elo": 181.7,
+      "confianza": 90.9
+    },
+    {
+      "fixture_id": "401932682",
+      "fecha": "2026-11-30T20:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "20:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "20522",
+        "nombre": "Baylor",
+        "pais": "",
+        "rating": 1920.85,
+        "rd": 113.4,
+        "partidos_jugados": 15,
+        "pj_reales": 6,
+        "form_score": 59.6,
+        "form_local": 98.8,
+        "form_visitante": 52.0,
+        "momentum": "stable",
+        "momentum_diff": -2.3,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "4V 1D",
+          "resultados": [
+            "D",
+            "V",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.93,
+          "goles_contra": 1.07,
+          "diferencia": 0.86
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 8.2,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "20528",
+        "nombre": "Colorado",
+        "pais": "",
+        "rating": 1748.81,
+        "rd": 110.32,
+        "partidos_jugados": 14,
+        "pj_reales": 14,
+        "form_score": 83.7,
+        "form_local": 90.8,
+        "form_visitante": 59.6,
+        "momentum": "stable",
+        "momentum_diff": 2.9,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "4V 1E",
+          "resultados": [
+            "V",
+            "E",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.4,
+          "goles_contra": 1.27,
+          "diferencia": 0.13
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 2.9,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 72.9,
+        "prob_empate": 19.2,
+        "prob_visitante": 7.9
+      },
+      "diff_elo": 172.0,
+      "confianza": 86.0
+    }
+  ]
+}
