@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-30T02:23:59.008702Z",
+  "generado": "2026-11-30T12:53:05.563544Z",
   "fecha_consulta": "2026-11-30",
   "total": 37,
   "predicciones": [
@@ -490,7 +490,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 19.6,
+        "overperformance": 16.9,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -626,6 +626,91 @@
       },
       "diff_elo": -19.5,
       "confianza": 9.8
+    },
+    {
+      "fixture_id": "401936537",
+      "fecha": "2026-11-30T09:00:00-05:00",
+      "fecha_display": "2026-11-30",
+      "hora": "09:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "21301",
+        "nombre": "Tunisia",
+        "pais": "",
+        "rating": 1615.04,
+        "rd": 117.48,
+        "partidos_jugados": 26,
+        "pj_reales": 4,
+        "form_score": 50.0,
+        "form_local": 50.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "N/A",
+          "cantidad": 0
+        },
+        "ultimos5": {
+          "texto": "N/A",
+          "resultados": []
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 0.0,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "2763",
+        "nombre": "Russia",
+        "pais": "",
+        "rating": 1859.96,
+        "rd": 87.5,
+        "partidos_jugados": 28,
+        "pj_reales": 28,
+        "form_score": 100.0,
+        "form_local": 50.0,
+        "form_visitante": 100.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "4V",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 6.0,
+          "goles_contra": 0.0,
+          "diferencia": 6.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 20.4,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 21.6,
+        "prob_empate": 17.5,
+        "prob_visitante": 60.9
+      },
+      "diff_elo": -244.9,
+      "confianza": 100.0
     },
     {
       "fixture_id": "401925402",
@@ -1268,7 +1353,7 @@
         "nombre": "Algeria",
         "pais": "",
         "rating": 1629.31,
-        "rd": 342.6301920691756,
+        "rd": 343.58010797564503,
         "partidos_jugados": 4,
         "pj_reales": 4,
         "form_score": 49.6,
@@ -2079,91 +2164,6 @@
       },
       "diff_elo": -4.9,
       "confianza": 2.5
-    },
-    {
-      "fixture_id": "401936537",
-      "fecha": "2026-11-30T15:00:00-05:00",
-      "fecha_display": "2026-11-30",
-      "hora": "15:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "21301",
-        "nombre": "Tunisia",
-        "pais": "",
-        "rating": 1615.04,
-        "rd": 117.48,
-        "partidos_jugados": 26,
-        "pj_reales": 4,
-        "form_score": 50.0,
-        "form_local": 50.0,
-        "form_visitante": 50.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "N/A",
-          "cantidad": 0
-        },
-        "ultimos5": {
-          "texto": "N/A",
-          "resultados": []
-        },
-        "goal_trend": {
-          "goles_favor": 0.0,
-          "goles_contra": 0.0,
-          "diferencia": 0.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 0.0,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "2763",
-        "nombre": "Russia",
-        "pais": "",
-        "rating": 1859.96,
-        "rd": 87.5,
-        "partidos_jugados": 28,
-        "pj_reales": 28,
-        "form_score": 100.0,
-        "form_local": 50.0,
-        "form_visitante": 100.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "W",
-          "cantidad": 4
-        },
-        "ultimos5": {
-          "texto": "4V",
-          "resultados": [
-            "V",
-            "V",
-            "V",
-            "V"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 6.0,
-          "goles_contra": 0.0,
-          "diferencia": 6.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 20.4,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 21.6,
-        "prob_empate": 17.5,
-        "prob_visitante": 60.9
-      },
-      "diff_elo": -244.9,
-      "confianza": 100.0
     },
     {
       "fixture_id": "401885386",
@@ -3070,7 +3070,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 15.8,
+        "overperformance": 15.9,
         "vol": 0.06
       },
       "prediccion": {
@@ -3278,7 +3278,7 @@
         "nombre": "Baylor",
         "pais": "",
         "rating": 1920.85,
-        "rd": 113.87783153621437,
+        "rd": 114.82752956574159,
         "partidos_jugados": 15,
         "pj_reales": 6,
         "form_score": 36.7,
@@ -3308,7 +3308,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 7.5,
+        "overperformance": 7.6,
         "vol": 0.06
       },
       "equipo_visitante": {
