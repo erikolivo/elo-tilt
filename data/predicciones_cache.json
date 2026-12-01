@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-01T05:27:49.016755Z",
+  "generado": "2026-12-01T09:11:44.166917Z",
   "fecha_consulta": "2026-12-01",
   "total": 92,
   "predicciones": [
@@ -1162,6 +1162,90 @@
       },
       "diff_elo": -17.4,
       "confianza": 8.7
+    },
+    {
+      "fixture_id": "401936962",
+      "fecha": "2026-12-01T08:00:00-05:00",
+      "fecha_display": "2026-12-01",
+      "hora": "08:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "21911",
+        "nombre": "Tanzania",
+        "pais": "",
+        "rating": 1401.17,
+        "rd": 112.1,
+        "partidos_jugados": 28,
+        "pj_reales": 5,
+        "form_score": 0.0,
+        "form_local": 0.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1D",
+          "resultados": [
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.0,
+          "goles_contra": 2.0,
+          "diferencia": -1.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -12.5,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "131561",
+        "nombre": "Kenya",
+        "pais": "",
+        "rating": 1436.35,
+        "rd": 82.52,
+        "partidos_jugados": 32,
+        "pj_reales": 8,
+        "form_score": 0.0,
+        "form_local": 0.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1D",
+          "resultados": [
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 2.0,
+          "diferencia": -2.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -32.4,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 49.9,
+        "prob_empate": 22.3,
+        "prob_visitante": 27.7
+      },
+      "diff_elo": -35.2,
+      "confianza": 17.6
     },
     {
       "fixture_id": "401933863",
@@ -3026,7 +3110,7 @@
         "nombre": "Antequera CF",
         "pais": "",
         "rating": 1529.32,
-        "rd": 238.0381942885355,
+        "rd": 238.26629960926005,
         "partidos_jugados": 2,
         "pj_reales": 2,
         "form_score": 62.2,
@@ -3293,7 +3377,7 @@
         "nombre": "Huesca",
         "pais": "",
         "rating": 1499.83,
-        "rd": 193.59553164121513,
+        "rd": 193.87585845327536,
         "partidos_jugados": 4,
         "pj_reales": 4,
         "form_score": 46.7,
@@ -3366,7 +3450,7 @@
       "prediccion": {
         "prob_local": 38.8,
         "prob_empate": 19.9,
-        "prob_visitante": 41.3
+        "prob_visitante": 41.2
       },
       "diff_elo": -139.9,
       "confianza": 69.9
@@ -3566,7 +3650,7 @@
         "nombre": "Ponferradina",
         "pais": "",
         "rating": 1601.26,
-        "rd": 223.22781363276016,
+        "rd": 223.47098836515272,
         "partidos_jugados": 3,
         "pj_reales": 3,
         "form_score": 59.3,
@@ -3743,7 +3827,7 @@
         "nombre": "AFC",
         "pais": "",
         "rating": 1808.55,
-        "rd": 226.26989671508116,
+        "rd": 226.5098215606049,
         "partidos_jugados": 3,
         "pj_reales": 3,
         "form_score": 100.0,
@@ -3779,7 +3863,7 @@
         "nombre": "Purmersteijn",
         "pais": "",
         "rating": 1842.52,
-        "rd": 228.6319148287674,
+        "rd": 228.86937148401196,
         "partidos_jugados": 3,
         "pj_reales": 2,
         "form_score": 100.0,
@@ -3869,7 +3953,7 @@
         "nombre": "VVSB",
         "pais": "",
         "rating": 1794.49,
-        "rd": 231.8841113041335,
+        "rd": 232.11823319005197,
         "partidos_jugados": 3,
         "pj_reales": 2,
         "form_score": 100.0,
@@ -3959,7 +4043,7 @@
         "nombre": "Genemuiden",
         "pais": "",
         "rating": 1652.0,
-        "rd": 206.30421462268464,
+        "rd": 206.56731307909936,
         "partidos_jugados": 4,
         "pj_reales": 4,
         "form_score": 94.9,
@@ -6942,7 +7026,7 @@
         "nombre": "Extremadura",
         "pais": "",
         "rating": 1765.71,
-        "rd": 214.22397178296745,
+        "rd": 214.47736376885837,
         "partidos_jugados": 4,
         "pj_reales": 4,
         "form_score": 94.9,
@@ -7033,7 +7117,7 @@
         "nombre": "Europa",
         "pais": "",
         "rating": 1494.9,
-        "rd": 244.95079605192072,
+        "rd": 245.17243313480256,
         "partidos_jugados": 5,
         "pj_reales": 5,
         "form_score": 50.5,
@@ -7217,7 +7301,7 @@
         "nombre": "Gim. Torrelavega",
         "pais": "",
         "rating": 1494.54,
-        "rd": 234.94443827277075,
+        "rd": 235.17551356225707,
         "partidos_jugados": 6,
         "pj_reales": 6,
         "form_score": 48.7,
@@ -7309,7 +7393,7 @@
         "nombre": "Numancia",
         "pais": "",
         "rating": 1571.95,
-        "rd": 268.00887052323543,
+        "rd": 268.21146769733446,
         "partidos_jugados": 1,
         "pj_reales": 1,
         "form_score": 50.0,
@@ -7475,90 +7559,6 @@
       },
       "diff_elo": 333.3,
       "confianza": 100.0
-    },
-    {
-      "fixture_id": "401936962",
-      "fecha": "2026-12-01T15:00:00-05:00",
-      "fecha_display": "2026-12-01",
-      "hora": "15:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "21911",
-        "nombre": "Tanzania",
-        "pais": "",
-        "rating": 1401.17,
-        "rd": 112.1,
-        "partidos_jugados": 28,
-        "pj_reales": 5,
-        "form_score": 0.0,
-        "form_local": 0.0,
-        "form_visitante": 50.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "L",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "1D",
-          "resultados": [
-            "D"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.0,
-          "goles_contra": 2.0,
-          "diferencia": -1.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": -12.5,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "131561",
-        "nombre": "Kenya",
-        "pais": "",
-        "rating": 1436.35,
-        "rd": 82.52,
-        "partidos_jugados": 32,
-        "pj_reales": 8,
-        "form_score": 0.0,
-        "form_local": 0.0,
-        "form_visitante": 50.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "L",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "1D",
-          "resultados": [
-            "D"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 0.0,
-          "goles_contra": 2.0,
-          "diferencia": -2.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": -32.3,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 49.9,
-        "prob_empate": 22.3,
-        "prob_visitante": 27.8
-      },
-      "diff_elo": -35.2,
-      "confianza": 17.6
     },
     {
       "fixture_id": "401932566",
@@ -8120,7 +8120,7 @@
         "nombre": "USA",
         "pais": "",
         "rating": 1806.41,
-        "rd": 157.01390453075717,
+        "rd": 157.35935539834975,
         "partidos_jugados": 21,
         "pj_reales": 1,
         "form_score": 0.0,
