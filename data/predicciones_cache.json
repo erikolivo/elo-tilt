@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T05:39:37.434263Z",
+  "generado": "2026-12-04T14:16:42.621289Z",
   "fecha_consulta": "2026-12-04",
   "total": 62,
   "predicciones": [
@@ -1346,99 +1346,10 @@
       "confianza": 100.0
     },
     {
-      "fixture_id": "401934136",
-      "fecha": "2026-12-04T11:00:00-05:00",
-      "fecha_display": "2026-12-04",
-      "hora": "11:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "21302",
-        "nombre": "Algeria",
-        "pais": "",
-        "rating": 1629.31,
-        "rd": 348.7584006617365,
-        "partidos_jugados": 4,
-        "pj_reales": 4,
-        "form_score": 49.6,
-        "form_local": 0.0,
-        "form_visitante": 74.7,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "D",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "2V 1D 1E",
-          "resultados": [
-            "E",
-            "D",
-            "V",
-            "V"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.5,
-          "goles_contra": 1.25,
-          "diferencia": 0.25
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 12.9,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "2761",
-        "nombre": "Nigeria",
-        "pais": "",
-        "rating": 1595.27,
-        "rd": 77.82,
-        "partidos_jugados": 40,
-        "pj_reales": 13,
-        "form_score": 18.6,
-        "form_local": 50.0,
-        "form_visitante": 18.6,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "L",
-          "cantidad": 2
-        },
-        "ultimos5": {
-          "texto": "1V 2D",
-          "resultados": [
-            "D",
-            "D",
-            "V"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 2.33,
-          "goles_contra": 1.67,
-          "diferencia": 0.66
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": -10.5,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 58.7,
-        "prob_empate": 22.4,
-        "prob_visitante": 18.9
-      },
-      "diff_elo": 34.0,
-      "confianza": 17.0
-    },
-    {
       "fixture_id": "401936655",
-      "fecha": "2026-12-04T11:00:00-05:00",
+      "fecha": "2026-12-04T10:30:00-05:00",
       "fecha_display": "2026-12-04",
-      "hora": "11:00",
+      "hora": "10:30",
       "liga": "all",
       "liga_pais": "",
       "liga_slug": "all",
@@ -1477,7 +1388,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -11.3,
+        "overperformance": -11.2,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -1523,6 +1434,181 @@
       },
       "diff_elo": 111.1,
       "confianza": 55.5
+    },
+    {
+      "fixture_id": "401934136",
+      "fecha": "2026-12-04T11:00:00-05:00",
+      "fecha_display": "2026-12-04",
+      "hora": "11:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "21302",
+        "nombre": "Algeria",
+        "pais": "",
+        "rating": 1629.31,
+        "rd": 349.2253471209244,
+        "partidos_jugados": 4,
+        "pj_reales": 4,
+        "form_score": 49.6,
+        "form_local": 0.0,
+        "form_visitante": 74.7,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 1D 1E",
+          "resultados": [
+            "E",
+            "D",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.5,
+          "goles_contra": 1.25,
+          "diferencia": 0.25
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 11.6,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "2761",
+        "nombre": "Nigeria",
+        "pais": "",
+        "rating": 1595.27,
+        "rd": 77.82,
+        "partidos_jugados": 40,
+        "pj_reales": 13,
+        "form_score": 18.6,
+        "form_local": 50.0,
+        "form_visitante": 18.6,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "1V 2D",
+          "resultados": [
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.33,
+          "goles_contra": 1.67,
+          "diferencia": 0.66
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -9.2,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 57.7,
+        "prob_empate": 22.4,
+        "prob_visitante": 20.0
+      },
+      "diff_elo": 34.0,
+      "confianza": 17.0
+    },
+    {
+      "fixture_id": "401936949",
+      "fecha": "2026-12-04T11:00:00-05:00",
+      "fecha_display": "2026-12-04",
+      "hora": "11:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "21911",
+        "nombre": "Tanzania",
+        "pais": "",
+        "rating": 1436.47,
+        "rd": 107.47,
+        "partidos_jugados": 29,
+        "pj_reales": 6,
+        "form_score": 62.2,
+        "form_local": 62.2,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 1D",
+          "resultados": [
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.5,
+          "goles_contra": 1.0,
+          "diferencia": 0.5
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 17.1,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "131561",
+        "nombre": "Kenya",
+        "pais": "",
+        "rating": 1416.79,
+        "rd": 81.15,
+        "partidos_jugados": 33,
+        "pj_reales": 9,
+        "form_score": 0.0,
+        "form_local": 0.0,
+        "form_visitante": 0.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2D",
+          "resultados": [
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 2.0,
+          "diferencia": -2.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -39.1,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 63.1,
+        "prob_empate": 22.7,
+        "prob_visitante": 14.2
+      },
+      "diff_elo": 19.7,
+      "confianza": 9.8
     },
     {
       "fixture_id": "401937005",
@@ -4645,92 +4731,6 @@
       "confianza": 100.0
     },
     {
-      "fixture_id": "401936949",
-      "fecha": "2026-12-04T15:00:00-05:00",
-      "fecha_display": "2026-12-04",
-      "hora": "15:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "21911",
-        "nombre": "Tanzania",
-        "pais": "",
-        "rating": 1436.47,
-        "rd": 107.47,
-        "partidos_jugados": 29,
-        "pj_reales": 6,
-        "form_score": 62.2,
-        "form_local": 62.2,
-        "form_visitante": 50.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "W",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "1V 1D",
-          "resultados": [
-            "V",
-            "D"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.5,
-          "goles_contra": 1.0,
-          "diferencia": 0.5
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 17.1,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "131561",
-        "nombre": "Kenya",
-        "pais": "",
-        "rating": 1416.79,
-        "rd": 81.15,
-        "partidos_jugados": 33,
-        "pj_reales": 9,
-        "form_score": 0.0,
-        "form_local": 0.0,
-        "form_visitante": 0.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "L",
-          "cantidad": 2
-        },
-        "ultimos5": {
-          "texto": "2D",
-          "resultados": [
-            "D",
-            "D"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 0.0,
-          "goles_contra": 2.0,
-          "diferencia": -2.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": -39.1,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 63.1,
-        "prob_empate": 22.7,
-        "prob_visitante": 14.2
-      },
-      "diff_elo": 19.7,
-      "confianza": 9.8
-    },
-    {
       "fixture_id": "401885376",
       "fecha": "2026-12-04T15:15:00-05:00",
       "fecha_display": "2026-12-04",
@@ -5591,7 +5591,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 2.6,
+        "overperformance": 2.5,
         "vol": 0.06
       },
       "equipo_visitante": {
