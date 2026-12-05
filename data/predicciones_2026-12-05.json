@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T13:54:22.210228Z",
+  "generado": "2026-12-05T15:04:49.418128Z",
   "fecha_consulta": "2026-12-05",
   "total": 173,
   "predicciones": [
@@ -3633,6 +3633,86 @@
       "confianza": 100.0
     },
     {
+      "fixture_id": "401936393",
+      "fecha": "2026-12-05T09:30:00-05:00",
+      "fecha_display": "2026-12-05",
+      "hora": "09:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "487",
+        "nombre": "FC Haka",
+        "pais": "",
+        "rating": 1500.0,
+        "rd": 350.0,
+        "partidos_jugados": 0,
+        "pj_reales": 0,
+        "form_score": 50.0,
+        "form_local": 50.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "N/A",
+          "cantidad": 0
+        },
+        "ultimos5": {
+          "texto": "N/A",
+          "resultados": []
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 0.0,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "133768",
+        "nombre": "VJS",
+        "pais": "",
+        "rating": 1500.0,
+        "rd": 350.0,
+        "partidos_jugados": 0,
+        "pj_reales": 0,
+        "form_score": 50.0,
+        "form_local": 50.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "N/A",
+          "cantidad": 0
+        },
+        "ultimos5": {
+          "texto": "N/A",
+          "resultados": []
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 0.0,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.0,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 53.7,
+        "prob_empate": 23.1,
+        "prob_visitante": 23.1
+      },
+      "diff_elo": 0.0,
+      "confianza": 0.0
+    },
+    {
       "fixture_id": "401884712",
       "fecha": "2026-12-05T09:30:00-05:00",
       "fecha_display": "2026-12-05",
@@ -4093,86 +4173,6 @@
       "confianza": 100.0
     },
     {
-      "fixture_id": "401936393",
-      "fecha": "2026-12-05T09:30:00-05:00",
-      "fecha_display": "2026-12-05",
-      "hora": "09:30",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "487",
-        "nombre": "FC Haka",
-        "pais": "",
-        "rating": 1500.0,
-        "rd": 350.0,
-        "partidos_jugados": 0,
-        "pj_reales": 0,
-        "form_score": 50.0,
-        "form_local": 50.0,
-        "form_visitante": 50.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "N/A",
-          "cantidad": 0
-        },
-        "ultimos5": {
-          "texto": "N/A",
-          "resultados": []
-        },
-        "goal_trend": {
-          "goles_favor": 0.0,
-          "goles_contra": 0.0,
-          "diferencia": 0.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 0.0,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "133768",
-        "nombre": "VJS",
-        "pais": "",
-        "rating": 1500.0,
-        "rd": 350.0,
-        "partidos_jugados": 0,
-        "pj_reales": 0,
-        "form_score": 50.0,
-        "form_local": 50.0,
-        "form_visitante": 50.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "N/A",
-          "cantidad": 0
-        },
-        "ultimos5": {
-          "texto": "N/A",
-          "resultados": []
-        },
-        "goal_trend": {
-          "goles_favor": 0.0,
-          "goles_contra": 0.0,
-          "diferencia": 0.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 0.0,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 53.7,
-        "prob_empate": 23.1,
-        "prob_visitante": 23.1
-      },
-      "diff_elo": 0.0,
-      "confianza": 0.0
-    },
-    {
       "fixture_id": "401879785",
       "fecha": "2026-12-05T09:30:00-05:00",
       "fecha_display": "2026-12-05",
@@ -4355,6 +4355,98 @@
       },
       "diff_elo": 89.2,
       "confianza": 44.6
+    },
+    {
+      "fixture_id": "401879210",
+      "fecha": "2026-12-05T10:00:00-05:00",
+      "fecha_display": "2026-12-05",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "360",
+        "nombre": "Man Utd",
+        "pais": "",
+        "rating": 1487.27,
+        "rd": 96.19,
+        "partidos_jugados": 22,
+        "pj_reales": 22,
+        "form_score": 13.5,
+        "form_local": 30.0,
+        "form_visitante": 14.4,
+        "momentum": "stable",
+        "momentum_diff": -2.6,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3D 2E",
+          "resultados": [
+            "D",
+            "D",
+            "E",
+            "D",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.07,
+          "goles_contra": 2.4,
+          "diferencia": -1.33
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -0.7,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "388",
+        "nombre": "Coventry",
+        "pais": "",
+        "rating": 1537.66,
+        "rd": 101.84,
+        "partidos_jugados": 17,
+        "pj_reales": 17,
+        "form_score": 61.1,
+        "form_local": 84.6,
+        "form_visitante": 12.4,
+        "momentum": "stable",
+        "momentum_diff": 2.9,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "3V 2D",
+          "resultados": [
+            "V",
+            "D",
+            "V",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.33,
+          "goles_contra": 1.93,
+          "diferencia": -0.6
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 1.2,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 45.8,
+        "prob_empate": 22.0,
+        "prob_visitante": 32.3
+      },
+      "diff_elo": -50.4,
+      "confianza": 25.2
     },
     {
       "fixture_id": "401879216",
@@ -4631,98 +4723,6 @@
       },
       "diff_elo": 225.0,
       "confianza": 100.0
-    },
-    {
-      "fixture_id": "401879210",
-      "fecha": "2026-12-05T10:00:00-05:00",
-      "fecha_display": "2026-12-05",
-      "hora": "10:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "360",
-        "nombre": "Man Utd",
-        "pais": "",
-        "rating": 1487.27,
-        "rd": 96.19,
-        "partidos_jugados": 22,
-        "pj_reales": 22,
-        "form_score": 13.5,
-        "form_local": 30.0,
-        "form_visitante": 14.4,
-        "momentum": "stable",
-        "momentum_diff": -2.6,
-        "streak": {
-          "tipo": "L",
-          "cantidad": 2
-        },
-        "ultimos5": {
-          "texto": "3D 2E",
-          "resultados": [
-            "D",
-            "D",
-            "E",
-            "D",
-            "E"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.07,
-          "goles_contra": 2.4,
-          "diferencia": -1.33
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": -0.8,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "388",
-        "nombre": "Coventry",
-        "pais": "",
-        "rating": 1537.66,
-        "rd": 101.84,
-        "partidos_jugados": 17,
-        "pj_reales": 17,
-        "form_score": 61.1,
-        "form_local": 84.6,
-        "form_visitante": 12.4,
-        "momentum": "stable",
-        "momentum_diff": 2.9,
-        "streak": {
-          "tipo": "W",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "3V 2D",
-          "resultados": [
-            "V",
-            "D",
-            "V",
-            "D",
-            "V"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.33,
-          "goles_contra": 1.93,
-          "diferencia": -0.6
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 1.2,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 45.8,
-        "prob_empate": 22.0,
-        "prob_visitante": 32.3
-      },
-      "diff_elo": -50.4,
-      "confianza": 25.2
     },
     {
       "fixture_id": "401933817",
@@ -8163,7 +8163,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 3.9,
+        "overperformance": 3.7,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -8619,7 +8619,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 3.6,
+        "overperformance": 3.3,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -8657,7 +8657,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -1.5,
+        "overperformance": -1.7,
         "vol": 0.06
       },
       "prediccion": {
@@ -9207,7 +9207,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 5.4,
+        "overperformance": 5.5,
         "vol": 0.06
       },
       "prediccion": {
@@ -9530,7 +9530,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -1.0,
+        "overperformance": -0.9,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -9568,7 +9568,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 0.4,
+        "overperformance": 0.5,
         "vol": 0.06
       },
       "prediccion": {
@@ -10342,7 +10342,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 2.5,
+        "overperformance": 2.6,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -10380,7 +10380,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 3.4,
+        "overperformance": 3.1,
         "vol": 0.06
       },
       "prediccion": {
@@ -10434,7 +10434,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 8.6,
+        "overperformance": 8.4,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -10472,7 +10472,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 7.3,
+        "overperformance": 7.2,
         "vol": 0.06
       },
       "prediccion": {
@@ -10798,7 +10798,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 7.6,
+        "overperformance": 7.7,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -10836,7 +10836,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -2.8,
+        "overperformance": -3.1,
         "vol": 0.06
       },
       "prediccion": {
@@ -11291,7 +11291,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -4.5,
+        "overperformance": -4.8,
         "vol": 0.06
       },
       "prediccion": {
@@ -11621,7 +11621,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 16.4,
+        "overperformance": 16.5,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -12081,7 +12081,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 3.4,
+        "overperformance": 3.2,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -12449,7 +12449,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -0.2,
+        "overperformance": -0.6,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -12633,7 +12633,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 3.2,
+        "overperformance": 3.1,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -12671,7 +12671,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 2.0,
+        "overperformance": 1.9,
         "vol": 0.06
       },
       "prediccion": {
@@ -12725,7 +12725,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -5.6,
+        "overperformance": -5.5,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -12763,7 +12763,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -0.4,
+        "overperformance": -0.7,
         "vol": 0.06
       },
       "prediccion": {
@@ -12855,7 +12855,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 7.6,
+        "overperformance": 7.3,
         "vol": 0.06
       },
       "prediccion": {
@@ -12909,7 +12909,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 11.1,
+        "overperformance": 11.2,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -12947,11 +12947,11 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -4.2,
+        "overperformance": -4.0,
         "vol": 0.06
       },
       "prediccion": {
-        "prob_local": 77.4,
+        "prob_local": 77.5,
         "prob_empate": 18.7,
         "prob_visitante": 3.8
       },
@@ -13063,7 +13063,7 @@
         "nombre": "USA",
         "pais": "",
         "rating": 1806.41,
-        "rd": 161.78310613738242,
+        "rd": 162.11839484416925,
         "partidos_jugados": 21,
         "pj_reales": 1,
         "form_score": 0.0,
@@ -13129,7 +13129,7 @@
         "vol": 0.06
       },
       "prediccion": {
-        "prob_local": 69.2,
+        "prob_local": 69.1,
         "prob_empate": 19.1,
         "prob_visitante": 11.8
       },
@@ -13271,7 +13271,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -3.6,
+        "overperformance": -3.9,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -14468,7 +14468,7 @@
         "nombre": "Baylor",
         "pais": "EE.UU.",
         "rating": 1920.85,
-        "rd": 122.15960785962744,
+        "rd": 122.60330463657318,
         "partidos_jugados": 15,
         "pj_reales": 6,
         "form_score": 59.6,
@@ -14824,7 +14824,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 8.6,
+        "overperformance": 8.7,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -15100,7 +15100,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 2.5,
+        "overperformance": 3.2,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -15138,7 +15138,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -0.2,
+        "overperformance": 0.1,
         "vol": 0.06
       },
       "prediccion": {
@@ -15648,7 +15648,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 3.2,
+        "overperformance": 3.6,
         "vol": 0.06
       },
       "equipo_visitante": {
