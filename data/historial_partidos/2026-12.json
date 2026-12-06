@@ -16807,6 +16807,169 @@
         "overperformance_h": 5.7,
         "overperformance_a": 11.1
       }
+    },
+    {
+      "fixture_id": "401937615",
+      "fecha": "2026-12-05",
+      "fecha_hora_espn": "2026-12-06T00:00Z",
+      "liga_pais": "",
+      "liga_nombre": "",
+      "liga_slug": "col.1",
+      "equipo_local": {
+        "id": "2672",
+        "name": "Cali"
+      },
+      "equipo_visitante": {
+        "id": "8109",
+        "name": "América Cali"
+      },
+      "goles_local": 2,
+      "goles_visitante": 1,
+      "estadisticas": {
+        "home": {
+          "foulsCommitted": "7",
+          "yellowCards": "0",
+          "redCards": "0",
+          "offsides": "2",
+          "wonCorners": "2",
+          "saves": "2",
+          "possessionPct": "51",
+          "totalShots": "7",
+          "shotsOnTarget": "5",
+          "shotPct": "0.7",
+          "penaltyKickGoals": "0",
+          "penaltyKickShots": "1",
+          "accuratePasses": "176",
+          "totalPasses": "211",
+          "passPct": "0.8",
+          "accurateCrosses": "7",
+          "totalCrosses": "13",
+          "crossPct": "0.5",
+          "totalLongBalls": "20",
+          "accurateLongBalls": "11",
+          "longballPct": "0.6",
+          "blockedShots": "2",
+          "effectiveTackles": "2",
+          "totalTackles": "4",
+          "tacklePct": "0.5",
+          "interceptions": "5",
+          "effectiveClearance": "15",
+          "totalClearance": "15"
+        },
+        "away": {
+          "foulsCommitted": "8",
+          "yellowCards": "2",
+          "redCards": "1",
+          "offsides": "0",
+          "wonCorners": "1",
+          "saves": "3",
+          "possessionPct": "49",
+          "totalShots": "4",
+          "shotsOnTarget": "3",
+          "shotPct": "0.8",
+          "penaltyKickGoals": "0",
+          "penaltyKickShots": "1",
+          "accuratePasses": "167",
+          "totalPasses": "212",
+          "passPct": "0.8",
+          "accurateCrosses": "0",
+          "totalCrosses": "3",
+          "crossPct": "0.0",
+          "totalLongBalls": "27",
+          "accurateLongBalls": "11",
+          "longballPct": "0.4",
+          "blockedShots": "1",
+          "effectiveTackles": "6",
+          "totalTackles": "6",
+          "tacklePct": "1.0",
+          "interceptions": "7",
+          "effectiveClearance": "15",
+          "totalClearance": "15"
+        }
+      },
+      "neutral": false,
+      "prediccion_previa": {
+        "fecha": "2026-12-05T19:00:00-05:00",
+        "prob_local": 27.7,
+        "prob_empate": 18.3,
+        "prob_visitante": 54.0,
+        "diff_elo": -207.8,
+        "pj_h": 13,
+        "pj_a": 16,
+        "rating_local": 1510.08,
+        "rating_visitante": 1717.85,
+        "overperformance_h": 2.5,
+        "overperformance_a": -1.7
+      }
+    },
+    {
+      "fixture_id": "401932690",
+      "fecha": "2026-12-05",
+      "fecha_hora_espn": "2026-12-05T22:00Z",
+      "liga_pais": "",
+      "liga_nombre": "",
+      "liga_slug": "usa.ncaa.w.1",
+      "equipo_local": {
+        "id": "20370",
+        "name": "Vanderbilt"
+      },
+      "equipo_visitante": {
+        "id": "20522",
+        "name": "Baylor"
+      },
+      "goles_local": 3,
+      "goles_visitante": 0,
+      "estadisticas": null,
+      "neutral": false,
+      "prediccion_previa": {
+        "fecha": "2026-12-05T17:00:00-05:00",
+        "prob_local": 69.1,
+        "prob_empate": 20.5,
+        "prob_visitante": 10.3,
+        "diff_elo": 112.6,
+        "pj_h": 13,
+        "pj_a": 15,
+        "rating_local": 2033.49,
+        "rating_visitante": 1920.85,
+        "overperformance_h": 11.5,
+        "overperformance_a": 6.7
+      }
+    },
+    {
+      "fixture_id": "401937653",
+      "fecha": "2026-12-05",
+      "fecha_hora_espn": "2026-12-05T22:00Z",
+      "liga_pais": "",
+      "liga_nombre": "",
+      "liga_slug": "ven.1",
+      "equipo_local": {
+        "id": "4818",
+        "name": "Táchira"
+      },
+      "equipo_visitante": {
+        "id": "6037",
+        "name": "Carabobo"
+      },
+      "goles_local": 0,
+      "goles_visitante": 1,
+      "estadisticas": {
+        "home": {},
+        "away": {}
+      },
+      "neutral": false,
+      "prediccion_previa": {
+        "fecha": "2026-12-05T17:00:00-05:00",
+        "prob_local": 81.5,
+        "prob_empate": 17.6,
+        "prob_visitante": 1.0,
+        "diff_elo": 225.6,
+        "pj_h": 14,
+        "pj_a": 14,
+        "rating_local": 1796.91,
+        "rating_visitante": 1571.29,
+        "overperformance_h": 2.4,
+        "overperformance_a": 1.2
+      }
     }
   ]
 }
