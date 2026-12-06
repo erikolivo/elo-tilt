@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T15:05:58.363359Z",
+  "generado": "2026-12-06T23:54:34.879362Z",
   "fecha_consulta": "2026-12-06",
   "total": 113,
   "predicciones": [
@@ -9831,98 +9831,6 @@
       "confianza": 52.5
     },
     {
-      "fixture_id": "401937614",
-      "fecha": "2026-12-06T18:30:00-05:00",
-      "fecha_display": "2026-12-06",
-      "hora": "18:30",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "2919",
-        "nombre": "Once Caldas",
-        "pais": "",
-        "rating": 1591.88,
-        "rd": 99.28,
-        "partidos_jugados": 17,
-        "pj_reales": 17,
-        "form_score": 52.6,
-        "form_local": 85.0,
-        "form_visitante": 19.4,
-        "momentum": "stable",
-        "momentum_diff": -2.0,
-        "streak": {
-          "tipo": "W",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "1V 2D 2E",
-          "resultados": [
-            "V",
-            "D",
-            "D",
-            "E",
-            "E"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 0.87,
-          "goles_contra": 0.8,
-          "diferencia": 0.07
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 1.2,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "5488",
-        "nombre": "Santa Fe",
-        "pais": "",
-        "rating": 1618.9,
-        "rd": 101.37,
-        "partidos_jugados": 19,
-        "pj_reales": 19,
-        "form_score": 63.0,
-        "form_local": 90.1,
-        "form_visitante": 45.1,
-        "momentum": "stable",
-        "momentum_diff": -0.2,
-        "streak": {
-          "tipo": "D",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "3V 1D 1E",
-          "resultados": [
-            "E",
-            "V",
-            "D",
-            "V",
-            "V"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.33,
-          "goles_contra": 0.6,
-          "diferencia": 0.73
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 1.4,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 51.1,
-        "prob_empate": 22.5,
-        "prob_visitante": 26.4
-      },
-      "diff_elo": -27.0,
-      "confianza": 13.5
-    },
-    {
       "fixture_id": "401937353",
       "fecha": "2026-12-06T19:00:00-05:00",
       "fecha_display": "2026-12-06",
@@ -10013,6 +9921,98 @@
       },
       "diff_elo": -124.2,
       "confianza": 62.1
+    },
+    {
+      "fixture_id": "401937614",
+      "fecha": "2026-12-06T19:00:00-05:00",
+      "fecha_display": "2026-12-06",
+      "hora": "19:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "2919",
+        "nombre": "Once Caldas",
+        "pais": "",
+        "rating": 1591.88,
+        "rd": 99.28,
+        "partidos_jugados": 17,
+        "pj_reales": 17,
+        "form_score": 52.6,
+        "form_local": 85.0,
+        "form_visitante": 19.4,
+        "momentum": "stable",
+        "momentum_diff": -2.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 2D 2E",
+          "resultados": [
+            "V",
+            "D",
+            "D",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.87,
+          "goles_contra": 0.8,
+          "diferencia": 0.07
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 1.2,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "5488",
+        "nombre": "Santa Fe",
+        "pais": "",
+        "rating": 1618.9,
+        "rd": 101.37,
+        "partidos_jugados": 19,
+        "pj_reales": 19,
+        "form_score": 63.0,
+        "form_local": 90.1,
+        "form_visitante": 45.1,
+        "momentum": "stable",
+        "momentum_diff": -0.2,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "3V 1D 1E",
+          "resultados": [
+            "E",
+            "V",
+            "D",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.33,
+          "goles_contra": 0.6,
+          "diferencia": 0.73
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 1.4,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 51.1,
+        "prob_empate": 22.5,
+        "prob_visitante": 26.4
+      },
+      "diff_elo": -27.0,
+      "confianza": 13.5
     },
     {
       "fixture_id": "401932614",
@@ -10321,7 +10321,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -8.7,
+        "overperformance": -9.1,
         "vol": 0.06
       },
       "equipo_visitante": {
