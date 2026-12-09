@@ -23183,6 +23183,60 @@
         "overperformance_h": 1.3,
         "overperformance_a": -2.3
       }
+    },
+    {
+      "fixture_id": "401930675",
+      "fecha": "2026-12-09",
+      "fecha_hora_espn": "2026-12-09T13:00Z",
+      "liga_pais": "",
+      "liga_nombre": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "20842",
+        "name": "Mohammedan"
+      },
+      "equipo_visitante": {
+        "id": "134035",
+        "name": "Samaleswari SC"
+      },
+      "goles_local": 0,
+      "goles_visitante": 0,
+      "estadisticas": null,
+      "neutral": false,
+      "prediccion_previa": null
+    },
+    {
+      "fixture_id": "401902006",
+      "fecha": "2026-12-09",
+      "fecha_hora_espn": "2026-12-09T17:30Z",
+      "liga_pais": "",
+      "liga_nombre": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "7079",
+        "name": "AmaZulu"
+      },
+      "equipo_visitante": {
+        "id": "21990",
+        "name": "Milford"
+      },
+      "goles_local": 0,
+      "goles_visitante": 2,
+      "estadisticas": null,
+      "neutral": false,
+      "prediccion_previa": {
+        "fecha": "2026-11-28T08:30:00-05:00",
+        "prob_local": 54.3,
+        "prob_empate": 23.0,
+        "prob_visitante": 22.6,
+        "diff_elo": 5.0,
+        "pj_h": 9,
+        "pj_a": 8,
+        "rating_local": 1722.88,
+        "rating_visitante": 1717.92,
+        "overperformance_h": 7.1,
+        "overperformance_a": 2.3
+      }
     }
   ]
 }
