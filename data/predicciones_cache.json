@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09T09:06:27.794033Z",
+  "generado": "2026-12-09T18:34:53.260366Z",
   "fecha_consulta": "2026-12-09",
   "total": 47,
   "predicciones": [
@@ -1476,98 +1476,6 @@
       "confianza": 39.8
     },
     {
-      "fixture_id": "401882849",
-      "fecha": "2026-12-09T14:00:00-05:00",
-      "fecha_display": "2026-12-09",
-      "hora": "14:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "101",
-        "nombre": "Rayo",
-        "pais": "",
-        "rating": 1527.35,
-        "rd": 101.72,
-        "partidos_jugados": 18,
-        "pj_reales": 18,
-        "form_score": 71.9,
-        "form_local": 63.6,
-        "form_visitante": 57.7,
-        "momentum": "stable",
-        "momentum_diff": -0.4,
-        "streak": {
-          "tipo": "W",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "2V 2D 1E",
-          "resultados": [
-            "V",
-            "E",
-            "V",
-            "D",
-            "D"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.53,
-          "goles_contra": 1.73,
-          "diferencia": -0.2
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 3.4,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "93",
-        "nombre": "Athletic",
-        "pais": "",
-        "rating": 1557.03,
-        "rd": 96.26,
-        "partidos_jugados": 21,
-        "pj_reales": 21,
-        "form_score": 67.6,
-        "form_local": 50.7,
-        "form_visitante": 84.0,
-        "momentum": "stable",
-        "momentum_diff": -1.6,
-        "streak": {
-          "tipo": "D",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "2V 1D 2E",
-          "resultados": [
-            "E",
-            "V",
-            "V",
-            "D",
-            "E"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.67,
-          "goles_contra": 0.8,
-          "diferencia": 0.87
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 5.5,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 49.7,
-        "prob_empate": 22.5,
-        "prob_visitante": 27.8
-      },
-      "diff_elo": -29.7,
-      "confianza": 14.8
-    },
-    {
       "fixture_id": "401882437",
       "fecha": "2026-12-09T14:00:00-05:00",
       "fecha_display": "2026-12-09",
@@ -2118,6 +2026,98 @@
       },
       "diff_elo": 127.9,
       "confianza": 63.9
+    },
+    {
+      "fixture_id": "401882849",
+      "fecha": "2026-12-09T14:00:00-05:00",
+      "fecha_display": "2026-12-09",
+      "hora": "14:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "101",
+        "nombre": "Rayo",
+        "pais": "",
+        "rating": 1527.35,
+        "rd": 101.72,
+        "partidos_jugados": 18,
+        "pj_reales": 18,
+        "form_score": 71.9,
+        "form_local": 63.6,
+        "form_visitante": 57.7,
+        "momentum": "stable",
+        "momentum_diff": -0.4,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "V",
+            "E",
+            "V",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.53,
+          "goles_contra": 1.73,
+          "diferencia": -0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 3.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "93",
+        "nombre": "Athletic",
+        "pais": "",
+        "rating": 1557.03,
+        "rd": 96.26,
+        "partidos_jugados": 21,
+        "pj_reales": 21,
+        "form_score": 67.6,
+        "form_local": 50.7,
+        "form_visitante": 84.0,
+        "momentum": "stable",
+        "momentum_diff": -1.6,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 1D 2E",
+          "resultados": [
+            "E",
+            "V",
+            "V",
+            "D",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.67,
+          "goles_contra": 0.8,
+          "diferencia": 0.87
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 5.5,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 49.7,
+        "prob_empate": 22.5,
+        "prob_visitante": 27.8
+      },
+      "diff_elo": -29.7,
+      "confianza": 14.8
     },
     {
       "fixture_id": "401880104",
@@ -4188,7 +4188,7 @@
         "nombre": "Saprissa",
         "pais": "",
         "rating": 1613.97,
-        "rd": 132.97419124047585,
+        "rd": 133.38209447074127,
         "partidos_jugados": 13,
         "pj_reales": 13,
         "form_score": 70.6,
@@ -4271,7 +4271,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 31.9,
+        "overperformance": 32.0,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -4279,7 +4279,7 @@
         "nombre": "Monterrey",
         "pais": "",
         "rating": 1513.03,
-        "rd": 162.0047873492291,
+        "rd": 162.33979665528855,
         "partidos_jugados": 10,
         "pj_reales": 10,
         "form_score": 50.0,
