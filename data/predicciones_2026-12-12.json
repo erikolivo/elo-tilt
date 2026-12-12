@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12T17:40:59.540671Z",
+  "generado": "2026-12-12T20:15:19.629376Z",
   "fecha_consulta": "2026-12-12",
   "total": 144,
   "predicciones": [
@@ -9717,6 +9717,86 @@
       "confianza": 100.0
     },
     {
+      "fixture_id": "401938994",
+      "fecha": "2026-12-12T13:00:00-05:00",
+      "fecha_display": "2026-12-12",
+      "hora": "13:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "6277",
+        "nombre": "SE Gama",
+        "pais": "",
+        "rating": 1639.5,
+        "rd": 229.75,
+        "partidos_jugados": 2,
+        "pj_reales": 2,
+        "form_score": 50.0,
+        "form_local": 50.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "N/A",
+          "cantidad": 0
+        },
+        "ultimos5": {
+          "texto": "N/A",
+          "resultados": []
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 0.0,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "134213",
+        "nombre": "Rio Verde EC",
+        "pais": "",
+        "rating": 1500.0,
+        "rd": 350.0,
+        "partidos_jugados": 0,
+        "pj_reales": 0,
+        "form_score": 50.0,
+        "form_local": 50.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "N/A",
+          "cantidad": 0
+        },
+        "ultimos5": {
+          "texto": "N/A",
+          "resultados": []
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 0.0,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.0,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 64.7,
+        "prob_empate": 19.9,
+        "prob_visitante": 15.4
+      },
+      "diff_elo": 139.5,
+      "confianza": 69.8
+    },
+    {
       "fixture_id": "401885371",
       "fecha": "2026-12-12T13:00:00-05:00",
       "fecha_display": "2026-12-12",
@@ -9809,86 +9889,6 @@
       "confianza": 6.5
     },
     {
-      "fixture_id": "401938994",
-      "fecha": "2026-12-12T13:00:00-05:00",
-      "fecha_display": "2026-12-12",
-      "hora": "13:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "6277",
-        "nombre": "SE Gama",
-        "pais": "",
-        "rating": 1639.5,
-        "rd": 229.75,
-        "partidos_jugados": 2,
-        "pj_reales": 2,
-        "form_score": 50.0,
-        "form_local": 50.0,
-        "form_visitante": 50.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "N/A",
-          "cantidad": 0
-        },
-        "ultimos5": {
-          "texto": "N/A",
-          "resultados": []
-        },
-        "goal_trend": {
-          "goles_favor": 0.0,
-          "goles_contra": 0.0,
-          "diferencia": 0.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 0.0,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "134213",
-        "nombre": "Rio Verde EC",
-        "pais": "",
-        "rating": 1500.0,
-        "rd": 350.0,
-        "partidos_jugados": 0,
-        "pj_reales": 0,
-        "form_score": 50.0,
-        "form_local": 50.0,
-        "form_visitante": 50.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "N/A",
-          "cantidad": 0
-        },
-        "ultimos5": {
-          "texto": "N/A",
-          "resultados": []
-        },
-        "goal_trend": {
-          "goles_favor": 0.0,
-          "goles_contra": 0.0,
-          "diferencia": 0.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 0.0,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 64.7,
-        "prob_empate": 19.9,
-        "prob_visitante": 15.4
-      },
-      "diff_elo": 139.5,
-      "confianza": 69.8
-    },
-    {
       "fixture_id": "401939214",
       "fecha": "2026-12-12T13:15:00-05:00",
       "fecha_display": "2026-12-12",
@@ -9933,7 +9933,7 @@
         "nombre": "Falcon",
         "pais": "",
         "rating": 1637.94,
-        "rd": 118.93057374174282,
+        "rd": 119.38633242183661,
         "partidos_jugados": 15,
         "pj_reales": 15,
         "form_score": 50.0,
@@ -11933,7 +11933,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 1.4,
+        "overperformance": 1.2,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -11971,7 +11971,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 0.9,
+        "overperformance": 0.8,
         "vol": 0.06
       },
       "prediccion": {
@@ -12639,7 +12639,7 @@
         "nombre": "Monterrey",
         "pais": "",
         "rating": 1513.03,
-        "rd": 165.65263088220289,
+        "rd": 165.98027766034988,
         "partidos_jugados": 10,
         "pj_reales": 10,
         "form_score": 50.0,
@@ -12910,7 +12910,7 @@
         "nombre": "Saprissa",
         "pais": "Costa Rica",
         "rating": 1613.97,
-        "rd": 137.39453780566683,
+        "rd": 137.78935593207453,
         "partidos_jugados": 13,
         "pj_reales": 13,
         "form_score": 70.6,
