@@ -36856,6 +36856,72 @@
       "estadisticas": null,
       "neutral": false,
       "prediccion_previa": null
+    },
+    {
+      "fixture_id": "401925388",
+      "fecha": "2026-12-14",
+      "fecha_hora_espn": "2026-12-14T14:00Z",
+      "liga_pais": "",
+      "liga_nombre": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "17997",
+        "name": "Kerala"
+      },
+      "equipo_visitante": {
+        "id": "18894",
+        "name": "Punjab FC"
+      },
+      "goles_local": 0,
+      "goles_visitante": 0,
+      "estadisticas": null,
+      "neutral": false,
+      "prediccion_previa": {
+        "fecha": "2026-12-14T09:00:00-05:00",
+        "prob_local": 60.7,
+        "prob_empate": 21.9,
+        "prob_visitante": 17.4,
+        "diff_elo": 55.0,
+        "pj_h": 7,
+        "pj_a": 9,
+        "rating_local": 1509.35,
+        "rating_visitante": 1454.3,
+        "overperformance_h": -1.5,
+        "overperformance_a": -0.9
+      }
+    },
+    {
+      "fixture_id": "401930673",
+      "fecha": "2026-12-14",
+      "fecha_hora_espn": "2026-12-14T09:30Z",
+      "liga_pais": "",
+      "liga_nombre": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "21312",
+        "name": "Rajasthan Utd"
+      },
+      "equipo_visitante": {
+        "id": "134033",
+        "name": "Bengal Utd"
+      },
+      "goles_local": 2,
+      "goles_visitante": 1,
+      "estadisticas": null,
+      "neutral": false,
+      "prediccion_previa": {
+        "fecha": "2026-12-14T04:30:00-05:00",
+        "prob_local": 43.6,
+        "prob_empate": 21.6,
+        "prob_visitante": 34.8,
+        "diff_elo": -66.0,
+        "pj_h": 11,
+        "pj_a": 6,
+        "rating_local": 1470.01,
+        "rating_visitante": 1536.06,
+        "overperformance_h": -5.5,
+        "overperformance_a": 6.5
+      }
     }
   ]
 }
