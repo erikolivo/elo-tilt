@@ -37273,6 +37273,39 @@
       "estadisticas": null,
       "neutral": false,
       "prediccion_previa": null
+    },
+    {
+      "fixture_id": "401930670",
+      "fecha": "2026-12-15",
+      "fecha_hora_espn": "2026-12-15T13:00Z",
+      "liga_pais": "",
+      "liga_nombre": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "134034",
+        "name": "Nagaland"
+      },
+      "equipo_visitante": {
+        "id": "21311",
+        "name": "Sreenidi"
+      },
+      "goles_local": 1,
+      "goles_visitante": 1,
+      "estadisticas": null,
+      "neutral": false,
+      "prediccion_previa": {
+        "fecha": "2026-12-15T08:00:00-05:00",
+        "prob_local": 43.4,
+        "prob_empate": 21.3,
+        "prob_visitante": 35.3,
+        "diff_elo": -81.7,
+        "pj_h": 6,
+        "pj_a": 6,
+        "rating_local": 1671.07,
+        "rating_visitante": 1752.79,
+        "overperformance_h": 4.3,
+        "overperformance_a": -3.7
+      }
     }
   ]
 }
