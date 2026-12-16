@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T09:04:40.863402Z",
+  "generado": "2026-12-16T15:42:57.078844Z",
   "fecha_consulta": "2026-12-16",
   "total": 53,
   "predicciones": [
@@ -818,7 +818,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -0.2,
+        "overperformance": -0.1,
         "vol": 0.06
       },
       "prediccion": {
@@ -1002,7 +1002,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 0.8,
+        "overperformance": 0.6,
         "vol": 0.06
       },
       "prediccion": {
@@ -1118,7 +1118,7 @@
         "nombre": "GVVV",
         "pais": "",
         "rating": 1764.43,
-        "rd": 237.9910447766258,
+        "rd": 238.2191572410571,
         "partidos_jugados": 3,
         "pj_reales": 3,
         "form_score": 100.0,
@@ -2678,7 +2678,7 @@
         "nombre": "Hoek",
         "pais": "",
         "rating": 1767.16,
-        "rd": 300.8563134679704,
+        "rd": 301.03681721916564,
         "partidos_jugados": 1,
         "pj_reales": 1,
         "form_score": 100.0,
@@ -3294,7 +3294,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 4.3,
+        "overperformance": 4.2,
         "vol": 0.06
       },
       "prediccion": {
@@ -4312,98 +4312,6 @@
       "confianza": 100.0
     },
     {
-      "fixture_id": "401942558",
-      "fecha": "2026-12-16T15:00:00-05:00",
-      "fecha_display": "2026-12-16",
-      "hora": "15:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "15720",
-        "nombre": "Atl. San Luis",
-        "pais": "",
-        "rating": 1404.04,
-        "rd": 160.989980311156,
-        "partidos_jugados": 10,
-        "pj_reales": 10,
-        "form_score": 40.5,
-        "form_local": 32.7,
-        "form_visitante": 71.1,
-        "momentum": "stable",
-        "momentum_diff": 0.9,
-        "streak": {
-          "tipo": "L",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "3V 2D",
-          "resultados": [
-            "D",
-            "V",
-            "D",
-            "V",
-            "V"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.5,
-          "goles_contra": 2.1,
-          "diferencia": -0.6
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": -0.2,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "226",
-        "nombre": "Atlante",
-        "pais": "",
-        "rating": 1290.07,
-        "rd": 190.10790700501394,
-        "partidos_jugados": 8,
-        "pj_reales": 8,
-        "form_score": 11.3,
-        "form_local": 50.0,
-        "form_visitante": 3.4,
-        "momentum": "stable",
-        "momentum_diff": -0.5,
-        "streak": {
-          "tipo": "L",
-          "cantidad": 2
-        },
-        "ultimos5": {
-          "texto": "3D 2E",
-          "resultados": [
-            "D",
-            "D",
-            "E",
-            "D",
-            "E"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 0.62,
-          "goles_contra": 2.0,
-          "diferencia": -1.38
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": -0.1,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 67.7,
-        "prob_empate": 20.5,
-        "prob_visitante": 11.8
-      },
-      "diff_elo": 114.0,
-      "confianza": 57.0
-    },
-    {
       "fixture_id": "401931839",
       "fecha": "2026-12-16T15:45:00-05:00",
       "fecha_display": "2026-12-16",
@@ -4493,6 +4401,98 @@
       },
       "diff_elo": -85.1,
       "confianza": 42.5
+    },
+    {
+      "fixture_id": "401942558",
+      "fecha": "2026-12-16T17:00:00-05:00",
+      "fecha_display": "2026-12-16",
+      "hora": "17:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "15720",
+        "nombre": "Atl. San Luis",
+        "pais": "",
+        "rating": 1404.04,
+        "rd": 161.3270632904768,
+        "partidos_jugados": 10,
+        "pj_reales": 10,
+        "form_score": 40.5,
+        "form_local": 32.7,
+        "form_visitante": 71.1,
+        "momentum": "stable",
+        "momentum_diff": 0.9,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "3V 2D",
+          "resultados": [
+            "D",
+            "V",
+            "D",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.5,
+          "goles_contra": 2.1,
+          "diferencia": -0.6
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -0.2,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "226",
+        "nombre": "Atlante",
+        "pais": "",
+        "rating": 1290.07,
+        "rd": 190.39342596938488,
+        "partidos_jugados": 8,
+        "pj_reales": 8,
+        "form_score": 11.3,
+        "form_local": 50.0,
+        "form_visitante": 3.4,
+        "momentum": "stable",
+        "momentum_diff": -0.5,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3D 2E",
+          "resultados": [
+            "D",
+            "D",
+            "E",
+            "D",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.62,
+          "goles_contra": 2.0,
+          "diferencia": -1.38
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -0.1,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 67.7,
+        "prob_empate": 20.5,
+        "prob_visitante": 11.8
+      },
+      "diff_elo": 114.0,
+      "confianza": 57.0
     },
     {
       "fixture_id": "401941991",
