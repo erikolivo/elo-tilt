@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T17:17:21.009893Z",
+  "generado": "2026-12-18T21:32:14.610310Z",
   "fecha_consulta": "2026-12-19",
   "total": 159,
   "predicciones": [
@@ -5061,7 +5061,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 22.0,
+        "overperformance": 22.1,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -9426,98 +9426,6 @@
       "confianza": 72.0
     },
     {
-      "fixture_id": "401932117",
-      "fecha": "2026-12-19T11:00:00-05:00",
-      "fecha_display": "2026-12-19",
-      "hora": "11:00",
-      "liga": "CAF Confederation Cup",
-      "liga_pais": "",
-      "liga_slug": "caf.confed",
-      "equipo_local": {
-        "id": "22348",
-        "nombre": "Durban",
-        "pais": "",
-        "rating": 1448.67,
-        "rd": 105.15,
-        "partidos_jugados": 17,
-        "pj_reales": 17,
-        "form_score": 9.1,
-        "form_local": 28.3,
-        "form_visitante": 15.7,
-        "momentum": "stable",
-        "momentum_diff": -3.1,
-        "streak": {
-          "tipo": "L",
-          "cantidad": 4
-        },
-        "ultimos5": {
-          "texto": "1V 4D",
-          "resultados": [
-            "D",
-            "D",
-            "D",
-            "D",
-            "V"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.07,
-          "goles_contra": 1.27,
-          "diferencia": -0.2
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 1.0,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "18827",
-        "nombre": "Al Ahli Tripoli",
-        "pais": "",
-        "rating": 1910.44,
-        "rd": 173.88,
-        "partidos_jugados": 6,
-        "pj_reales": 6,
-        "form_score": 100.0,
-        "form_local": 100.0,
-        "form_visitante": 100.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "W",
-          "cantidad": 6
-        },
-        "ultimos5": {
-          "texto": "5V",
-          "resultados": [
-            "V",
-            "V",
-            "V",
-            "V",
-            "V"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 3.17,
-          "goles_contra": 0.33,
-          "diferencia": 2.84
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 16.0,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 9.7,
-        "prob_empate": 12.5,
-        "prob_visitante": 77.9
-      },
-      "diff_elo": -461.8,
-      "confianza": 100.0
-    },
-    {
       "fixture_id": "401901981",
       "fecha": "2026-12-19T11:00:00-05:00",
       "fecha_display": "2026-12-19",
@@ -10251,7 +10159,7 @@
         "nombre": "Celta Vigo",
         "pais": "",
         "rating": 1633.23,
-        "rd": 225.32559888854811,
+        "rd": 225.56652011602353,
         "partidos_jugados": 3,
         "pj_reales": 2,
         "form_score": 65.4,
@@ -11721,7 +11629,7 @@
         "nombre": "Argual",
         "pais": "",
         "rating": 1710.73,
-        "rd": 226.38467034270258,
+        "rd": 226.62446568926245,
         "partidos_jugados": 3,
         "pj_reales": 2,
         "form_score": 74.7,
@@ -12107,7 +12015,7 @@
         "nombre": "CRB",
         "pais": "",
         "rating": 1516.99,
-        "rd": 123.76093303597933,
+        "rd": 124.19917166938632,
         "partidos_jugados": 14,
         "pj_reales": 14,
         "form_score": 55.9,
@@ -12593,6 +12501,98 @@
       },
       "diff_elo": 67.9,
       "confianza": 34.0
+    },
+    {
+      "fixture_id": "401932117",
+      "fecha": "2026-12-19T14:00:00-05:00",
+      "fecha_display": "2026-12-19",
+      "hora": "14:00",
+      "liga": "CAF Confederation Cup",
+      "liga_pais": "",
+      "liga_slug": "caf.confed",
+      "equipo_local": {
+        "id": "22348",
+        "nombre": "Durban",
+        "pais": "",
+        "rating": 1448.67,
+        "rd": 105.15,
+        "partidos_jugados": 17,
+        "pj_reales": 17,
+        "form_score": 9.1,
+        "form_local": 28.3,
+        "form_visitante": 15.7,
+        "momentum": "stable",
+        "momentum_diff": -3.1,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "1V 4D",
+          "resultados": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.07,
+          "goles_contra": 1.27,
+          "diferencia": -0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 1.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "18827",
+        "nombre": "Al Ahli Tripoli",
+        "pais": "",
+        "rating": 1910.44,
+        "rd": 173.88,
+        "partidos_jugados": 6,
+        "pj_reales": 6,
+        "form_score": 100.0,
+        "form_local": 100.0,
+        "form_visitante": 100.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 6
+        },
+        "ultimos5": {
+          "texto": "5V",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 3.17,
+          "goles_contra": 0.33,
+          "diferencia": 2.84
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 16.0,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 9.7,
+        "prob_empate": 12.5,
+        "prob_visitante": 77.9
+      },
+      "diff_elo": -461.8,
+      "confianza": 100.0
     },
     {
       "fixture_id": "401875481",
@@ -13248,7 +13248,7 @@
       "liga_slug": "all",
       "equipo_local": {
         "id": "134087",
-        "nombre": "St-Pierre",
+        "nombre": "SP Milizac",
         "pais": "",
         "rating": 1751.76,
         "rd": 251.26,
@@ -13642,7 +13642,7 @@
         "nombre": "Necaxa",
         "pais": "",
         "rating": 1266.65,
-        "rd": 166.3462280750133,
+        "rd": 166.6723918780014,
         "partidos_jugados": 10,
         "pj_reales": 10,
         "form_score": 19.9,
@@ -13728,7 +13728,7 @@
         "nombre": "América-MG",
         "pais": "",
         "rating": 1378.95,
-        "rd": 128.6266694089328,
+        "rd": 129.04825914051864,
         "partidos_jugados": 13,
         "pj_reales": 13,
         "form_score": 53.2,
@@ -14218,7 +14218,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -0.3,
+        "overperformance": -0.2,
         "vol": 0.06
       },
       "prediccion": {
