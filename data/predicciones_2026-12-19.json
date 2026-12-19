@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T16:29:36.027479Z",
+  "generado": "2026-12-19T20:50:54.713215Z",
   "fecha_consulta": "2026-12-19",
   "total": 160,
   "predicciones": [
@@ -11709,6 +11709,172 @@
       "confianza": 100.0
     },
     {
+      "fixture_id": "401939365",
+      "fecha": "2026-12-19T13:00:00-05:00",
+      "fecha_display": "2026-12-19",
+      "hora": "13:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "21776",
+        "nombre": "Democrata SL",
+        "pais": "",
+        "rating": 1500.0,
+        "rd": 350.0,
+        "partidos_jugados": 0,
+        "pj_reales": 0,
+        "form_score": 50.0,
+        "form_local": 50.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "N/A",
+          "cantidad": 0
+        },
+        "ultimos5": {
+          "texto": "N/A",
+          "resultados": []
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 0.0,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "6154",
+        "nombre": "América-MG",
+        "pais": "",
+        "rating": 1378.95,
+        "rd": 131.9616797215897,
+        "partidos_jugados": 13,
+        "pj_reales": 13,
+        "form_score": 53.2,
+        "form_local": 46.0,
+        "form_visitante": 65.2,
+        "momentum": "stable",
+        "momentum_diff": 3.6,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "4V 1D",
+          "resultados": [
+            "D",
+            "V",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.77,
+          "goles_contra": 1.38,
+          "diferencia": -0.61
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -1.5,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 63.3,
+        "prob_empate": 20.3,
+        "prob_visitante": 16.3
+      },
+      "diff_elo": 121.0,
+      "confianza": 60.5
+    },
+    {
+      "fixture_id": "401939213",
+      "fecha": "2026-12-19T13:00:00-05:00",
+      "fecha_display": "2026-12-19",
+      "hora": "13:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "6277",
+        "nombre": "SE Gama",
+        "pais": "",
+        "rating": 1639.5,
+        "rd": 229.75,
+        "partidos_jugados": 2,
+        "pj_reales": 2,
+        "form_score": 50.0,
+        "form_local": 50.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "N/A",
+          "cantidad": 0
+        },
+        "ultimos5": {
+          "texto": "N/A",
+          "resultados": []
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 0.0,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "18399",
+        "nombre": "URT",
+        "pais": "",
+        "rating": 1500.0,
+        "rd": 350.0,
+        "partidos_jugados": 0,
+        "pj_reales": 0,
+        "form_score": 50.0,
+        "form_local": 50.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "N/A",
+          "cantidad": 0
+        },
+        "ultimos5": {
+          "texto": "N/A",
+          "resultados": []
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 0.0,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.0,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 64.7,
+        "prob_empate": 19.9,
+        "prob_visitante": 15.4
+      },
+      "diff_elo": 139.5,
+      "confianza": 69.8
+    },
+    {
       "fixture_id": "401936726",
       "fecha": "2026-12-19T13:00:00-05:00",
       "fecha_display": "2026-12-19",
@@ -11891,172 +12057,6 @@
       "confianza": 70.0
     },
     {
-      "fixture_id": "401939365",
-      "fecha": "2026-12-19T13:00:00-05:00",
-      "fecha_display": "2026-12-19",
-      "hora": "13:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "21776",
-        "nombre": "Democrata SL",
-        "pais": "",
-        "rating": 1500.0,
-        "rd": 350.0,
-        "partidos_jugados": 0,
-        "pj_reales": 0,
-        "form_score": 50.0,
-        "form_local": 50.0,
-        "form_visitante": 50.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "N/A",
-          "cantidad": 0
-        },
-        "ultimos5": {
-          "texto": "N/A",
-          "resultados": []
-        },
-        "goal_trend": {
-          "goles_favor": 0.0,
-          "goles_contra": 0.0,
-          "diferencia": 0.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 0.0,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "6154",
-        "nombre": "América-MG",
-        "pais": "",
-        "rating": 1378.95,
-        "rd": 131.54942725447287,
-        "partidos_jugados": 13,
-        "pj_reales": 13,
-        "form_score": 53.2,
-        "form_local": 46.0,
-        "form_visitante": 65.2,
-        "momentum": "stable",
-        "momentum_diff": 3.6,
-        "streak": {
-          "tipo": "L",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "4V 1D",
-          "resultados": [
-            "D",
-            "V",
-            "V",
-            "V",
-            "V"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 0.77,
-          "goles_contra": 1.38,
-          "diferencia": -0.61
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": -1.5,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 63.3,
-        "prob_empate": 20.3,
-        "prob_visitante": 16.3
-      },
-      "diff_elo": 121.0,
-      "confianza": 60.5
-    },
-    {
-      "fixture_id": "401939213",
-      "fecha": "2026-12-19T13:00:00-05:00",
-      "fecha_display": "2026-12-19",
-      "hora": "13:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "6277",
-        "nombre": "SE Gama",
-        "pais": "",
-        "rating": 1639.5,
-        "rd": 229.75,
-        "partidos_jugados": 2,
-        "pj_reales": 2,
-        "form_score": 50.0,
-        "form_local": 50.0,
-        "form_visitante": 50.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "N/A",
-          "cantidad": 0
-        },
-        "ultimos5": {
-          "texto": "N/A",
-          "resultados": []
-        },
-        "goal_trend": {
-          "goles_favor": 0.0,
-          "goles_contra": 0.0,
-          "diferencia": 0.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 0.0,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "18399",
-        "nombre": "URT",
-        "pais": "",
-        "rating": 1500.0,
-        "rd": 350.0,
-        "partidos_jugados": 0,
-        "pj_reales": 0,
-        "form_score": 50.0,
-        "form_local": 50.0,
-        "form_visitante": 50.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "N/A",
-          "cantidad": 0
-        },
-        "ultimos5": {
-          "texto": "N/A",
-          "resultados": []
-        },
-        "goal_trend": {
-          "goles_favor": 0.0,
-          "goles_contra": 0.0,
-          "diferencia": 0.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 0.0,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 64.7,
-        "prob_empate": 19.9,
-        "prob_visitante": 15.4
-      },
-      "diff_elo": 139.5,
-      "confianza": 69.8
-    },
-    {
       "fixture_id": "401896705",
       "fecha": "2026-12-19T13:00:00-05:00",
       "fecha_display": "2026-12-19",
@@ -12193,7 +12193,7 @@
         "nombre": "CRB",
         "pais": "",
         "rating": 1516.99,
-        "rd": 126.79679975423225,
+        "rd": 127.224581450836,
         "partidos_jugados": 14,
         "pj_reales": 14,
         "form_score": 55.9,
@@ -13325,6 +13325,86 @@
       "confianza": 35.5
     },
     {
+      "fixture_id": "401938996",
+      "fecha": "2026-12-19T15:00:00-05:00",
+      "fecha_display": "2026-12-19",
+      "hora": "15:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "6196",
+        "nombre": "ASA",
+        "pais": "",
+        "rating": 1511.66,
+        "rd": 157.65,
+        "partidos_jugados": 7,
+        "pj_reales": 7,
+        "form_score": 50.0,
+        "form_local": 50.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "N/A",
+          "cantidad": 0
+        },
+        "ultimos5": {
+          "texto": "N/A",
+          "resultados": []
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 0.0,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "134205",
+        "nombre": "Ac. Vitória",
+        "pais": "",
+        "rating": 1473.95,
+        "rd": 106.25,
+        "partidos_jugados": 18,
+        "pj_reales": 18,
+        "form_score": 50.0,
+        "form_local": 50.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "N/A",
+          "cantidad": 0
+        },
+        "ultimos5": {
+          "texto": "N/A",
+          "resultados": []
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 0.0,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.0,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 58.0,
+        "prob_empate": 22.3,
+        "prob_visitante": 19.7
+      },
+      "diff_elo": 37.7,
+      "confianza": 18.9
+    },
+    {
       "fixture_id": "401882762",
       "fecha": "2026-12-19T15:00:00-05:00",
       "fecha_display": "2026-12-19",
@@ -13690,86 +13770,6 @@
       "confianza": 100.0
     },
     {
-      "fixture_id": "401938996",
-      "fecha": "2026-12-19T15:00:00-05:00",
-      "fecha_display": "2026-12-19",
-      "hora": "15:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "6196",
-        "nombre": "ASA",
-        "pais": "",
-        "rating": 1511.66,
-        "rd": 157.65,
-        "partidos_jugados": 7,
-        "pj_reales": 7,
-        "form_score": 50.0,
-        "form_local": 50.0,
-        "form_visitante": 50.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "N/A",
-          "cantidad": 0
-        },
-        "ultimos5": {
-          "texto": "N/A",
-          "resultados": []
-        },
-        "goal_trend": {
-          "goles_favor": 0.0,
-          "goles_contra": 0.0,
-          "diferencia": 0.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 0.0,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "134205",
-        "nombre": "Ac. Vitória",
-        "pais": "",
-        "rating": 1473.95,
-        "rd": 106.25,
-        "partidos_jugados": 18,
-        "pj_reales": 18,
-        "form_score": 50.0,
-        "form_local": 50.0,
-        "form_visitante": 50.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "N/A",
-          "cantidad": 0
-        },
-        "ultimos5": {
-          "texto": "N/A",
-          "resultados": []
-        },
-        "goal_trend": {
-          "goles_favor": 0.0,
-          "goles_contra": 0.0,
-          "diferencia": 0.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 0.0,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 58.0,
-        "prob_empate": 22.3,
-        "prob_visitante": 19.7
-      },
-      "diff_elo": 37.7,
-      "confianza": 18.9
-    },
-    {
       "fixture_id": "401883086",
       "fecha": "2026-12-19T15:00:00-05:00",
       "fecha_display": "2026-12-19",
@@ -14096,7 +14096,7 @@
         "nombre": "Necaxa",
         "pais": "",
         "rating": 1266.65,
-        "rd": 168.6161259536952,
+        "rd": 168.9379073836956,
         "partidos_jugados": 10,
         "pj_reales": 10,
         "form_score": 19.9,
