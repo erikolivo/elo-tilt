@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-19T11:24:27.128549Z",
+  "generado": "2026-12-19T16:27:01.125241Z",
   "fecha_consulta": "2026-12-20",
-  "total": 95,
+  "total": 96,
   "predicciones": [
     {
       "fixture_id": "401913216",
@@ -461,6 +461,96 @@
         "prob_visitante": 62.6
       },
       "diff_elo": -300.7,
+      "confianza": 100.0
+    },
+    {
+      "fixture_id": "401936727",
+      "fecha": "2026-12-20T06:00:00-05:00",
+      "fecha_display": "2026-12-20",
+      "hora": "06:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "133288",
+        "nombre": "Celta Vigo",
+        "pais": "",
+        "rating": 1633.23,
+        "rd": 226.7672869068647,
+        "partidos_jugados": 3,
+        "pj_reales": 2,
+        "form_score": 65.4,
+        "form_local": 65.4,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 2E",
+          "resultados": [
+            "E",
+            "V",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.0,
+          "goles_contra": 0.33,
+          "diferencia": 0.67
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 6.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "21140",
+        "nombre": "Granada",
+        "pais": "",
+        "rating": 1380.28,
+        "rd": 117.15,
+        "partidos_jugados": 14,
+        "pj_reales": 14,
+        "form_score": 8.1,
+        "form_local": 9.3,
+        "form_visitante": 26.8,
+        "momentum": "stable",
+        "momentum_diff": -3.2,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 3
+        },
+        "ultimos5": {
+          "texto": "4D 1E",
+          "resultados": [
+            "D",
+            "D",
+            "D",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.71,
+          "goles_contra": 1.71,
+          "diferencia": -1.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 1.0,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 81.4,
+        "prob_empate": 17.3,
+        "prob_visitante": 1.3
+      },
+      "diff_elo": 253.0,
       "confianza": 100.0
     },
     {
