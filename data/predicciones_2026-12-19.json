@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T03:34:47.073110Z",
+  "generado": "2026-12-19T10:24:16.143726Z",
   "fecha_consulta": "2026-12-19",
   "total": 160,
   "predicciones": [
@@ -1239,7 +1239,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 22.3,
+        "overperformance": 22.2,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -1276,7 +1276,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -4.5,
+        "overperformance": -4.9,
         "vol": 0.06
       },
       "prediccion": {
@@ -1648,88 +1648,6 @@
       },
       "diff_elo": 75.7,
       "confianza": 37.9
-    },
-    {
-      "fixture_id": "401937514",
-      "fecha": "2026-12-19T07:15:00-05:00",
-      "fecha_display": "2026-12-19",
-      "hora": "07:15",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "3885",
-        "nombre": "FC Lahti",
-        "pais": "",
-        "rating": 1497.45,
-        "rd": 256.35,
-        "partidos_jugados": 2,
-        "pj_reales": 2,
-        "form_score": 100.0,
-        "form_local": 100.0,
-        "form_visitante": 50.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "W",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "1V",
-          "resultados": [
-            "V"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 3.0,
-          "goles_contra": 0.0,
-          "diferencia": 3.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 50.2,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "133828",
-        "nombre": "KTP",
-        "pais": "",
-        "rating": 1500.0,
-        "rd": 350.0,
-        "partidos_jugados": 0,
-        "pj_reales": 0,
-        "form_score": 50.0,
-        "form_local": 50.0,
-        "form_visitante": 50.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "N/A",
-          "cantidad": 0
-        },
-        "ultimos5": {
-          "texto": "N/A",
-          "resultados": []
-        },
-        "goal_trend": {
-          "goles_favor": 0.0,
-          "goles_contra": 0.0,
-          "diferencia": 0.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 0.0,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 57.5,
-        "prob_empate": 23.1,
-        "prob_visitante": 19.4
-      },
-      "diff_elo": -2.5,
-      "confianza": 1.3
     },
     {
       "fixture_id": "401879203",
@@ -3296,7 +3214,7 @@
       "confianza": 73.0
     },
     {
-      "fixture_id": "401936049",
+      "fixture_id": "401937514",
       "fecha": "2026-12-19T08:00:00-05:00",
       "fecha_display": "2026-12-19",
       "hora": "08:00",
@@ -3304,13 +3222,13 @@
       "liga_pais": "",
       "liga_slug": "all",
       "equipo_local": {
-        "id": "134014",
-        "nombre": "Jippo",
+        "id": "3885",
+        "nombre": "FC Lahti",
         "pais": "",
-        "rating": 1662.31,
-        "rd": 290.32,
-        "partidos_jugados": 1,
-        "pj_reales": 1,
+        "rating": 1497.45,
+        "rd": 256.35,
+        "partidos_jugados": 2,
+        "pj_reales": 2,
         "form_score": 100.0,
         "form_local": 100.0,
         "form_visitante": 50.0,
@@ -3327,19 +3245,19 @@
           ]
         },
         "goal_trend": {
-          "goles_favor": 4.0,
-          "goles_contra": 1.0,
+          "goles_favor": 3.0,
+          "goles_contra": 0.0,
           "diferencia": 3.0
         },
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 24.3,
+        "overperformance": 50.2,
         "vol": 0.06
       },
       "equipo_visitante": {
-        "id": "132556",
-        "nombre": "Mikkelin",
+        "id": "133828",
+        "nombre": "KTP",
         "pais": "",
         "rating": 1500.0,
         "rd": 350.0,
@@ -3370,12 +3288,12 @@
         "vol": 0.06
       },
       "prediccion": {
-        "prob_local": 69.7,
-        "prob_empate": 19.4,
-        "prob_visitante": 10.9
+        "prob_local": 57.5,
+        "prob_empate": 23.1,
+        "prob_visitante": 19.4
       },
-      "diff_elo": 162.3,
-      "confianza": 81.2
+      "diff_elo": -2.5,
+      "confianza": 1.3
     },
     {
       "fixture_id": "401883082",
@@ -3604,7 +3522,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 8.7,
+        "overperformance": 8.5,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -3642,7 +3560,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 2.4,
+        "overperformance": 2.8,
         "vol": 0.06
       },
       "prediccion": {
@@ -3744,6 +3662,88 @@
       },
       "diff_elo": -153.7,
       "confianza": 76.8
+    },
+    {
+      "fixture_id": "401936049",
+      "fecha": "2026-12-19T08:15:00-05:00",
+      "fecha_display": "2026-12-19",
+      "hora": "08:15",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "134014",
+        "nombre": "Jippo",
+        "pais": "",
+        "rating": 1662.31,
+        "rd": 290.32,
+        "partidos_jugados": 1,
+        "pj_reales": 1,
+        "form_score": 100.0,
+        "form_local": 100.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V",
+          "resultados": [
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 4.0,
+          "goles_contra": 1.0,
+          "diferencia": 3.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 24.3,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "132556",
+        "nombre": "Mikkelin",
+        "pais": "",
+        "rating": 1500.0,
+        "rd": 350.0,
+        "partidos_jugados": 0,
+        "pj_reales": 0,
+        "form_score": 50.0,
+        "form_local": 50.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "N/A",
+          "cantidad": 0
+        },
+        "ultimos5": {
+          "texto": "N/A",
+          "resultados": []
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 0.0,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.0,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 69.7,
+        "prob_empate": 19.4,
+        "prob_visitante": 10.9
+      },
+      "diff_elo": 162.3,
+      "confianza": 81.2
     },
     {
       "fixture_id": "401901983",
@@ -8978,7 +8978,7 @@
         "nombre": "Dorados",
         "pais": "",
         "rating": 1224.73,
-        "rd": 234.29984290624742,
+        "rd": 235.22519181433591,
         "partidos_jugados": 6,
         "pj_reales": 6,
         "form_score": 4.5,
@@ -9050,7 +9050,7 @@
         "vol": 0.06
       },
       "prediccion": {
-        "prob_local": 20.3,
+        "prob_local": 20.4,
         "prob_empate": 14.2,
         "prob_visitante": 65.5
       },
@@ -10251,7 +10251,7 @@
         "nombre": "Celta Vigo",
         "pais": "",
         "rating": 1633.23,
-        "rd": 226.0475922517017,
+        "rd": 226.52764274659887,
         "partidos_jugados": 3,
         "pj_reales": 2,
         "form_score": 65.4,
@@ -10321,9 +10321,9 @@
         "vol": 0.06
       },
       "prediccion": {
-        "prob_local": 81.5,
+        "prob_local": 81.4,
         "prob_empate": 17.3,
-        "prob_visitante": 1.2
+        "prob_visitante": 1.3
       },
       "diff_elo": 253.0,
       "confianza": 100.0
@@ -11721,7 +11721,7 @@
         "nombre": "Argual",
         "pais": "",
         "rating": 1710.73,
-        "rd": 227.10329679351383,
+        "rd": 227.5811204384537,
         "partidos_jugados": 3,
         "pj_reales": 2,
         "form_score": 74.7,
@@ -11889,6 +11889,92 @@
       },
       "diff_elo": -139.9,
       "confianza": 70.0
+    },
+    {
+      "fixture_id": "401939365",
+      "fecha": "2026-12-19T13:00:00-05:00",
+      "fecha_display": "2026-12-19",
+      "hora": "13:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "21776",
+        "nombre": "Democrata SL",
+        "pais": "",
+        "rating": 1500.0,
+        "rd": 350.0,
+        "partidos_jugados": 0,
+        "pj_reales": 0,
+        "form_score": 50.0,
+        "form_local": 50.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "N/A",
+          "cantidad": 0
+        },
+        "ultimos5": {
+          "texto": "N/A",
+          "resultados": []
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 0.0,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "6154",
+        "nombre": "América-MG",
+        "pais": "",
+        "rating": 1378.95,
+        "rd": 130.72102203950487,
+        "partidos_jugados": 13,
+        "pj_reales": 13,
+        "form_score": 53.2,
+        "form_local": 46.0,
+        "form_visitante": 65.2,
+        "momentum": "stable",
+        "momentum_diff": 3.6,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "4V 1D",
+          "resultados": [
+            "D",
+            "V",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.77,
+          "goles_contra": 1.38,
+          "diferencia": -0.61
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -1.5,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 63.3,
+        "prob_empate": 20.3,
+        "prob_visitante": 16.3
+      },
+      "diff_elo": 121.0,
+      "confianza": 60.5
     },
     {
       "fixture_id": "401939213",
@@ -12107,7 +12193,7 @@
         "nombre": "CRB",
         "pais": "",
         "rating": 1516.99,
-        "rd": 125.07104236478064,
+        "rd": 125.93687717687703,
         "partidos_jugados": 14,
         "pj_reales": 14,
         "form_score": 55.9,
@@ -12141,7 +12227,7 @@
         "vol": 0.06
       },
       "prediccion": {
-        "prob_local": 25.7,
+        "prob_local": 25.8,
         "prob_empate": 15.4,
         "prob_visitante": 58.8
       },
@@ -13734,7 +13820,7 @@
         "nombre": "Necaxa",
         "pais": "",
         "rating": 1266.65,
-        "rd": 167.32281211309328,
+        "rd": 167.97071379419972,
         "partidos_jugados": 10,
         "pj_reales": 10,
         "form_score": 19.9,
@@ -13774,92 +13860,6 @@
       },
       "diff_elo": 223.2,
       "confianza": 100.0
-    },
-    {
-      "fixture_id": "401939365",
-      "fecha": "2026-12-19T15:00:00-05:00",
-      "fecha_display": "2026-12-19",
-      "hora": "15:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "21776",
-        "nombre": "Democrata SL",
-        "pais": "",
-        "rating": 1500.0,
-        "rd": 350.0,
-        "partidos_jugados": 0,
-        "pj_reales": 0,
-        "form_score": 50.0,
-        "form_local": 50.0,
-        "form_visitante": 50.0,
-        "momentum": "stable",
-        "momentum_diff": 0.0,
-        "streak": {
-          "tipo": "N/A",
-          "cantidad": 0
-        },
-        "ultimos5": {
-          "texto": "N/A",
-          "resultados": []
-        },
-        "goal_trend": {
-          "goles_favor": 0.0,
-          "goles_contra": 0.0,
-          "diferencia": 0.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 0.0,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "6154",
-        "nombre": "América-MG",
-        "pais": "",
-        "rating": 1378.95,
-        "rd": 129.88733346683804,
-        "partidos_jugados": 13,
-        "pj_reales": 13,
-        "form_score": 53.2,
-        "form_local": 46.0,
-        "form_visitante": 65.2,
-        "momentum": "stable",
-        "momentum_diff": 3.6,
-        "streak": {
-          "tipo": "L",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "4V 1D",
-          "resultados": [
-            "D",
-            "V",
-            "V",
-            "V",
-            "V"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 0.77,
-          "goles_contra": 1.38,
-          "diferencia": -0.61
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": -1.5,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 63.3,
-        "prob_empate": 20.3,
-        "prob_visitante": 16.3
-      },
-      "diff_elo": 121.0,
-      "confianza": 60.5
     },
     {
       "fixture_id": "401883086",
@@ -14088,7 +14088,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -0.3,
+        "overperformance": -0.2,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -14180,7 +14180,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -3.5,
+        "overperformance": -3.4,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -14272,7 +14272,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 1.0,
+        "overperformance": 1.1,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -14548,17 +14548,17 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -17.7,
+        "overperformance": -17.2,
         "vol": 0.06
       },
       "equipo_visitante": {
         "id": "20281",
         "nombre": "Brisbane",
         "pais": "",
-        "rating": 1604.19,
-        "rd": 119.98,
-        "partidos_jugados": 13,
-        "pj_reales": 13,
+        "rating": 1568.84,
+        "rd": 114.3,
+        "partidos_jugados": 14,
+        "pj_reales": 14,
         "form_score": 84.6,
         "form_local": 73.1,
         "form_visitante": 100.0,
@@ -14586,16 +14586,16 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 0.4,
+        "overperformance": 3.6,
         "vol": 0.06
       },
       "prediccion": {
-        "prob_local": 45.5,
-        "prob_empate": 22.7,
-        "prob_visitante": 31.9
+        "prob_local": 49.6,
+        "prob_empate": 22.8,
+        "prob_visitante": 27.6
       },
-      "diff_elo": -20.0,
-      "confianza": 10.0
+      "diff_elo": 15.3,
+      "confianza": 7.7
     }
   ]
 }
