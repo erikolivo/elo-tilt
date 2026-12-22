@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<meta name="build" content="20261222071429">
+<meta name="build" content="20261222133959">
 <title>ELO + Tilt Tracker</title>
 <style>
 :root {
@@ -214,7 +214,7 @@ tr:hover { background: var(--surface2); }
   <div class="stats">
     <div class="stat"><div class="stat-val">12</div><div class="stat-label">Partidos</div></div>
     <div class="stat"><div class="stat-val">1</div><div class="stat-label">Ligas</div></div>
-    <div class="stat"><div class="stat-val" id="statAciertos" data-global="66.9%" data-global-title="5342/7988 calificados (últimos 90 días)" title="5342/7988 calificados (últimos 90 días)">66.9%</div><div class="stat-label">% Aciertos</div></div>
+    <div class="stat"><div class="stat-val" id="statAciertos" data-global="66.9%" data-global-title="5342/7990 calificados (últimos 90 días)" title="5342/7990 calificados (últimos 90 días)">66.9%</div><div class="stat-label">% Aciertos</div></div>
   </div>
 
   <div class="controls">
@@ -272,15 +272,15 @@ tr:hover { background: var(--surface2); }
   <td class="ex-elo elite">1730 <span class="pj-count">8PJ</span></td>
   <td class="ex-forma high">78</td>
   <td class="ex-racha"><span class="ultimos5" title="4V 1E"><span class="u5-e">E</span><span class="u5-v">V</span><span class="u5-v">V</span><span class="u5-v">V</span><span class="u5-v">V</span></span> <span class="op-badge" title="Sobre-rendimiento vs ELO esperado" style="color:#94a3b8">+7</span></td>
-  <td class="ex-marcador marcador-vivo">0 - 0</td>
-  <td class="ex-minuto marcador-vivo">44'</td>
+  <td class="ex-marcador marcador-finalizado">0 - 0</td>
+  <td class="ex-minuto marcador-finalizado">FIN</td>
   <td class="ex-visitante"><a href="https://www.espn.com/soccer/match/_/gameId/401925379" target="_blank">Punjab FC</a></td>
   <td class="ex-elo average">1461 <span class="pj-count">10PJ</span></td>
   <td class="ex-forma mid">54</td>
   <td class="ex-racha"><span class="ultimos5" title="1V 2D 2E"><span class="u5-e">E</span><span class="u5-v">V</span><span class="u5-d">D</span><span class="u5-e">E</span><span class="u5-d">D</span></span> </td>
   <td class="ex-diff" style="color:#22c55e">+270</td>
   <td class="ex-pred best" title="Código por Elo: dif +270 + 50 local = +320 | Prob. modelo: 82% | 17% | 1%">1</td>
-  <td class="ex-acierto acierto-parcial-fail" title="Provisional -- puede cambiar mientras el partido siga en curso">✗</td>
+  <td class="ex-acierto acierto-fail" title="">✗</td>
   <td><button class="expand-btn" onclick="toggleDetalle('401925379')">▾</button></td>
 </tr>
 <tr class="detail-row" id="detail-401925379" style="display:none">
@@ -340,15 +340,15 @@ tr:hover { background: var(--surface2); }
   <td class="ex-elo average">1451 <span class="pj-count">12PJ</span></td>
   <td class="ex-forma mid">67</td>
   <td class="ex-racha"><span class="ultimos5" title="3V 1D 1E"><span class="u5-e">E</span><span class="u5-v">V</span><span class="u5-v">V</span><span class="u5-d">D</span><span class="u5-v">V</span></span> <span class="op-badge" title="Sobre-rendimiento vs ELO esperado" style="color:#94a3b8">+3</span></td>
-  <td class="ex-marcador ">?</td>
-  <td class="ex-minuto "></td>
+  <td class="ex-marcador marcador-finalizado">2 - 1</td>
+  <td class="ex-minuto marcador-finalizado">FIN</td>
   <td class="ex-visitante"><a href="https://www.espn.com/soccer/match/_/gameId/401925378" target="_blank">Mohun Bagan</a></td>
   <td class="ex-elo average">1547 <span class="pj-count">10PJ</span></td>
   <td class="ex-forma mid">48</td>
   <td class="ex-racha"><span class="ultimos5" title="2V 1D 2E"><span class="u5-e">E</span><span class="u5-d">D</span><span class="u5-e">E</span><span class="u5-v">V</span><span class="u5-v">V</span></span> <span class="op-badge" title="Sobre-rendimiento vs ELO esperado" style="color:#94a3b8">+5</span></td>
   <td class="ex-diff" style="color:#ef4444">-96</td>
   <td class="ex-pred best" title="Código por Elo: dif -96 + 50 local = -46 | Prob. modelo: 43% | 21% | 36%">X2</td>
-  <td class="ex-acierto " title=""></td>
+  <td class="ex-acierto acierto-fail" title="">✗</td>
   <td><button class="expand-btn" onclick="toggleDetalle('401925378')">▾</button></td>
 </tr>
 <tr class="detail-row" id="detail-401925378" style="display:none">
@@ -515,7 +515,7 @@ tr:hover { background: var(--surface2); }
   <td class="ex-visitante"><a href="https://www.espn.com/soccer/match/_/gameId/401936555" target="_blank">Arsenal U21</a><span class="badge-prov" title="Rating provisional (menos de 10 partidos)">PROV</span></td>
   <td class="ex-elo above">1582 <span class="pj-count">3PJ</span></td>
   <td class="ex-forma high">81</td>
-  <td class="ex-racha"><span class="ultimos5" title="2V 1D"><span class="u5-v">V</span><span class="u5-v">V</span><span class="u5-d">D</span></span> <span class="op-badge" title="Sobre-rendimiento vs ELO esperado" style="color:#94a3b8">+10</span></td>
+  <td class="ex-racha"><span class="ultimos5" title="2V 1D"><span class="u5-v">V</span><span class="u5-v">V</span><span class="u5-d">D</span></span> <span class="op-badge" title="Sobre-rendimiento vs ELO esperado" style="color:#22c55e">+10</span></td>
   <td class="ex-diff" style="color:#ef4444">-45</td>
   <td class="ex-pred best" title="Código por Elo: dif -45 + 50 local = +5 | Prob. modelo: 45% | 22% | 33%">12</td>
   <td class="ex-acierto " title=""></td>
@@ -532,7 +532,7 @@ tr:hover { background: var(--surface2); }
       <div class="detail-team">
         <strong>Arsenal U21</strong>
         <span class="mom-stable">— Momentum (+0.0)</span>
-        <span class="op-pos">Overperf: +10.0</span>
+        <span class="op-pos">Overperf: +10.1</span>
       </div>
     </div>
   </td>
