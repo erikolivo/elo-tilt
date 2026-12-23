@@ -53910,6 +53910,39 @@
       "estadisticas": null,
       "neutral": false,
       "prediccion_previa": null
+    },
+    {
+      "fixture_id": "401945375",
+      "fecha": "2026-12-23",
+      "fecha_hora_espn": "2026-12-23T13:00Z",
+      "liga_pais": "",
+      "liga_nombre": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "17715",
+        "name": "Maringá"
+      },
+      "equipo_visitante": {
+        "id": "134303",
+        "name": "Gremio Prudente"
+      },
+      "goles_local": 2,
+      "goles_visitante": 0,
+      "estadisticas": null,
+      "neutral": false,
+      "prediccion_previa": {
+        "fecha": "2026-12-23T08:00:00-05:00",
+        "prob_local": 60.6,
+        "prob_empate": 21.6,
+        "prob_visitante": 17.8,
+        "diff_elo": 65.2,
+        "pj_h": 3,
+        "pj_a": 18,
+        "rating_local": 1579.42,
+        "rating_visitante": 1514.22,
+        "overperformance_h": 0.0,
+        "overperformance_a": 0.0
+      }
     }
   ]
 }
