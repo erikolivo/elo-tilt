@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-22T18:39:10.659413Z",
+  "generado": "2026-12-23T00:58:30.201669Z",
   "fecha_consulta": "2026-12-23",
-  "total": 14,
+  "total": 15,
   "predicciones": [
     {
       "fixture_id": "401939313",
@@ -574,7 +574,7 @@
         "nombre": "Jaiba Brava",
         "pais": "",
         "rating": 1361.31,
-        "rd": 193.36357334611083,
+        "rd": 193.9246604195932,
         "partidos_jugados": 7,
         "pj_reales": 7,
         "form_score": 19.8,
@@ -790,7 +790,7 @@
         "nombre": "Puebla",
         "pais": "",
         "rating": 1330.87,
-        "rd": 161.68561902214512,
+        "rd": 162.35601817510093,
         "partidos_jugados": 12,
         "pj_reales": 12,
         "form_score": 26.5,
@@ -820,7 +820,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 3.7,
+        "overperformance": 3.6,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -882,7 +882,7 @@
         "nombre": "Queretaro",
         "pais": "",
         "rating": 1241.81,
-        "rd": 159.00790037134118,
+        "rd": 159.68963206304127,
         "partidos_jugados": 13,
         "pj_reales": 13,
         "form_score": 15.8,
@@ -912,7 +912,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 0.5,
+        "overperformance": 0.1,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -950,7 +950,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -2.4,
+        "overperformance": -1.0,
         "vol": 0.06
       },
       "prediccion": {
@@ -974,7 +974,7 @@
         "nombre": "Santos",
         "pais": "",
         "rating": 1492.03,
-        "rd": 217.49701134402622,
+        "rd": 218.49369978206494,
         "partidos_jugados": 8,
         "pj_reales": 8,
         "form_score": 75.1,
@@ -1004,7 +1004,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -12.1,
+        "overperformance": -10.8,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -1012,7 +1012,7 @@
         "nombre": "CA Hidalgo",
         "pais": "",
         "rating": 1503.09,
-        "rd": 169.1016971095385,
+        "rd": 169.7427876598013,
         "partidos_jugados": 10,
         "pj_reales": 10,
         "form_score": 47.2,
@@ -1046,12 +1046,94 @@
         "vol": 0.06
       },
       "prediccion": {
-        "prob_local": 52.7,
+        "prob_local": 52.9,
         "prob_empate": 22.9,
-        "prob_visitante": 24.4
+        "prob_visitante": 24.2
       },
       "diff_elo": -11.1,
       "confianza": 5.5
+    },
+    {
+      "fixture_id": "401939382",
+      "fecha": "2026-12-23T15:00:00-05:00",
+      "fecha_display": "2026-12-23",
+      "hora": "15:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "9460",
+        "nombre": "Uberlândia",
+        "pais": "",
+        "rating": 1538.42,
+        "rd": 223.22,
+        "partidos_jugados": 2,
+        "pj_reales": 2,
+        "form_score": 50.0,
+        "form_local": 50.0,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "N/A",
+          "cantidad": 0
+        },
+        "ultimos5": {
+          "texto": "N/A",
+          "resultados": []
+        },
+        "goal_trend": {
+          "goles_favor": 0.0,
+          "goles_contra": 0.0,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "18399",
+        "nombre": "URT",
+        "pais": "",
+        "rating": 1377.5,
+        "rd": 277.0,
+        "partidos_jugados": 1,
+        "pj_reales": 1,
+        "form_score": 0.0,
+        "form_local": 50.0,
+        "form_visitante": 0.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1D",
+          "resultados": [
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.0,
+          "goles_contra": 2.0,
+          "diferencia": -1.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -22.2,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 71.5,
+        "prob_empate": 19.4,
+        "prob_visitante": 9.1
+      },
+      "diff_elo": 160.9,
+      "confianza": 80.5
     },
     {
       "fixture_id": "401942563",
@@ -1066,7 +1148,7 @@
         "nombre": "Venados",
         "pais": "",
         "rating": 1427.31,
-        "rd": 166.53403215073644,
+        "rd": 167.18509896165494,
         "partidos_jugados": 9,
         "pj_reales": 9,
         "form_score": 21.6,
@@ -1134,11 +1216,11 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 20.4,
+        "overperformance": 19.7,
         "vol": 0.06
       },
       "prediccion": {
-        "prob_local": 21.8,
+        "prob_local": 21.9,
         "prob_empate": 17.0,
         "prob_visitante": 61.1
       },
