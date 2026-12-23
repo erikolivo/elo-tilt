@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-23T18:35:58.716542Z",
+  "generado": "2026-12-23T23:56:32.441164Z",
   "fecha_consulta": "2026-12-23",
   "total": 15,
   "predicciones": [
@@ -860,6 +860,98 @@
       "confianza": 80.5
     },
     {
+      "fixture_id": "401942562",
+      "fecha": "2026-12-23T16:00:00-05:00",
+      "fecha_display": "2026-12-23",
+      "hora": "16:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "222",
+        "nombre": "Queretaro",
+        "pais": "",
+        "rating": 1241.81,
+        "rd": 161.3813623323565,
+        "partidos_jugados": 13,
+        "pj_reales": 13,
+        "form_score": 15.8,
+        "form_local": 62.2,
+        "form_visitante": 13.3,
+        "momentum": "stable",
+        "momentum_diff": -0.4,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 3
+        },
+        "ultimos5": {
+          "texto": "2V 3D",
+          "resultados": [
+            "D",
+            "D",
+            "D",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.9,
+          "goles_contra": 1.9,
+          "diferencia": -1.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.2,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "226",
+        "nombre": "Atlante",
+        "pais": "",
+        "rating": 1388.35,
+        "rd": 172.9,
+        "partidos_jugados": 9,
+        "pj_reales": 9,
+        "form_score": 46.6,
+        "form_local": 50.0,
+        "form_visitante": 42.6,
+        "momentum": "stable",
+        "momentum_diff": 1.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 3D 1E",
+          "resultados": [
+            "V",
+            "D",
+            "D",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.78,
+          "goles_contra": 1.89,
+          "diferencia": -1.11
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -1.0,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 37.7,
+        "prob_empate": 19.8,
+        "prob_visitante": 42.5
+      },
+      "diff_elo": -146.5,
+      "confianza": 73.3
+    },
+    {
       "fixture_id": "401942560",
       "fecha": "2026-12-23T16:00:00-05:00",
       "fecha_display": "2026-12-23",
@@ -950,98 +1042,6 @@
       },
       "diff_elo": -29.0,
       "confianza": 14.5
-    },
-    {
-      "fixture_id": "401942562",
-      "fecha": "2026-12-23T16:00:00-05:00",
-      "fecha_display": "2026-12-23",
-      "hora": "16:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "222",
-        "nombre": "Queretaro",
-        "pais": "",
-        "rating": 1241.81,
-        "rd": 161.04443797996802,
-        "partidos_jugados": 13,
-        "pj_reales": 13,
-        "form_score": 15.8,
-        "form_local": 62.2,
-        "form_visitante": 13.3,
-        "momentum": "stable",
-        "momentum_diff": -0.4,
-        "streak": {
-          "tipo": "L",
-          "cantidad": 3
-        },
-        "ultimos5": {
-          "texto": "2V 3D",
-          "resultados": [
-            "D",
-            "D",
-            "D",
-            "V",
-            "V"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 0.9,
-          "goles_contra": 1.9,
-          "diferencia": -1.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 0.0,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "226",
-        "nombre": "Atlante",
-        "pais": "",
-        "rating": 1388.35,
-        "rd": 172.9,
-        "partidos_jugados": 9,
-        "pj_reales": 9,
-        "form_score": 46.6,
-        "form_local": 50.0,
-        "form_visitante": 42.6,
-        "momentum": "stable",
-        "momentum_diff": 1.0,
-        "streak": {
-          "tipo": "W",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "1V 3D 1E",
-          "resultados": [
-            "V",
-            "D",
-            "D",
-            "E",
-            "D"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 0.78,
-          "goles_contra": 1.89,
-          "diferencia": -1.11
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": -1.0,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 37.7,
-        "prob_empate": 19.8,
-        "prob_visitante": 42.5
-      },
-      "diff_elo": -146.5,
-      "confianza": 73.3
     },
     {
       "fixture_id": "401942555",
@@ -1148,7 +1148,7 @@
         "nombre": "Venados",
         "pais": "",
         "rating": 1427.31,
-        "rd": 168.47968487532856,
+        "rd": 168.801780028849,
         "partidos_jugados": 9,
         "pj_reales": 9,
         "form_score": 21.6,
@@ -1178,7 +1178,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 3.8,
+        "overperformance": 3.7,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -1216,13 +1216,13 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 19.8,
+        "overperformance": 19.2,
         "vol": 0.06
       },
       "prediccion": {
-        "prob_local": 21.9,
+        "prob_local": 22.0,
         "prob_empate": 17.0,
-        "prob_visitante": 61.1
+        "prob_visitante": 61.0
       },
       "diff_elo": -265.2,
       "confianza": 100.0
