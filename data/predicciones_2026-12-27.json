@@ -1,0 +1,2031 @@
+{
+  "generado": "2026-12-26T09:20:15.381483Z",
+  "fecha_consulta": "2026-12-27",
+  "total": 22,
+  "predicciones": [
+    {
+      "fixture_id": "401913214",
+      "fecha": "2026-12-27T00:50:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "00:50",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "20286",
+        "nombre": "Adelaide Utd",
+        "pais": "",
+        "rating": 1288.08,
+        "rd": 98.7,
+        "partidos_jugados": 21,
+        "pj_reales": 19,
+        "form_score": 17.1,
+        "form_local": 9.3,
+        "form_visitante": 34.6,
+        "momentum": "stable",
+        "momentum_diff": -1.2,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "3D 2E",
+          "resultados": [
+            "D",
+            "E",
+            "D",
+            "D",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.5,
+          "goles_contra": 1.33,
+          "diferencia": -0.83
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -8.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "21991",
+        "nombre": "CC Mariners",
+        "pais": "",
+        "rating": 1466.71,
+        "rd": 106.9,
+        "partidos_jugados": 16,
+        "pj_reales": 14,
+        "form_score": 59.7,
+        "form_local": 26.9,
+        "form_visitante": 100.0,
+        "momentum": "stable",
+        "momentum_diff": -1.5,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "3V 2D",
+          "resultados": [
+            "V",
+            "D",
+            "D",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.33,
+          "goles_contra": 1.17,
+          "diferencia": 1.16
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 23.0,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 26.7,
+        "prob_empate": 19.0,
+        "prob_visitante": 54.3
+      },
+      "diff_elo": -178.6,
+      "confianza": 89.3
+    },
+    {
+      "fixture_id": "401892115",
+      "fecha": "2026-12-27T02:00:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "02:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "11143",
+        "nombre": "Melbourne C",
+        "pais": "",
+        "rating": 1588.36,
+        "rd": 114.91,
+        "partidos_jugados": 14,
+        "pj_reales": 13,
+        "form_score": 61.1,
+        "form_local": 67.1,
+        "form_visitante": 56.6,
+        "momentum": "stable",
+        "momentum_diff": 1.7,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "3V 1D 1E",
+          "resultados": [
+            "E",
+            "V",
+            "D",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.0,
+          "goles_contra": 1.11,
+          "diferencia": -0.11
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -1.5,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "22344",
+        "nombre": "Auckland",
+        "pais": "",
+        "rating": 1412.27,
+        "rd": 153.76,
+        "partidos_jugados": 8,
+        "pj_reales": 7,
+        "form_score": 61.9,
+        "form_local": 50.6,
+        "form_visitante": 59.3,
+        "momentum": "stable",
+        "momentum_diff": 3.5,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "V",
+            "E",
+            "D",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.43,
+          "goles_contra": 2.14,
+          "diferencia": -0.71
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 6.2,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 72.8,
+        "prob_empate": 19.1,
+        "prob_visitante": 8.2
+      },
+      "diff_elo": 176.1,
+      "confianza": 88.0
+    },
+    {
+      "fixture_id": "401892114",
+      "fecha": "2026-12-27T04:00:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "04:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "5321",
+        "nombre": "Adelaide Utd",
+        "pais": "",
+        "rating": 1288.08,
+        "rd": 98.7,
+        "partidos_jugados": 21,
+        "pj_reales": 19,
+        "form_score": 26.3,
+        "form_local": 24.7,
+        "form_visitante": 45.9,
+        "momentum": "stable",
+        "momentum_diff": 1.0,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 3D 1E",
+          "resultados": [
+            "E",
+            "D",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.47,
+          "goles_contra": 1.93,
+          "diferencia": -0.46
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 2.5,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "5325",
+        "nombre": "CC Mariners",
+        "pais": "",
+        "rating": 1466.71,
+        "rd": 106.9,
+        "partidos_jugados": 16,
+        "pj_reales": 14,
+        "form_score": 46.6,
+        "form_local": 13.4,
+        "form_visitante": 49.0,
+        "momentum": "stable",
+        "momentum_diff": 1.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 3D 1E",
+          "resultados": [
+            "V",
+            "D",
+            "D",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.2,
+          "goles_contra": 2.2,
+          "diferencia": -1.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -18.8,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 33.7,
+        "prob_empate": 19.0,
+        "prob_visitante": 47.3
+      },
+      "diff_elo": -178.6,
+      "confianza": 89.3
+    },
+    {
+      "fixture_id": "401899473",
+      "fecha": "2026-12-27T06:30:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "06:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "2573",
+        "nombre": "Modena",
+        "pais": "",
+        "rating": 1656.85,
+        "rd": 94.19,
+        "partidos_jugados": 20,
+        "pj_reales": 20,
+        "form_score": 83.4,
+        "form_local": 97.3,
+        "form_visitante": 63.6,
+        "momentum": "stable",
+        "momentum_diff": 0.8,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "4V 1D",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.8,
+          "goles_contra": 0.67,
+          "diferencia": 1.13
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 3.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "2923",
+        "nombre": "Palermo",
+        "pais": "",
+        "rating": 1732.68,
+        "rd": 102.68,
+        "partidos_jugados": 23,
+        "pj_reales": 23,
+        "form_score": 79.3,
+        "form_local": 87.7,
+        "form_visitante": 59.3,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 3E",
+          "resultados": [
+            "V",
+            "E",
+            "V",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.4,
+          "goles_contra": 1.2,
+          "diferencia": 1.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -1.6,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 45.9,
+        "prob_empate": 21.4,
+        "prob_visitante": 32.7
+      },
+      "diff_elo": -75.8,
+      "confianza": 37.9
+    },
+    {
+      "fixture_id": "401878299",
+      "fecha": "2026-12-27T07:00:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "07:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "262",
+        "nombre": "Hearts",
+        "pais": "",
+        "rating": 1615.71,
+        "rd": 84.71,
+        "partidos_jugados": 30,
+        "pj_reales": 30,
+        "form_score": 57.1,
+        "form_local": 81.1,
+        "form_visitante": 51.6,
+        "momentum": "stable",
+        "momentum_diff": -0.1,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "4V 1D",
+          "resultados": [
+            "D",
+            "V",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.4,
+          "goles_contra": 1.53,
+          "diferencia": 0.87
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -5.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "258",
+        "nombre": "Hibernian",
+        "pais": "",
+        "rating": 1475.98,
+        "rd": 89.45,
+        "partidos_jugados": 24,
+        "pj_reales": 24,
+        "form_score": 43.1,
+        "form_local": 35.8,
+        "form_visitante": 69.3,
+        "momentum": "stable",
+        "momentum_diff": -0.3,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "E",
+            "D",
+            "V",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.33,
+          "goles_contra": 1.53,
+          "diferencia": -0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -2.0,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 71.3,
+        "prob_empate": 19.9,
+        "prob_visitante": 8.8
+      },
+      "diff_elo": 139.7,
+      "confianza": 69.9
+    },
+    {
+      "fixture_id": "401878901",
+      "fecha": "2026-12-27T07:30:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "07:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "441",
+        "nombre": "Anderlecht",
+        "pais": "",
+        "rating": 1729.49,
+        "rd": 89.63,
+        "partidos_jugados": 26,
+        "pj_reales": 26,
+        "form_score": 83.9,
+        "form_local": 75.4,
+        "form_visitante": 88.1,
+        "momentum": "stable",
+        "momentum_diff": 0.2,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "4V 1D",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.93,
+          "goles_contra": 0.87,
+          "diferencia": 1.06
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 4.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "936",
+        "nombre": "Sint-Truidense",
+        "pais": "",
+        "rating": 1537.51,
+        "rd": 95.61,
+        "partidos_jugados": 21,
+        "pj_reales": 21,
+        "form_score": 60.9,
+        "form_local": 75.7,
+        "form_visitante": 34.7,
+        "momentum": "stable",
+        "momentum_diff": 0.4,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 1D 2E",
+          "resultados": [
+            "V",
+            "D",
+            "E",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.87,
+          "goles_contra": 1.67,
+          "diferencia": 0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -7.5,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 77.8,
+        "prob_empate": 18.7,
+        "prob_visitante": 3.5
+      },
+      "diff_elo": 192.0,
+      "confianza": 96.0
+    },
+    {
+      "fixture_id": "401878736",
+      "fecha": "2026-12-27T09:00:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "09:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "388",
+        "nombre": "Coventry",
+        "pais": "",
+        "rating": 1507.33,
+        "rd": 94.58,
+        "partidos_jugados": 20,
+        "pj_reales": 20,
+        "form_score": 33.3,
+        "form_local": 51.3,
+        "form_visitante": 23.6,
+        "momentum": "stable",
+        "momentum_diff": -2.1,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 3D 1E",
+          "resultados": [
+            "E",
+            "D",
+            "D",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.2,
+          "goles_contra": 2.2,
+          "diferencia": -1.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 2.2,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "363",
+        "nombre": "Chelsea",
+        "pais": "",
+        "rating": 1673.38,
+        "rd": 89.02,
+        "partidos_jugados": 23,
+        "pj_reales": 23,
+        "form_score": 37.2,
+        "form_local": 47.5,
+        "form_visitante": 30.9,
+        "momentum": "stable",
+        "momentum_diff": 1.3,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "D",
+            "E",
+            "V",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.93,
+          "goles_contra": 1.73,
+          "diferencia": 0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -0.6,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 34.9,
+        "prob_empate": 19.3,
+        "prob_visitante": 45.8
+      },
+      "diff_elo": -166.1,
+      "confianza": 83.0
+    },
+    {
+      "fixture_id": "401899479",
+      "fecha": "2026-12-27T09:00:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "09:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "3345",
+        "nombre": "Arezzo",
+        "pais": "",
+        "rating": 1460.23,
+        "rd": 90.6,
+        "partidos_jugados": 21,
+        "pj_reales": 21,
+        "form_score": 64.9,
+        "form_local": 78.8,
+        "form_visitante": 46.3,
+        "momentum": "stable",
+        "momentum_diff": 3.9,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "3V 1D 1E",
+          "resultados": [
+            "E",
+            "V",
+            "V",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.67,
+          "goles_contra": 1.47,
+          "diferencia": -0.8
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -3.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "120",
+        "nombre": "Vicenza",
+        "pais": "",
+        "rating": 1327.73,
+        "rd": 98.88,
+        "partidos_jugados": 20,
+        "pj_reales": 20,
+        "form_score": 13.8,
+        "form_local": 8.0,
+        "form_visitante": 44.4,
+        "momentum": "stable",
+        "momentum_diff": -1.1,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3D 2E",
+          "resultados": [
+            "D",
+            "D",
+            "E",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.0,
+          "goles_contra": 1.93,
+          "diferencia": -0.93
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -3.9,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 72.9,
+        "prob_empate": 20.1,
+        "prob_visitante": 7.0
+      },
+      "diff_elo": 132.5,
+      "confianza": 66.2
+    },
+    {
+      "fixture_id": "401899477",
+      "fecha": "2026-12-27T09:00:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "09:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "3257",
+        "nombre": "Catanzaro",
+        "pais": "",
+        "rating": 1453.48,
+        "rd": 100.65,
+        "partidos_jugados": 18,
+        "pj_reales": 18,
+        "form_score": 48.3,
+        "form_local": 66.4,
+        "form_visitante": 31.3,
+        "momentum": "stable",
+        "momentum_diff": -0.6,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 1D 2E",
+          "resultados": [
+            "E",
+            "D",
+            "V",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.27,
+          "goles_contra": 1.6,
+          "diferencia": -0.33
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.7,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "2574",
+        "nombre": "Empoli",
+        "pais": "",
+        "rating": 1353.25,
+        "rd": 93.19,
+        "partidos_jugados": 20,
+        "pj_reales": 20,
+        "form_score": 47.5,
+        "form_local": 50.2,
+        "form_visitante": 18.5,
+        "momentum": "stable",
+        "momentum_diff": 2.8,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 2D 2E",
+          "resultados": [
+            "V",
+            "D",
+            "D",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.13,
+          "goles_contra": 2.07,
+          "diferencia": -0.94
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -10.8,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 68.2,
+        "prob_empate": 20.8,
+        "prob_visitante": 10.9
+      },
+      "diff_elo": 100.2,
+      "confianza": 50.1
+    },
+    {
+      "fixture_id": "401899475",
+      "fecha": "2026-12-27T09:00:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "09:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "4050",
+        "nombre": "Cremonese",
+        "pais": "",
+        "rating": 1594.15,
+        "rd": 85.46,
+        "partidos_jugados": 25,
+        "pj_reales": 25,
+        "form_score": 53.3,
+        "form_local": 44.0,
+        "form_visitante": 61.3,
+        "momentum": "stable",
+        "momentum_diff": -0.4,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "1V 4E",
+          "resultados": [
+            "E",
+            "E",
+            "E",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.4,
+          "goles_contra": 1.0,
+          "diferencia": 0.4
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -1.5,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "3346",
+        "nombre": "Ascoli",
+        "pais": "",
+        "rating": 1521.67,
+        "rd": 93.52,
+        "partidos_jugados": 20,
+        "pj_reales": 20,
+        "form_score": 31.7,
+        "form_local": 39.6,
+        "form_visitante": 44.3,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 1D 3E",
+          "resultados": [
+            "D",
+            "E",
+            "E",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.6,
+          "goles_contra": 1.33,
+          "diferencia": 0.27
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -1.9,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 63.6,
+        "prob_empate": 21.5,
+        "prob_visitante": 14.9
+      },
+      "diff_elo": 72.5,
+      "confianza": 36.2
+    },
+    {
+      "fixture_id": "401899474",
+      "fecha": "2026-12-27T09:00:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "09:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "3991",
+        "nombre": "Mantova",
+        "pais": "",
+        "rating": 1608.14,
+        "rd": 92.42,
+        "partidos_jugados": 21,
+        "pj_reales": 21,
+        "form_score": 80.1,
+        "form_local": 53.6,
+        "form_visitante": 88.2,
+        "momentum": "stable",
+        "momentum_diff": 2.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "3V 2E",
+          "resultados": [
+            "V",
+            "E",
+            "V",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.6,
+          "goles_contra": 1.13,
+          "diferencia": 0.47
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "3952",
+        "nombre": "Padova",
+        "pais": "",
+        "rating": 1380.82,
+        "rd": 92.97,
+        "partidos_jugados": 20,
+        "pj_reales": 20,
+        "form_score": 46.4,
+        "form_local": 63.3,
+        "form_visitante": 10.6,
+        "momentum": "stable",
+        "momentum_diff": 1.2,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 3D 1E",
+          "resultados": [
+            "V",
+            "D",
+            "D",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.07,
+          "goles_contra": 1.4,
+          "diferencia": -0.33
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 2.7,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 81.2,
+        "prob_empate": 17.8,
+        "prob_visitante": 1.0
+      },
+      "diff_elo": 227.3,
+      "confianza": 100.0
+    },
+    {
+      "fixture_id": "401899471",
+      "fecha": "2026-12-27T09:00:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "09:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "11139",
+        "nombre": "Sudtirol",
+        "pais": "",
+        "rating": 1512.3,
+        "rd": 91.2,
+        "partidos_jugados": 22,
+        "pj_reales": 22,
+        "form_score": 85.3,
+        "form_local": 64.4,
+        "form_visitante": 75.7,
+        "momentum": "stable",
+        "momentum_diff": 3.8,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 3
+        },
+        "ultimos5": {
+          "texto": "3V 1D 1E",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.13,
+          "goles_contra": 1.33,
+          "diferencia": -0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -2.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "3988",
+        "nombre": "Carrarese",
+        "pais": "",
+        "rating": 1545.18,
+        "rd": 92.34,
+        "partidos_jugados": 20,
+        "pj_reales": 20,
+        "form_score": 66.1,
+        "form_local": 73.3,
+        "form_visitante": 63.2,
+        "momentum": "stable",
+        "momentum_diff": -0.7,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2E",
+          "resultados": [
+            "E",
+            "E",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.27,
+          "goles_contra": 0.93,
+          "diferencia": 0.34
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 2.8,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 50.7,
+        "prob_empate": 22.4,
+        "prob_visitante": 27.0
+      },
+      "diff_elo": -32.9,
+      "confianza": 16.4
+    },
+    {
+      "fixture_id": "401899470",
+      "fecha": "2026-12-27T09:00:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "09:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "11137",
+        "nombre": "Virtus Entella",
+        "pais": "",
+        "rating": 1334.02,
+        "rd": 92.62,
+        "partidos_jugados": 21,
+        "pj_reales": 21,
+        "form_score": 8.1,
+        "form_local": 31.0,
+        "form_visitante": 4.9,
+        "momentum": "stable",
+        "momentum_diff": -3.1,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 3
+        },
+        "ultimos5": {
+          "texto": "4D 1E",
+          "resultados": [
+            "D",
+            "D",
+            "D",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.6,
+          "goles_contra": 1.53,
+          "diferencia": -0.93
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.7,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "4059",
+        "nombre": "Benevento",
+        "pais": "",
+        "rating": 1486.74,
+        "rd": 90.85,
+        "partidos_jugados": 21,
+        "pj_reales": 21,
+        "form_score": 70.3,
+        "form_local": 91.1,
+        "form_visitante": 24.5,
+        "momentum": "stable",
+        "momentum_diff": 1.3,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "V",
+            "E",
+            "V",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.73,
+          "goles_contra": 1.27,
+          "diferencia": 0.46
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 4.6,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 32.9,
+        "prob_empate": 19.6,
+        "prob_visitante": 47.4
+      },
+      "diff_elo": -152.7,
+      "confianza": 76.4
+    },
+    {
+      "fixture_id": "401878905",
+      "fecha": "2026-12-27T10:00:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "938",
+        "nombre": "Genk",
+        "pais": "",
+        "rating": 1503.09,
+        "rd": 102.87,
+        "partidos_jugados": 17,
+        "pj_reales": 17,
+        "form_score": 57.5,
+        "form_local": 40.9,
+        "form_visitante": 55.6,
+        "momentum": "stable",
+        "momentum_diff": 2.6,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "V",
+            "D",
+            "E",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.67,
+          "goles_contra": 1.53,
+          "diferencia": 0.14
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -1.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "22269",
+        "nombre": "Lommel SK",
+        "pais": "",
+        "rating": 1401.18,
+        "rd": 109.19,
+        "partidos_jugados": 15,
+        "pj_reales": 15,
+        "form_score": 40.3,
+        "form_local": 33.7,
+        "form_visitante": 53.4,
+        "momentum": "stable",
+        "momentum_diff": -3.0,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2D 3E",
+          "resultados": [
+            "E",
+            "E",
+            "D",
+            "D",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.33,
+          "goles_contra": 1.33,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 5.4,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 66.2,
+        "prob_empate": 20.8,
+        "prob_visitante": 13.0
+      },
+      "diff_elo": 101.9,
+      "confianza": 51.0
+    },
+    {
+      "fixture_id": "401885351",
+      "fecha": "2026-12-27T10:30:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "10:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "12215",
+        "nombre": "Santa Clara",
+        "pais": "",
+        "rating": 1575.14,
+        "rd": 107.04,
+        "partidos_jugados": 17,
+        "pj_reales": 17,
+        "form_score": 41.2,
+        "form_local": 40.7,
+        "form_visitante": 46.5,
+        "momentum": "stable",
+        "momentum_diff": 0.8,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 1D 3E",
+          "resultados": [
+            "E",
+            "D",
+            "E",
+            "V",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.47,
+          "goles_contra": 1.07,
+          "diferencia": 0.4
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 4.2,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "21610",
+        "nombre": "Estrela",
+        "pais": "",
+        "rating": 1514.23,
+        "rd": 106.25,
+        "partidos_jugados": 17,
+        "pj_reales": 17,
+        "form_score": 44.9,
+        "form_local": 61.7,
+        "form_visitante": 25.0,
+        "momentum": "stable",
+        "momentum_diff": 2.9,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 1D 2E",
+          "resultados": [
+            "E",
+            "D",
+            "V",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.4,
+          "goles_contra": 1.6,
+          "diferencia": -0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -0.1,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 61.3,
+        "prob_empate": 21.7,
+        "prob_visitante": 17.0
+      },
+      "diff_elo": 60.9,
+      "confianza": 30.5
+    },
+    {
+      "fixture_id": "401912622",
+      "fecha": "2026-12-27T11:00:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "11:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "817",
+        "nombre": "Al Nassr",
+        "pais": "",
+        "rating": 1760.67,
+        "rd": 96.76,
+        "partidos_jugados": 24,
+        "pj_reales": 24,
+        "form_score": 95.5,
+        "form_local": 97.3,
+        "form_visitante": 78.5,
+        "momentum": "stable",
+        "momentum_diff": 4.5,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 5
+        },
+        "ultimos5": {
+          "texto": "5V",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.27,
+          "goles_contra": 1.27,
+          "diferencia": 1.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 7.8,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "8365",
+        "nombre": "Al Wasl",
+        "pais": "",
+        "rating": 1721.97,
+        "rd": 165.6,
+        "partidos_jugados": 6,
+        "pj_reales": 6,
+        "form_score": 86.4,
+        "form_local": 81.4,
+        "form_visitante": 66.0,
+        "momentum": "stable",
+        "momentum_diff": 3.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 3
+        },
+        "ultimos5": {
+          "texto": "3V 1D 1E",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.5,
+          "goles_contra": 1.83,
+          "diferencia": 0.67
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -0.4,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 59.5,
+        "prob_empate": 22.3,
+        "prob_visitante": 18.3
+      },
+      "diff_elo": 38.7,
+      "confianza": 19.4
+    },
+    {
+      "fixture_id": "401899476",
+      "fecha": "2026-12-27T11:15:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "11:15",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "3337",
+        "nombre": "Cesena",
+        "pais": "",
+        "rating": 1431.52,
+        "rd": 92.1,
+        "partidos_jugados": 20,
+        "pj_reales": 20,
+        "form_score": 10.0,
+        "form_local": 32.1,
+        "form_visitante": 19.6,
+        "momentum": "down",
+        "momentum_diff": -7.0,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "4D 1E",
+          "resultados": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.13,
+          "goles_contra": 1.33,
+          "diferencia": -0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 2.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "3956",
+        "nombre": "Pisa",
+        "pais": "",
+        "rating": 1460.81,
+        "rd": 89.71,
+        "partidos_jugados": 22,
+        "pj_reales": 22,
+        "form_score": 25.5,
+        "form_local": 64.3,
+        "form_visitante": 12.9,
+        "momentum": "stable",
+        "momentum_diff": -2.7,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 3D 1E",
+          "resultados": [
+            "D",
+            "E",
+            "D",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.33,
+          "goles_contra": 1.47,
+          "diferencia": -0.14
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 5.4,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 46.9,
+        "prob_empate": 22.5,
+        "prob_visitante": 30.6
+      },
+      "diff_elo": -29.3,
+      "confianza": 14.6
+    },
+    {
+      "fixture_id": "401879195",
+      "fecha": "2026-12-27T11:30:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "11:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "360",
+        "nombre": "Man Utd",
+        "pais": "",
+        "rating": 1495.38,
+        "rd": 88.69,
+        "partidos_jugados": 26,
+        "pj_reales": 26,
+        "form_score": 17.8,
+        "form_local": 56.0,
+        "form_visitante": 5.0,
+        "momentum": "stable",
+        "momentum_diff": -0.5,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "1V 3D 1E",
+          "resultados": [
+            "D",
+            "D",
+            "E",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.27,
+          "goles_contra": 2.47,
+          "diferencia": -1.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -0.1,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "393",
+        "nombre": "Nottm Forest",
+        "pais": "",
+        "rating": 1615.35,
+        "rd": 98.05,
+        "partidos_jugados": 19,
+        "pj_reales": 19,
+        "form_score": 70.7,
+        "form_local": 77.9,
+        "form_visitante": 37.5,
+        "momentum": "stable",
+        "momentum_diff": 3.3,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 3E",
+          "resultados": [
+            "V",
+            "E",
+            "E",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.13,
+          "goles_contra": 1.33,
+          "diferencia": -0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 2.4,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 37.4,
+        "prob_empate": 20.4,
+        "prob_visitante": 42.3
+      },
+      "diff_elo": -120.0,
+      "confianza": 60.0
+    },
+    {
+      "fixture_id": "401878904",
+      "fecha": "2026-12-27T12:30:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "12:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "3611",
+        "nombre": "KAA Gent",
+        "pais": "",
+        "rating": 1587.5,
+        "rd": 101.53,
+        "partidos_jugados": 24,
+        "pj_reales": 24,
+        "form_score": 37.1,
+        "form_local": 80.2,
+        "form_visitante": 7.1,
+        "momentum": "stable",
+        "momentum_diff": -0.2,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 2D 2E",
+          "resultados": [
+            "D",
+            "V",
+            "E",
+            "D",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.27,
+          "goles_contra": 1.07,
+          "diferencia": 0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -6.2,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "17544",
+        "nombre": "Antwerp",
+        "pais": "",
+        "rating": 1418.27,
+        "rd": 112.56,
+        "partidos_jugados": 15,
+        "pj_reales": 15,
+        "form_score": 60.5,
+        "form_local": 58.6,
+        "form_visitante": 34.6,
+        "momentum": "stable",
+        "momentum_diff": 2.8,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 1D 3E",
+          "resultados": [
+            "V",
+            "E",
+            "D",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.53,
+          "goles_contra": 1.93,
+          "diferencia": -0.4
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -1.3,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 73.0,
+        "prob_empate": 19.2,
+        "prob_visitante": 7.8
+      },
+      "diff_elo": 169.2,
+      "confianza": 84.6
+    },
+    {
+      "fixture_id": "401878900",
+      "fecha": "2026-12-27T13:15:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "13:15",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "7879",
+        "nombre": "KV Mechelen",
+        "pais": "",
+        "rating": 1357.05,
+        "rd": 113.27,
+        "partidos_jugados": 16,
+        "pj_reales": 16,
+        "form_score": 26.4,
+        "form_local": 24.3,
+        "form_visitante": 33.7,
+        "momentum": "stable",
+        "momentum_diff": -5.0,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "4D 1E",
+          "resultados": [
+            "E",
+            "D",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.2,
+          "goles_contra": 2.27,
+          "diferencia": -1.07
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -0.2,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "4691",
+        "nombre": "Zulte-Waregem",
+        "pais": "",
+        "rating": 1393.96,
+        "rd": 111.51,
+        "partidos_jugados": 15,
+        "pj_reales": 15,
+        "form_score": 51.3,
+        "form_local": 29.7,
+        "form_visitante": 47.0,
+        "momentum": "stable",
+        "momentum_diff": 4.2,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 2D 2E",
+          "resultados": [
+            "E",
+            "V",
+            "E",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.33,
+          "goles_contra": 1.8,
+          "diferencia": -0.47
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 3.8,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 47.4,
+        "prob_empate": 22.3,
+        "prob_visitante": 30.3
+      },
+      "diff_elo": -36.9,
+      "confianza": 18.5
+    },
+    {
+      "fixture_id": "401899472",
+      "fecha": "2026-12-27T13:30:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "13:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "2734",
+        "nombre": "Sampdoria",
+        "pais": "",
+        "rating": 1437.87,
+        "rd": 96.13,
+        "partidos_jugados": 19,
+        "pj_reales": 19,
+        "form_score": 35.9,
+        "form_local": 69.3,
+        "form_visitante": 25.1,
+        "momentum": "stable",
+        "momentum_diff": -4.2,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 3D",
+          "resultados": [
+            "D",
+            "V",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.07,
+          "goles_contra": 1.53,
+          "diferencia": -0.46
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 2.1,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "119",
+        "nombre": "Verona",
+        "pais": "",
+        "rating": 1507.42,
+        "rd": 89.96,
+        "partidos_jugados": 22,
+        "pj_reales": 22,
+        "form_score": 43.3,
+        "form_local": 61.0,
+        "form_visitante": 24.3,
+        "momentum": "stable",
+        "momentum_diff": 1.7,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 1D 3E",
+          "resultados": [
+            "E",
+            "D",
+            "V",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.47,
+          "goles_contra": 1.27,
+          "diferencia": 0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 4.0,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 46.2,
+        "prob_empate": 21.5,
+        "prob_visitante": 32.2
+      },
+      "diff_elo": -69.6,
+      "confianza": 34.8
+    },
+    {
+      "fixture_id": "401878735",
+      "fecha": "2026-12-27T14:00:00-05:00",
+      "fecha_display": "2026-12-27",
+      "hora": "14:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "384",
+        "nombre": "C Palace",
+        "pais": "",
+        "rating": 1548.2,
+        "rd": 80.61,
+        "partidos_jugados": 27,
+        "pj_reales": 27,
+        "form_score": 66.5,
+        "form_local": 75.9,
+        "form_visitante": 42.2,
+        "momentum": "stable",
+        "momentum_diff": 4.2,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "2V 3E",
+          "resultados": [
+            "E",
+            "V",
+            "V",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.47,
+          "goles_contra": 1.8,
+          "diferencia": -0.33
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 0.8,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "359",
+        "nombre": "Arsenal",
+        "pais": "",
+        "rating": 1810.6,
+        "rd": 85.29,
+        "partidos_jugados": 31,
+        "pj_reales": 31,
+        "form_score": 75.2,
+        "form_local": 77.8,
+        "form_visitante": 57.8,
+        "momentum": "stable",
+        "momentum_diff": 1.4,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 1D 2E",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.73,
+          "goles_contra": 1.2,
+          "diferencia": 0.53
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 4.4,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 25.6,
+        "prob_empate": 17.1,
+        "prob_visitante": 57.3
+      },
+      "diff_elo": -262.4,
+      "confianza": 100.0
+    }
+  ]
+}
