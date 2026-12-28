@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T10:48:41.872786Z",
+  "generado": "2026-12-28T13:45:36.749256Z",
   "fecha_consulta": "2026-12-28",
   "total": 16,
   "predicciones": [
@@ -186,98 +186,6 @@
       },
       "diff_elo": 42.1,
       "confianza": 21.0
-    },
-    {
-      "fixture_id": "401942565",
-      "fecha": "2026-12-28T04:00:00-05:00",
-      "fecha_display": "2026-12-28",
-      "hora": "04:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "10125",
-        "nombre": "Tijuana",
-        "pais": "",
-        "rating": 1453.32,
-        "rd": 177.50072297664417,
-        "partidos_jugados": 11,
-        "pj_reales": 11,
-        "form_score": 52.4,
-        "form_local": 100.0,
-        "form_visitante": 33.3,
-        "momentum": "stable",
-        "momentum_diff": 3.6,
-        "streak": {
-          "tipo": "D",
-          "cantidad": 2
-        },
-        "ultimos5": {
-          "texto": "2V 1D 2E",
-          "resultados": [
-            "E",
-            "E",
-            "V",
-            "D",
-            "V"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.38,
-          "goles_contra": 2.0,
-          "diferencia": -0.62
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": -8.5,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "231",
-        "nombre": "Puebla",
-        "pais": "",
-        "rating": 1267.71,
-        "rd": 151.19,
-        "partidos_jugados": 13,
-        "pj_reales": 13,
-        "form_score": 16.0,
-        "form_local": 34.0,
-        "form_visitante": 15.2,
-        "momentum": "stable",
-        "momentum_diff": -2.3,
-        "streak": {
-          "tipo": "L",
-          "cantidad": 2
-        },
-        "ultimos5": {
-          "texto": "1V 3D 1E",
-          "resultados": [
-            "D",
-            "D",
-            "E",
-            "D",
-            "V"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 2.0,
-          "goles_contra": 3.0,
-          "diferencia": -1.0
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 3.8,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 76.8,
-        "prob_empate": 18.9,
-        "prob_visitante": 4.3
-      },
-      "diff_elo": 185.6,
-      "confianza": 92.8
     },
     {
       "fixture_id": "401889124",
@@ -1158,7 +1066,7 @@
         "nombre": "Morelia",
         "pais": "",
         "rating": 1639.05,
-        "rd": 150.24807578185855,
+        "rd": 150.60913032677348,
         "partidos_jugados": 12,
         "pj_reales": 12,
         "form_score": 72.9,
@@ -1474,6 +1382,98 @@
       },
       "diff_elo": 481.0,
       "confianza": 100.0
+    },
+    {
+      "fixture_id": "401942565",
+      "fecha": "2026-12-28T16:00:00-05:00",
+      "fecha_display": "2026-12-28",
+      "hora": "16:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "10125",
+        "nombre": "Tijuana",
+        "pais": "",
+        "rating": 1453.32,
+        "rd": 177.80650788588838,
+        "partidos_jugados": 11,
+        "pj_reales": 11,
+        "form_score": 52.4,
+        "form_local": 100.0,
+        "form_visitante": 33.3,
+        "momentum": "stable",
+        "momentum_diff": 3.6,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 1D 2E",
+          "resultados": [
+            "E",
+            "E",
+            "V",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.38,
+          "goles_contra": 2.0,
+          "diferencia": -0.62
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -8.5,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "231",
+        "nombre": "Puebla",
+        "pais": "",
+        "rating": 1267.71,
+        "rd": 151.19,
+        "partidos_jugados": 13,
+        "pj_reales": 13,
+        "form_score": 16.0,
+        "form_local": 34.0,
+        "form_visitante": 15.2,
+        "momentum": "stable",
+        "momentum_diff": -2.3,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "1V 3D 1E",
+          "resultados": [
+            "D",
+            "D",
+            "E",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.0,
+          "goles_contra": 3.0,
+          "diferencia": -1.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 3.8,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 76.8,
+        "prob_empate": 18.9,
+        "prob_visitante": 4.3
+      },
+      "diff_elo": 185.6,
+      "confianza": 92.8
     }
   ]
 }
