@@ -57714,6 +57714,39 @@
       "estadisticas": null,
       "neutral": false,
       "prediccion_previa": null
+    },
+    {
+      "fixture_id": "401892112",
+      "fecha": "2026-12-29",
+      "fecha_hora_espn": "2026-12-29T08:45Z",
+      "liga_pais": "",
+      "liga_nombre": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "5328",
+        "name": "Melbourne V"
+      },
+      "equipo_visitante": {
+        "id": "8352",
+        "name": "Wellington"
+      },
+      "goles_local": 1,
+      "goles_visitante": 2,
+      "estadisticas": null,
+      "neutral": false,
+      "prediccion_previa": {
+        "fecha": "2026-12-29T03:45:00-05:00",
+        "prob_local": 45.5,
+        "prob_empate": 22.5,
+        "prob_visitante": 32.0,
+        "diff_elo": -26.9,
+        "pj_h": 18,
+        "pj_a": 12,
+        "rating_local": 1553.69,
+        "rating_visitante": 1580.63,
+        "overperformance_h": -5.1,
+        "overperformance_a": 32.4
+      }
     }
   ]
 }
