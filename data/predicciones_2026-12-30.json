@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-29T05:38:11.346911Z",
+  "generado": "2026-12-29T14:26:30.419267Z",
   "fecha_consulta": "2026-12-30",
-  "total": 34,
+  "total": 35,
   "predicciones": [
     {
       "fixture_id": "401913211",
@@ -200,7 +200,7 @@
         "nombre": "Juventude",
         "pais": "",
         "rating": 1674.47,
-        "rd": 144.38054798379065,
+        "rd": 145.13083114847038,
         "partidos_jugados": 15,
         "pj_reales": 15,
         "form_score": 87.5,
@@ -286,7 +286,7 @@
         "nombre": "América-MG",
         "pais": "",
         "rating": 1378.95,
-        "rd": 150.78762220141985,
+        "rd": 151.50634711814968,
         "partidos_jugados": 13,
         "pj_reales": 13,
         "form_score": 53.6,
@@ -372,7 +372,7 @@
         "nombre": "Tijuana",
         "pais": "",
         "rating": 1453.32,
-        "rd": 178.41650547317838,
+        "rd": 179.02442460163616,
         "partidos_jugados": 11,
         "pj_reales": 11,
         "form_score": 58.1,
@@ -2055,7 +2055,7 @@
         "nombre": "Goiás",
         "pais": "",
         "rating": 1602.46,
-        "rd": 148.78391784449715,
+        "rd": 149.5122751384822,
         "partidos_jugados": 13,
         "pj_reales": 13,
         "form_score": 56.4,
@@ -2223,7 +2223,7 @@
         "nombre": "Ponte Preta",
         "pais": "",
         "rating": 1254.29,
-        "rd": 159.8887292573273,
+        "rd": 160.56674373592665,
         "partidos_jugados": 14,
         "pj_reales": 14,
         "form_score": 7.8,
@@ -2291,10 +2291,102 @@
       "prediccion": {
         "prob_local": 30.5,
         "prob_empate": 17.5,
-        "prob_visitante": 52.1
+        "prob_visitante": 52.0
       },
       "diff_elo": -245.7,
       "confianza": 100.0
+    },
+    {
+      "fixture_id": "401952082",
+      "fecha": "2026-12-30T15:00:00-05:00",
+      "fecha_display": "2026-12-30",
+      "hora": "15:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "232",
+        "nombre": "Tigres",
+        "pais": "",
+        "rating": 1441.88,
+        "rd": 162.67,
+        "partidos_jugados": 10,
+        "pj_reales": 10,
+        "form_score": 51.5,
+        "form_local": 69.6,
+        "form_visitante": 24.8,
+        "momentum": "stable",
+        "momentum_diff": -1.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 2D 2E",
+          "resultados": [
+            "V",
+            "D",
+            "D",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.0,
+          "goles_contra": 1.07,
+          "diferencia": -0.07
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 7.3,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "10131",
+        "nombre": "Jaiba Brava",
+        "pais": "",
+        "rating": 1355.39,
+        "rd": 174.32,
+        "partidos_jugados": 8,
+        "pj_reales": 8,
+        "form_score": 30.6,
+        "form_local": 78.6,
+        "form_visitante": 20.3,
+        "momentum": "stable",
+        "momentum_diff": -1.0,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "3D 2E",
+          "resultados": [
+            "E",
+            "D",
+            "E",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.0,
+          "goles_contra": 1.67,
+          "diferencia": -0.67
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 6.9,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 65.3,
+        "prob_empate": 21.1,
+        "prob_visitante": 13.6
+      },
+      "diff_elo": 86.5,
+      "confianza": 43.2
     },
     {
       "fixture_id": "401943401",
@@ -2942,7 +3034,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 15.6,
+        "overperformance": 15.7,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -2950,7 +3042,7 @@
         "nombre": "Saprissa",
         "pais": "",
         "rating": 1613.97,
-        "rd": 166.69241537924734,
+        "rd": 167.3429309043371,
         "partidos_jugados": 13,
         "pj_reales": 13,
         "form_score": 71.0,
