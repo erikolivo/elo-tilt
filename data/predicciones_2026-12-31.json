@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-30T13:32:34.288975Z",
+  "generado": "2026-12-30T21:01:55.340485Z",
   "fecha_consulta": "2026-12-31",
-  "total": 10,
+  "total": 11,
   "predicciones": [
     {
       "fixture_id": "401913210",
@@ -200,7 +200,7 @@
         "nombre": "Felgueiras",
         "pais": "",
         "rating": 1811.6,
-        "rd": 243.379935560773,
+        "rd": 243.60302416041276,
         "partidos_jugados": 3,
         "pj_reales": 3,
         "form_score": 100.0,
@@ -369,6 +369,190 @@
       },
       "diff_elo": 44.2,
       "confianza": 22.1
+    },
+    {
+      "fixture_id": "401942566",
+      "fecha": "2026-12-31T10:00:00-05:00",
+      "fecha_display": "2026-12-31",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "226",
+        "nombre": "Atlante",
+        "pais": "",
+        "rating": 1388.35,
+        "rd": 172.9,
+        "partidos_jugados": 9,
+        "pj_reales": 9,
+        "form_score": 42.0,
+        "form_local": 50.0,
+        "form_visitante": 40.5,
+        "momentum": "stable",
+        "momentum_diff": 1.1,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "1V 4D",
+          "resultados": [
+            "V",
+            "D",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.82,
+          "goles_contra": 2.09,
+          "diferencia": -1.27
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -8.6,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "231",
+        "nombre": "Puebla",
+        "pais": "",
+        "rating": 1267.71,
+        "rd": 151.19,
+        "partidos_jugados": 13,
+        "pj_reales": 13,
+        "form_score": 10.2,
+        "form_local": 32.3,
+        "form_visitante": 9.1,
+        "momentum": "stable",
+        "momentum_diff": -2.6,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 3
+        },
+        "ultimos5": {
+          "texto": "3D 2E",
+          "resultados": [
+            "D",
+            "D",
+            "D",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.0,
+          "goles_contra": 2.91,
+          "diferencia": -0.91
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 4.3,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 69.2,
+        "prob_empate": 20.4,
+        "prob_visitante": 10.5
+      },
+      "diff_elo": 120.6,
+      "confianza": 60.3
+    },
+    {
+      "fixture_id": "401942535",
+      "fecha": "2026-12-31T10:00:00-05:00",
+      "fecha_display": "2026-12-31",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "222",
+        "nombre": "Queretaro",
+        "pais": "",
+        "rating": 1241.81,
+        "rd": 173.70089826728824,
+        "partidos_jugados": 13,
+        "pj_reales": 13,
+        "form_score": 4.1,
+        "form_local": 81.4,
+        "form_visitante": 2.9,
+        "momentum": "stable",
+        "momentum_diff": -3.9,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 6
+        },
+        "ultimos5": {
+          "texto": "5D",
+          "resultados": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.93,
+          "goles_contra": 2.07,
+          "diferencia": -1.14
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -1.7,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "229",
+        "nombre": "Necaxa",
+        "pais": "",
+        "rating": 1445.23,
+        "rd": 141.34,
+        "partidos_jugados": 13,
+        "pj_reales": 13,
+        "form_score": 73.8,
+        "form_local": 50.6,
+        "form_visitante": 58.1,
+        "momentum": "stable",
+        "momentum_diff": 2.8,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "V",
+            "V",
+            "E",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.38,
+          "goles_contra": 1.85,
+          "diferencia": -0.47
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -1.9,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 30.4,
+        "prob_empate": 18.4,
+        "prob_visitante": 51.2
+      },
+      "diff_elo": -203.4,
+      "confianza": 100.0
     },
     {
       "fixture_id": "401900842",
@@ -555,98 +739,6 @@
       "confianza": 88.6
     },
     {
-      "fixture_id": "401942566",
-      "fecha": "2026-12-31T15:00:00-05:00",
-      "fecha_display": "2026-12-31",
-      "hora": "15:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "226",
-        "nombre": "Atlante",
-        "pais": "",
-        "rating": 1388.35,
-        "rd": 172.9,
-        "partidos_jugados": 9,
-        "pj_reales": 9,
-        "form_score": 42.0,
-        "form_local": 50.0,
-        "form_visitante": 40.5,
-        "momentum": "stable",
-        "momentum_diff": 1.1,
-        "streak": {
-          "tipo": "W",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "1V 4D",
-          "resultados": [
-            "V",
-            "D",
-            "D",
-            "D",
-            "D"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 0.82,
-          "goles_contra": 2.09,
-          "diferencia": -1.27
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": -8.6,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "231",
-        "nombre": "Puebla",
-        "pais": "",
-        "rating": 1267.71,
-        "rd": 151.19,
-        "partidos_jugados": 13,
-        "pj_reales": 13,
-        "form_score": 10.2,
-        "form_local": 32.3,
-        "form_visitante": 9.1,
-        "momentum": "stable",
-        "momentum_diff": -2.6,
-        "streak": {
-          "tipo": "L",
-          "cantidad": 3
-        },
-        "ultimos5": {
-          "texto": "3D 2E",
-          "resultados": [
-            "D",
-            "D",
-            "D",
-            "E",
-            "E"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 2.0,
-          "goles_contra": 2.91,
-          "diferencia": -0.91
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 4.3,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 69.2,
-        "prob_empate": 20.4,
-        "prob_visitante": 10.5
-      },
-      "diff_elo": 120.6,
-      "confianza": 60.3
-    },
-    {
       "fixture_id": "401942559",
       "fecha": "2026-12-31T15:00:00-05:00",
       "fecha_display": "2026-12-31",
@@ -697,7 +789,7 @@
         "nombre": "Correcaminos",
         "pais": "",
         "rating": 1456.24,
-        "rd": 205.8118432094969,
+        "rd": 206.33901292709137,
         "partidos_jugados": 7,
         "pj_reales": 7,
         "form_score": 38.7,
@@ -739,7 +831,7 @@
       "confianza": 60.2
     },
     {
-      "fixture_id": "401942535",
+      "fixture_id": "401956652",
       "fecha": "2026-12-31T15:00:00-05:00",
       "fecha_display": "2026-12-31",
       "hora": "15:00",
@@ -747,88 +839,88 @@
       "liga_pais": "",
       "liga_slug": "all",
       "equipo_local": {
-        "id": "222",
-        "nombre": "Queretaro",
+        "id": "228",
+        "nombre": "León",
         "pais": "",
-        "rating": 1241.81,
-        "rd": 173.07436508892843,
-        "partidos_jugados": 13,
-        "pj_reales": 13,
-        "form_score": 4.1,
-        "form_local": 81.4,
-        "form_visitante": 2.9,
+        "rating": 1645.71,
+        "rd": 144.1227369741354,
+        "partidos_jugados": 16,
+        "pj_reales": 16,
+        "form_score": 53.9,
+        "form_local": 63.4,
+        "form_visitante": 59.4,
         "momentum": "stable",
-        "momentum_diff": -3.9,
+        "momentum_diff": -3.8,
         "streak": {
-          "tipo": "L",
-          "cantidad": 6
+          "tipo": "D",
+          "cantidad": 5
         },
         "ultimos5": {
-          "texto": "5D",
+          "texto": "5E",
           "resultados": [
-            "D",
-            "D",
-            "D",
-            "D",
-            "D"
+            "E",
+            "E",
+            "E",
+            "E",
+            "E"
           ]
         },
         "goal_trend": {
-          "goles_favor": 0.93,
-          "goles_contra": 2.07,
-          "diferencia": -1.14
+          "goles_favor": 1.5,
+          "goles_contra": 0.75,
+          "diferencia": 0.75
         },
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -1.7,
+        "overperformance": 8.7,
         "vol": 0.06
       },
       "equipo_visitante": {
-        "id": "229",
-        "nombre": "Necaxa",
+        "id": "20720",
+        "nombre": "Tapatío",
         "pais": "",
-        "rating": 1445.23,
-        "rd": 141.34,
-        "partidos_jugados": 13,
-        "pj_reales": 13,
-        "form_score": 73.8,
-        "form_local": 50.6,
-        "form_visitante": 58.1,
+        "rating": 1447.59,
+        "rd": 192.51583630224954,
+        "partidos_jugados": 8,
+        "pj_reales": 8,
+        "form_score": 32.7,
+        "form_local": 5.8,
+        "form_visitante": 38.7,
         "momentum": "stable",
-        "momentum_diff": 2.8,
+        "momentum_diff": 1.8,
         "streak": {
-          "tipo": "W",
+          "tipo": "D",
           "cantidad": 2
         },
         "ultimos5": {
-          "texto": "2V 2D 1E",
+          "texto": "3D 2E",
           "resultados": [
-            "V",
-            "V",
             "E",
+            "E",
+            "D",
             "D",
             "D"
           ]
         },
         "goal_trend": {
-          "goles_favor": 1.38,
-          "goles_contra": 1.85,
-          "diferencia": -0.47
+          "goles_favor": 1.5,
+          "goles_contra": 2.0,
+          "diferencia": -0.5
         },
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -1.9,
+        "overperformance": -9.0,
         "vol": 0.06
       },
       "prediccion": {
-        "prob_local": 30.3,
-        "prob_empate": 18.4,
-        "prob_visitante": 51.2
+        "prob_local": 75.2,
+        "prob_empate": 18.6,
+        "prob_visitante": 6.3
       },
-      "diff_elo": -203.4,
-      "confianza": 100.0
+      "diff_elo": 198.1,
+      "confianza": 99.1
     },
     {
       "fixture_id": "401892109",
