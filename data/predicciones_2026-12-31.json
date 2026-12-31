@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T01:36:34.613124Z",
+  "generado": "2026-12-31T10:07:23.315767Z",
   "fecha_consulta": "2026-12-31",
   "total": 11,
   "predicciones": [
@@ -200,7 +200,7 @@
         "nombre": "Felgueiras",
         "pais": "",
         "rating": 1811.6,
-        "rd": 244.04858957421553,
+        "rd": 244.49334298959786,
         "partidos_jugados": 3,
         "pj_reales": 3,
         "form_score": 100.0,
@@ -228,7 +228,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 21.9,
+        "overperformance": 22.0,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -512,7 +512,7 @@
         "nombre": "Correcaminos",
         "pais": "",
         "rating": 1456.24,
-        "rd": 207.38933231147175,
+        "rd": 208.43435910969603,
         "partidos_jugados": 7,
         "pj_reales": 7,
         "form_score": 39.8,
@@ -554,6 +554,98 @@
       "confianza": 60.2
     },
     {
+      "fixture_id": "401956652",
+      "fecha": "2026-12-31T10:00:00-05:00",
+      "fecha_display": "2026-12-31",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "228",
+        "nombre": "León",
+        "pais": "",
+        "rating": 1645.71,
+        "rd": 145.62269107618954,
+        "partidos_jugados": 16,
+        "pj_reales": 16,
+        "form_score": 60.5,
+        "form_local": 74.7,
+        "form_visitante": 65.7,
+        "momentum": "stable",
+        "momentum_diff": -2.8,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 3
+        },
+        "ultimos5": {
+          "texto": "2V 3E",
+          "resultados": [
+            "E",
+            "E",
+            "E",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.6,
+          "goles_contra": 0.7,
+          "diferencia": 0.9
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 14.2,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "20720",
+        "nombre": "Tapatío",
+        "pais": "",
+        "rating": 1447.59,
+        "rd": 194.48079328020938,
+        "partidos_jugados": 8,
+        "pj_reales": 8,
+        "form_score": 28.0,
+        "form_local": 18.6,
+        "form_visitante": 38.9,
+        "momentum": "stable",
+        "momentum_diff": -3.7,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 1
+        },
+        "ultimos5": {
+          "texto": "3D 2E",
+          "resultados": [
+            "E",
+            "D",
+            "D",
+            "D",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.75,
+          "goles_contra": 2.0,
+          "diferencia": -0.25
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -3.0,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 77.4,
+        "prob_empate": 18.6,
+        "prob_visitante": 4.0
+      },
+      "diff_elo": 198.1,
+      "confianza": 99.1
+    },
+    {
       "fixture_id": "401942535",
       "fecha": "2026-12-31T10:00:00-05:00",
       "fecha_display": "2026-12-31",
@@ -566,7 +658,7 @@
         "nombre": "Queretaro",
         "pais": "",
         "rating": 1241.81,
-        "rd": 174.94723340115183,
+        "rd": 176.1847521511762,
         "partidos_jugados": 13,
         "pj_reales": 13,
         "form_score": 15.8,
@@ -596,7 +688,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 0.2,
+        "overperformance": 0.1,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -830,98 +922,6 @@
       "confianza": 88.6
     },
     {
-      "fixture_id": "401956652",
-      "fecha": "2026-12-31T15:00:00-05:00",
-      "fecha_display": "2026-12-31",
-      "hora": "15:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "228",
-        "nombre": "León",
-        "pais": "",
-        "rating": 1645.71,
-        "rd": 144.8746552527169,
-        "partidos_jugados": 16,
-        "pj_reales": 16,
-        "form_score": 60.5,
-        "form_local": 74.7,
-        "form_visitante": 65.7,
-        "momentum": "stable",
-        "momentum_diff": -2.8,
-        "streak": {
-          "tipo": "D",
-          "cantidad": 3
-        },
-        "ultimos5": {
-          "texto": "2V 3E",
-          "resultados": [
-            "E",
-            "E",
-            "E",
-            "V",
-            "V"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.6,
-          "goles_contra": 0.7,
-          "diferencia": 0.9
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 14.2,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "20720",
-        "nombre": "Tapatío",
-        "pais": "",
-        "rating": 1447.59,
-        "rd": 193.36040582044,
-        "partidos_jugados": 8,
-        "pj_reales": 8,
-        "form_score": 28.0,
-        "form_local": 18.6,
-        "form_visitante": 38.9,
-        "momentum": "stable",
-        "momentum_diff": -3.7,
-        "streak": {
-          "tipo": "D",
-          "cantidad": 1
-        },
-        "ultimos5": {
-          "texto": "3D 2E",
-          "resultados": [
-            "E",
-            "D",
-            "D",
-            "D",
-            "E"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.75,
-          "goles_contra": 2.0,
-          "diferencia": -0.25
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": -3.0,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 77.5,
-        "prob_empate": 18.6,
-        "prob_visitante": 4.0
-      },
-      "diff_elo": 198.1,
-      "confianza": 99.1
-    },
-    {
       "fixture_id": "401892109",
       "fecha": "2026-12-31T23:00:00-05:00",
       "fecha_display": "2026-12-31",
@@ -964,7 +964,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 3.1,
+        "overperformance": 3.7,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -1002,7 +1002,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -9.3,
+        "overperformance": -9.7,
         "vol": 0.06
       },
       "prediccion": {

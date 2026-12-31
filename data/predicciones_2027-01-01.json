@@ -1,0 +1,3503 @@
+{
+  "generado": "2026-12-31T10:05:36.397937Z",
+  "fecha_consulta": "2027-01-01",
+  "total": 38,
+  "predicciones": [
+    {
+      "fixture_id": "401913209",
+      "fecha": "2027-01-01T01:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "01:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "20287",
+        "nombre": "Newcastle Jets ",
+        "pais": "",
+        "rating": 1329.14,
+        "rd": 179.48,
+        "partidos_jugados": 5,
+        "pj_reales": 5,
+        "form_score": 26.7,
+        "form_local": 31.1,
+        "form_visitante": 25.3,
+        "momentum": "stable",
+        "momentum_diff": 1.5,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "D",
+            "D",
+            "V",
+            "V",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.57,
+          "goles_contra": 0.86,
+          "diferencia": -0.29
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -2.2,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "21133",
+        "nombre": "Wellington",
+        "pais": "",
+        "rating": 1613.75,
+        "rd": 114.33,
+        "partidos_jugados": 13,
+        "pj_reales": 13,
+        "form_score": 41.2,
+        "form_local": 31.1,
+        "form_visitante": 41.4,
+        "momentum": "stable",
+        "momentum_diff": -1.0,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "1V 2D 2E",
+          "resultados": [
+            "E",
+            "E",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.67,
+          "goles_contra": 0.78,
+          "diferencia": -0.11
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -20.6,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 27.3,
+        "prob_empate": 16.6,
+        "prob_visitante": 56.1
+      },
+      "diff_elo": -284.6,
+      "confianza": 100.0
+    },
+    {
+      "fixture_id": "401892108",
+      "fecha": "2027-01-01T03:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "03:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "13696",
+        "nombre": "Western Sydney",
+        "pais": "",
+        "rating": 1599.45,
+        "rd": 88.95,
+        "partidos_jugados": 26,
+        "pj_reales": 24,
+        "form_score": 90.8,
+        "form_local": 76.5,
+        "form_visitante": 77.3,
+        "momentum": "stable",
+        "momentum_diff": 3.3,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "4V 1D",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.4,
+          "goles_contra": 1.6,
+          "diferencia": 0.8
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 6.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "19340",
+        "nombre": "Macarthur",
+        "pais": "",
+        "rating": 1566.22,
+        "rd": 143.79,
+        "partidos_jugados": 8,
+        "pj_reales": 8,
+        "form_score": 43.7,
+        "form_local": 26.4,
+        "form_visitante": 60.5,
+        "momentum": "stable",
+        "momentum_diff": -3.6,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "1V 2D 2E",
+          "resultados": [
+            "E",
+            "E",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.18,
+          "goles_contra": 1.0,
+          "diferencia": 0.18
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -7.4,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 61.2,
+        "prob_empate": 22.4,
+        "prob_visitante": 16.4
+      },
+      "diff_elo": 33.2,
+      "confianza": 16.6
+    },
+    {
+      "fixture_id": "401879660",
+      "fecha": "2027-01-01T07:30:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "07:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "391",
+        "nombre": "Millwall",
+        "pais": "",
+        "rating": 1507.73,
+        "rd": 81.5,
+        "partidos_jugados": 28,
+        "pj_reales": 28,
+        "form_score": 93.4,
+        "form_local": 80.6,
+        "form_visitante": 86.0,
+        "momentum": "stable",
+        "momentum_diff": 3.6,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "4V 1E",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.53,
+          "goles_contra": 1.2,
+          "diferencia": 0.33
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 11.1,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "380",
+        "nombre": "Wolves",
+        "pais": "",
+        "rating": 1612.33,
+        "rd": 77.0,
+        "partidos_jugados": 34,
+        "pj_reales": 34,
+        "form_score": 46.6,
+        "form_local": 56.0,
+        "form_visitante": 42.4,
+        "momentum": "stable",
+        "momentum_diff": 0.8,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "1D 4E",
+          "resultados": [
+            "E",
+            "E",
+            "E",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.53,
+          "goles_contra": 1.0,
+          "diferencia": 0.53
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 1.2,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 45.5,
+        "prob_empate": 20.7,
+        "prob_visitante": 33.8
+      },
+      "diff_elo": -104.6,
+      "confianza": 52.3
+    },
+    {
+      "fixture_id": "401900845",
+      "fecha": "2027-01-01T07:50:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "07:50",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "21833",
+        "nombre": "Abha",
+        "pais": "",
+        "rating": 1312.1,
+        "rd": 116.02,
+        "partidos_jugados": 17,
+        "pj_reales": 17,
+        "form_score": 16.6,
+        "form_local": 50.0,
+        "form_visitante": 1.0,
+        "momentum": "stable",
+        "momentum_diff": -1.0,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2D 3E",
+          "resultados": [
+            "D",
+            "D",
+            "E",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.47,
+          "goles_contra": 1.0,
+          "diferencia": -0.53
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 3.7,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "13033",
+        "nombre": "Al Fateh",
+        "pais": "",
+        "rating": 1239.41,
+        "rd": 118.99,
+        "partidos_jugados": 17,
+        "pj_reales": 17,
+        "form_score": 1.3,
+        "form_local": 7.5,
+        "form_visitante": 3.9,
+        "momentum": "stable",
+        "momentum_diff": -1.0,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 6
+        },
+        "ultimos5": {
+          "texto": "5D",
+          "resultados": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.0,
+          "goles_contra": 2.27,
+          "diferencia": -1.27
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -4.8,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 64.3,
+        "prob_empate": 21.5,
+        "prob_visitante": 14.2
+      },
+      "diff_elo": 72.7,
+      "confianza": 36.3
+    },
+    {
+      "fixture_id": "401900838",
+      "fecha": "2027-01-01T09:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "09:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "130899",
+        "nombre": "Neom SC",
+        "pais": "",
+        "rating": 1506.75,
+        "rd": 106.24,
+        "partidos_jugados": 17,
+        "pj_reales": 17,
+        "form_score": 14.8,
+        "form_local": 40.8,
+        "form_visitante": 20.2,
+        "momentum": "stable",
+        "momentum_diff": -1.9,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3D 2E",
+          "resultados": [
+            "D",
+            "D",
+            "E",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.33,
+          "goles_contra": 1.33,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -1.6,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "8346",
+        "nombre": "Al Ahli",
+        "pais": "",
+        "rating": 1702.72,
+        "rd": 92.44,
+        "partidos_jugados": 25,
+        "pj_reales": 25,
+        "form_score": 87.3,
+        "form_local": 99.4,
+        "form_visitante": 39.2,
+        "momentum": "stable",
+        "momentum_diff": -0.3,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2E",
+          "resultados": [
+            "V",
+            "V",
+            "E",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.13,
+          "goles_contra": 1.2,
+          "diferencia": 0.93
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 5.7,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 28.2,
+        "prob_empate": 18.6,
+        "prob_visitante": 53.2
+      },
+      "diff_elo": -196.0,
+      "confianza": 98.0
+    },
+    {
+      "fixture_id": "401879665",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "392",
+        "nombre": "Birmingham",
+        "pais": "",
+        "rating": 1581.71,
+        "rd": 85.33,
+        "partidos_jugados": 26,
+        "pj_reales": 26,
+        "form_score": 27.1,
+        "form_local": 4.4,
+        "form_visitante": 90.1,
+        "momentum": "stable",
+        "momentum_diff": -1.9,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 3D",
+          "resultados": [
+            "D",
+            "D",
+            "V",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.6,
+          "goles_contra": 1.8,
+          "diferencia": -0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -19.3,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "385",
+        "nombre": "Portsmouth",
+        "pais": "",
+        "rating": 1488.77,
+        "rd": 83.94,
+        "partidos_jugados": 25,
+        "pj_reales": 25,
+        "form_score": 12.9,
+        "form_local": 34.6,
+        "form_visitante": 9.3,
+        "momentum": "stable",
+        "momentum_diff": -0.2,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3D 2E",
+          "resultados": [
+            "D",
+            "D",
+            "E",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.07,
+          "goles_contra": 1.73,
+          "diferencia": -0.66
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -11.9,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 64.9,
+        "prob_empate": 21.0,
+        "prob_visitante": 14.1
+      },
+      "diff_elo": 92.9,
+      "confianza": 46.5
+    },
+    {
+      "fixture_id": "401879664",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "333",
+        "nombre": "Bristol City",
+        "pais": "",
+        "rating": 1414.99,
+        "rd": 77.42,
+        "partidos_jugados": 35,
+        "pj_reales": 35,
+        "form_score": 11.7,
+        "form_local": 1.0,
+        "form_visitante": 32.2,
+        "momentum": "stable",
+        "momentum_diff": 1.0,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3D 2E",
+          "resultados": [
+            "D",
+            "D",
+            "E",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.6,
+          "goles_contra": 2.53,
+          "diferencia": -1.93
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -19.2,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "371",
+        "nombre": "West Ham",
+        "pais": "",
+        "rating": 1624.4,
+        "rd": 83.43,
+        "partidos_jugados": 27,
+        "pj_reales": 27,
+        "form_score": 86.9,
+        "form_local": 58.5,
+        "form_visitante": 93.6,
+        "momentum": "stable",
+        "momentum_diff": 0.2,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2E",
+          "resultados": [
+            "V",
+            "V",
+            "E",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.33,
+          "goles_contra": 0.67,
+          "diferencia": 0.66
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 5.7,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 21.5,
+        "prob_empate": 18.3,
+        "prob_visitante": 60.2
+      },
+      "diff_elo": -209.4,
+      "confianza": 100.0
+    },
+    {
+      "fixture_id": "401879662",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "374",
+        "nombre": "Derby",
+        "pais": "",
+        "rating": 1490.68,
+        "rd": 85.96,
+        "partidos_jugados": 28,
+        "pj_reales": 28,
+        "form_score": 52.1,
+        "form_local": 54.4,
+        "form_visitante": 60.2,
+        "momentum": "stable",
+        "momentum_diff": -2.2,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 6
+        },
+        "ultimos5": {
+          "texto": "5E",
+          "resultados": [
+            "E",
+            "E",
+            "E",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.2,
+          "goles_contra": 1.0,
+          "diferencia": 0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 9.7,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "365",
+        "nombre": "Blackburn",
+        "pais": "",
+        "rating": 1515.13,
+        "rd": 82.4,
+        "partidos_jugados": 26,
+        "pj_reales": 26,
+        "form_score": 64.0,
+        "form_local": 6.4,
+        "form_visitante": 67.0,
+        "momentum": "stable",
+        "momentum_diff": 4.7,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 3D",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.07,
+          "goles_contra": 1.6,
+          "diferencia": -0.53
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -11.4,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 50.8,
+        "prob_empate": 22.6,
+        "prob_visitante": 26.6
+      },
+      "diff_elo": -24.5,
+      "confianza": 12.2
+    },
+    {
+      "fixture_id": "401879661",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "369",
+        "nombre": "Boro",
+        "pais": "",
+        "rating": 1730.88,
+        "rd": 85.98,
+        "partidos_jugados": 30,
+        "pj_reales": 30,
+        "form_score": 76.4,
+        "form_local": 95.6,
+        "form_visitante": 32.8,
+        "momentum": "stable",
+        "momentum_diff": -1.9,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2D",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.6,
+          "goles_contra": 0.87,
+          "diferencia": 0.73
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -1.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "394",
+        "nombre": "Preston",
+        "pais": "",
+        "rating": 1434.21,
+        "rd": 92.93,
+        "partidos_jugados": 28,
+        "pj_reales": 28,
+        "form_score": 79.5,
+        "form_local": 33.6,
+        "form_visitante": 83.2,
+        "momentum": "stable",
+        "momentum_diff": 4.7,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 3E",
+          "resultados": [
+            "V",
+            "V",
+            "E",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.73,
+          "goles_contra": 1.07,
+          "diferencia": 0.66
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 11.8,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 82.8,
+        "prob_empate": 16.2,
+        "prob_visitante": 1.0
+      },
+      "diff_elo": 296.7,
+      "confianza": 100.0
+    },
+    {
+      "fixture_id": "401879659",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "381",
+        "nombre": "Norwich City",
+        "pais": "",
+        "rating": 1593.95,
+        "rd": 79.15,
+        "partidos_jugados": 30,
+        "pj_reales": 30,
+        "form_score": 85.9,
+        "form_local": 94.6,
+        "form_visitante": 50.0,
+        "momentum": "stable",
+        "momentum_diff": 1.2,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2E",
+          "resultados": [
+            "V",
+            "V",
+            "E",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.6,
+          "goles_contra": 1.13,
+          "diferencia": 0.47
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 7.9,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "314",
+        "nombre": "Lincoln City",
+        "pais": "",
+        "rating": 1422.78,
+        "rd": 81.51,
+        "partidos_jugados": 28,
+        "pj_reales": 28,
+        "form_score": 18.7,
+        "form_local": 53.8,
+        "form_visitante": 12.0,
+        "momentum": "stable",
+        "momentum_diff": -3.2,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2D 3E",
+          "resultados": [
+            "D",
+            "D",
+            "E",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.93,
+          "goles_contra": 1.27,
+          "diferencia": -0.34
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 2.3,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 79.6,
+        "prob_empate": 19.2,
+        "prob_visitante": 1.2
+      },
+      "diff_elo": 171.2,
+      "confianza": 85.6
+    },
+    {
+      "fixture_id": "401879658",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "376",
+        "nombre": "Southampton",
+        "pais": "",
+        "rating": 1553.95,
+        "rd": 77.42,
+        "partidos_jugados": 33,
+        "pj_reales": 33,
+        "form_score": 9.3,
+        "form_local": 31.3,
+        "form_visitante": 1.0,
+        "momentum": "stable",
+        "momentum_diff": -3.4,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "1V 4D",
+          "resultados": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.27,
+          "goles_contra": 2.2,
+          "diferencia": -0.93
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -15.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "347",
+        "nombre": "Cardiff",
+        "pais": "",
+        "rating": 1524.08,
+        "rd": 86.09,
+        "partidos_jugados": 25,
+        "pj_reales": 25,
+        "form_score": 76.0,
+        "form_local": 32.8,
+        "form_visitante": 92.4,
+        "momentum": "stable",
+        "momentum_diff": -1.3,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2D",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.2,
+          "goles_contra": 1.8,
+          "diferencia": 0.4
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 9.5,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 50.7,
+        "prob_empate": 22.5,
+        "prob_visitante": 26.8
+      },
+      "diff_elo": 29.9,
+      "confianza": 14.9
+    },
+    {
+      "fixture_id": "401879657",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "318",
+        "nombre": "Swansea",
+        "pais": "",
+        "rating": 1575.53,
+        "rd": 83.97,
+        "partidos_jugados": 25,
+        "pj_reales": 25,
+        "form_score": 49.7,
+        "form_local": 46.6,
+        "form_visitante": 53.4,
+        "momentum": "stable",
+        "momentum_diff": 0.6,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 8
+        },
+        "ultimos5": {
+          "texto": "5E",
+          "resultados": [
+            "E",
+            "E",
+            "E",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.87,
+          "goles_contra": 1.6,
+          "diferencia": 0.27
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -6.3,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "372",
+        "nombre": "Charlton",
+        "pais": "",
+        "rating": 1449.87,
+        "rd": 87.28,
+        "partidos_jugados": 25,
+        "pj_reales": 25,
+        "form_score": 29.6,
+        "form_local": 88.0,
+        "form_visitante": 11.8,
+        "momentum": "stable",
+        "momentum_diff": -1.1,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "D",
+            "D",
+            "V",
+            "V",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.13,
+          "goles_contra": 1.13,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 10.1,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 69.8,
+        "prob_empate": 20.2,
+        "prob_visitante": 10.0
+      },
+      "diff_elo": 125.7,
+      "confianza": 62.8
+    },
+    {
+      "fixture_id": "401880562",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "395",
+        "nombre": "Watford",
+        "pais": "",
+        "rating": 1416.19,
+        "rd": 84.44,
+        "partidos_jugados": 26,
+        "pj_reales": 26,
+        "form_score": 52.4,
+        "form_local": 56.6,
+        "form_visitante": 37.6,
+        "momentum": "stable",
+        "momentum_diff": 0.2,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "1V 4E",
+          "resultados": [
+            "E",
+            "E",
+            "E",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.73,
+          "goles_contra": 2.2,
+          "diferencia": -0.47
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 3.1,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "334",
+        "nombre": "QPR",
+        "pais": "",
+        "rating": 1556.07,
+        "rd": 84.63,
+        "partidos_jugados": 24,
+        "pj_reales": 24,
+        "form_score": 46.5,
+        "form_local": 57.6,
+        "form_visitante": 34.4,
+        "momentum": "stable",
+        "momentum_diff": 0.4,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "1D 4E",
+          "resultados": [
+            "E",
+            "E",
+            "E",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.13,
+          "goles_contra": 1.33,
+          "diferencia": -0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -11.7,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 39.2,
+        "prob_empate": 19.9,
+        "prob_visitante": 40.9
+      },
+      "diff_elo": -139.9,
+      "confianza": 69.9
+    },
+    {
+      "fixture_id": "401880563",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "383",
+        "nombre": "West Brom",
+        "pais": "",
+        "rating": 1617.64,
+        "rd": 84.32,
+        "partidos_jugados": 26,
+        "pj_reales": 26,
+        "form_score": 21.4,
+        "form_local": 30.4,
+        "form_visitante": 43.5,
+        "momentum": "stable",
+        "momentum_diff": -2.4,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "1V 2D 2E",
+          "resultados": [
+            "D",
+            "D",
+            "E",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.07,
+          "goles_contra": 1.27,
+          "diferencia": -0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -6.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "336",
+        "nombre": "Stoke",
+        "pais": "",
+        "rating": 1647.19,
+        "rd": 86.11,
+        "partidos_jugados": 29,
+        "pj_reales": 29,
+        "form_score": 71.2,
+        "form_local": 35.6,
+        "form_visitante": 77.2,
+        "momentum": "stable",
+        "momentum_diff": 0.7,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "D",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.4,
+          "goles_contra": 1.07,
+          "diferencia": 0.33
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -6.6,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 46.1,
+        "prob_empate": 22.5,
+        "prob_visitante": 31.4
+      },
+      "diff_elo": -29.5,
+      "confianza": 14.8
+    },
+    {
+      "fixture_id": "401880564",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "352",
+        "nombre": "Wrexham",
+        "pais": "",
+        "rating": 1563.64,
+        "rd": 85.97,
+        "partidos_jugados": 25,
+        "pj_reales": 25,
+        "form_score": 33.4,
+        "form_local": 34.8,
+        "form_visitante": 71.0,
+        "momentum": "stable",
+        "momentum_diff": -2.1,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2D",
+          "resultados": [
+            "D",
+            "D",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.13,
+          "goles_contra": 0.73,
+          "diferencia": 0.4
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 8.9,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "358",
+        "nombre": "Bolton",
+        "pais": "",
+        "rating": 1546.52,
+        "rd": 83.87,
+        "partidos_jugados": 27,
+        "pj_reales": 27,
+        "form_score": 28.1,
+        "form_local": 97.4,
+        "form_visitante": 10.8,
+        "momentum": "stable",
+        "momentum_diff": -2.4,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 3D",
+          "resultados": [
+            "D",
+            "D",
+            "V",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.0,
+          "goles_contra": 1.6,
+          "diferencia": 0.4
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 12.6,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 55.6,
+        "prob_empate": 22.8,
+        "prob_visitante": 21.7
+      },
+      "diff_elo": 17.1,
+      "confianza": 8.6
+    },
+    {
+      "fixture_id": "401880025",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "3802",
+        "nombre": "Wimbledon",
+        "pais": "",
+        "rating": 1424.65,
+        "rd": 80.28,
+        "partidos_jugados": 30,
+        "pj_reales": 30,
+        "form_score": 0.9,
+        "form_local": 9.0,
+        "form_visitante": 4.3,
+        "momentum": "stable",
+        "momentum_diff": -0.6,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 8
+        },
+        "ultimos5": {
+          "texto": "5D",
+          "resultados": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.93,
+          "goles_contra": 2.0,
+          "diferencia": -1.07
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -8.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "342",
+        "nombre": "Peterborough",
+        "pais": "",
+        "rating": 1452.7,
+        "rd": 76.59,
+        "partidos_jugados": 35,
+        "pj_reales": 35,
+        "form_score": 91.7,
+        "form_local": 70.4,
+        "form_visitante": 81.6,
+        "momentum": "up",
+        "momentum_diff": 5.2,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "4V 1E",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.4,
+          "goles_contra": 1.6,
+          "diferencia": -0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 15.3,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 38.9,
+        "prob_empate": 22.5,
+        "prob_visitante": 38.6
+      },
+      "diff_elo": -28.0,
+      "confianza": 14.0
+    },
+    {
+      "fixture_id": "401880024",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "397",
+        "nombre": "Barnsley",
+        "pais": "",
+        "rating": 1420.82,
+        "rd": 80.31,
+        "partidos_jugados": 31,
+        "pj_reales": 31,
+        "form_score": 88.7,
+        "form_local": 70.4,
+        "form_visitante": 77.2,
+        "momentum": "stable",
+        "momentum_diff": 5.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "4V 1D",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.87,
+          "goles_contra": 1.6,
+          "diferencia": 0.27
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 9.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "340",
+        "nombre": "Notts County",
+        "pais": "",
+        "rating": 1615.72,
+        "rd": 77.8,
+        "partidos_jugados": 31,
+        "pj_reales": 31,
+        "form_score": 64.0,
+        "form_local": 86.6,
+        "form_visitante": 66.4,
+        "momentum": "stable",
+        "momentum_diff": -1.2,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 3E",
+          "resultados": [
+            "E",
+            "E",
+            "V",
+            "V",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.6,
+          "goles_contra": 0.67,
+          "diferencia": 0.93
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 12.7,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 31.4,
+        "prob_empate": 18.6,
+        "prob_visitante": 50.0
+      },
+      "diff_elo": -194.9,
+      "confianza": 97.5
+    },
+    {
+      "fixture_id": "401880023",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "346",
+        "nombre": "Blackpool",
+        "pais": "",
+        "rating": 1445.29,
+        "rd": 83.22,
+        "partidos_jugados": 29,
+        "pj_reales": 29,
+        "form_score": 16.4,
+        "form_local": 0.0,
+        "form_visitante": 47.3,
+        "momentum": "stable",
+        "momentum_diff": -0.4,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2D 3E",
+          "resultados": [
+            "D",
+            "D",
+            "E",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.93,
+          "goles_contra": 1.6,
+          "diferencia": -0.67
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 3.1,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "279",
+        "nombre": "Doncaster",
+        "pais": "",
+        "rating": 1540.92,
+        "rd": 81.53,
+        "partidos_jugados": 29,
+        "pj_reales": 29,
+        "form_score": 36.1,
+        "form_local": 93.6,
+        "form_visitante": 35.6,
+        "momentum": "stable",
+        "momentum_diff": -4.7,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2D",
+          "resultados": [
+            "D",
+            "D",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.33,
+          "goles_contra": 0.6,
+          "diferencia": 0.73
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 24.4,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 38.0,
+        "prob_empate": 20.9,
+        "prob_visitante": 41.1
+      },
+      "diff_elo": -95.6,
+      "confianza": 47.8
+    },
+    {
+      "fixture_id": "401880022",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "3129",
+        "nombre": "Bromley",
+        "pais": "",
+        "rating": 1364.16,
+        "rd": 84.27,
+        "partidos_jugados": 30,
+        "pj_reales": 30,
+        "form_score": 65.6,
+        "form_local": 67.0,
+        "form_visitante": 18.4,
+        "momentum": "stable",
+        "momentum_diff": 3.1,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 3D",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.87,
+          "goles_contra": 1.73,
+          "diferencia": -0.86
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 16.8,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "285",
+        "nombre": "Stevenage",
+        "pais": "",
+        "rating": 1511.66,
+        "rd": 77.69,
+        "partidos_jugados": 30,
+        "pj_reales": 30,
+        "form_score": 2.8,
+        "form_local": 21.8,
+        "form_visitante": 0.0,
+        "momentum": "stable",
+        "momentum_diff": -2.7,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 6
+        },
+        "ultimos5": {
+          "texto": "5D",
+          "resultados": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.8,
+          "goles_contra": 2.0,
+          "diferencia": -1.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -18.7,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 43.3,
+        "prob_empate": 19.7,
+        "prob_visitante": 37.0
+      },
+      "diff_elo": -147.5,
+      "confianza": 73.8
+    },
+    {
+      "fixture_id": "401880020",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "309",
+        "nombre": "Leyton Orient",
+        "pais": "",
+        "rating": 1517.37,
+        "rd": 77.83,
+        "partidos_jugados": 31,
+        "pj_reales": 31,
+        "form_score": 36.3,
+        "form_local": 42.3,
+        "form_visitante": 14.1,
+        "momentum": "stable",
+        "momentum_diff": 1.2,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2D 3E",
+          "resultados": [
+            "E",
+            "E",
+            "D",
+            "D",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.07,
+          "goles_contra": 1.4,
+          "diferencia": -0.33
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -2.6,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "311",
+        "nombre": "Oxford Utd",
+        "pais": "",
+        "rating": 1661.0,
+        "rd": 82.98,
+        "partidos_jugados": 31,
+        "pj_reales": 31,
+        "form_score": 10.3,
+        "form_local": 34.8,
+        "form_visitante": 25.3,
+        "momentum": "stable",
+        "momentum_diff": -4.0,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "1V 4D",
+          "resultados": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.6,
+          "goles_contra": 1.13,
+          "diferencia": 0.47
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -19.8,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 40.3,
+        "prob_empate": 19.8,
+        "prob_visitante": 39.8
+      },
+      "diff_elo": -143.6,
+      "confianza": 71.8
+    },
+    {
+      "fixture_id": "401880018",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "338",
+        "nombre": "Reading",
+        "pais": "",
+        "rating": 1558.43,
+        "rd": 79.73,
+        "partidos_jugados": 29,
+        "pj_reales": 29,
+        "form_score": 36.2,
+        "form_local": 32.2,
+        "form_visitante": 96.6,
+        "momentum": "down",
+        "momentum_diff": -5.3,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2D",
+          "resultados": [
+            "D",
+            "D",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.2,
+          "goles_contra": 1.4,
+          "diferencia": 0.8
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 8.3,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "390",
+        "nombre": "MK Dons",
+        "pais": "",
+        "rating": 1638.12,
+        "rd": 78.05,
+        "partidos_jugados": 30,
+        "pj_reales": 30,
+        "form_score": 89.8,
+        "form_local": 100.0,
+        "form_visitante": 71.8,
+        "momentum": "stable",
+        "momentum_diff": 4.4,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "4V 1D",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.2,
+          "goles_contra": 1.0,
+          "diferencia": 1.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 15.8,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 35.4,
+        "prob_empate": 21.3,
+        "prob_visitante": 43.3
+      },
+      "diff_elo": -79.7,
+      "confianza": 39.8
+    },
+    {
+      "fixture_id": "401880017",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "399",
+        "nombre": "Sheffield Wed",
+        "pais": "",
+        "rating": 1547.21,
+        "rd": 83.91,
+        "partidos_jugados": 27,
+        "pj_reales": 27,
+        "form_score": 79.8,
+        "form_local": 80.1,
+        "form_visitante": 38.7,
+        "momentum": "stable",
+        "momentum_diff": 4.5,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 3E",
+          "resultados": [
+            "V",
+            "V",
+            "E",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.6,
+          "goles_contra": 1.33,
+          "diferencia": 0.27
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -8.5,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "335",
+        "nombre": "Huddersfield",
+        "pais": "",
+        "rating": 1697.65,
+        "rd": 81.89,
+        "partidos_jugados": 30,
+        "pj_reales": 30,
+        "form_score": 56.7,
+        "form_local": 67.3,
+        "form_visitante": 65.0,
+        "momentum": "stable",
+        "momentum_diff": -3.6,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "1V 4E",
+          "resultados": [
+            "E",
+            "E",
+            "E",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.67,
+          "goles_contra": 0.87,
+          "diferencia": 0.8
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 6.5,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 37.5,
+        "prob_empate": 19.7,
+        "prob_visitante": 42.8
+      },
+      "diff_elo": -150.4,
+      "confianza": 75.2
+    },
+    {
+      "fixture_id": "401880015",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "350",
+        "nombre": "Wigan",
+        "pais": "",
+        "rating": 1508.53,
+        "rd": 79.12,
+        "partidos_jugados": 30,
+        "pj_reales": 30,
+        "form_score": 39.6,
+        "form_local": 47.3,
+        "form_visitante": 29.0,
+        "momentum": "stable",
+        "momentum_diff": -2.0,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2D 3E",
+          "resultados": [
+            "E",
+            "E",
+            "D",
+            "D",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.13,
+          "goles_contra": 1.27,
+          "diferencia": -0.14
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 1.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "387",
+        "nombre": "Bradford",
+        "pais": "",
+        "rating": 1706.54,
+        "rd": 80.94,
+        "partidos_jugados": 34,
+        "pj_reales": 34,
+        "form_score": 73.6,
+        "form_local": 33.8,
+        "form_visitante": 91.3,
+        "momentum": "stable",
+        "momentum_diff": 1.3,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2D",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.67,
+          "goles_contra": 1.4,
+          "diferencia": 0.27
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 5.2,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 28.0,
+        "prob_empate": 18.6,
+        "prob_visitante": 53.4
+      },
+      "diff_elo": -198.0,
+      "confianza": 99.0
+    },
+    {
+      "fixture_id": "401880014",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "344",
+        "nombre": "Wycombe",
+        "pais": "",
+        "rating": 1546.39,
+        "rd": 78.57,
+        "partidos_jugados": 30,
+        "pj_reales": 30,
+        "form_score": 73.1,
+        "form_local": 87.8,
+        "form_visitante": 29.0,
+        "momentum": "stable",
+        "momentum_diff": 1.3,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2D",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.6,
+          "goles_contra": 1.2,
+          "diferencia": 0.4
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -4.7,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "375",
+        "nombre": "Leicester",
+        "pais": "",
+        "rating": 1626.37,
+        "rd": 81.01,
+        "partidos_jugados": 29,
+        "pj_reales": 29,
+        "form_score": 64.8,
+        "form_local": 100.0,
+        "form_visitante": 58.4,
+        "momentum": "stable",
+        "momentum_diff": 0.6,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2E",
+          "resultados": [
+            "E",
+            "E",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.33,
+          "goles_contra": 1.13,
+          "diferencia": 1.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 5.3,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 45.1,
+        "prob_empate": 21.3,
+        "prob_visitante": 33.6
+      },
+      "diff_elo": -80.0,
+      "confianza": 40.0
+    },
+    {
+      "fixture_id": "401880676",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "2731",
+        "nombre": "Accrington",
+        "pais": "",
+        "rating": 1426.74,
+        "rd": 80.02,
+        "partidos_jugados": 28,
+        "pj_reales": 28,
+        "form_score": 43.4,
+        "form_local": 55.8,
+        "form_visitante": 27.3,
+        "momentum": "stable",
+        "momentum_diff": -3.4,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "1V 2D 2E",
+          "resultados": [
+            "E",
+            "E",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.33,
+          "goles_contra": 2.0,
+          "diferencia": -0.67
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -7.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "302",
+        "nombre": "Shrewsbury",
+        "pais": "",
+        "rating": 1384.79,
+        "rd": 79.54,
+        "partidos_jugados": 29,
+        "pj_reales": 29,
+        "form_score": 41.4,
+        "form_local": 9.9,
+        "form_visitante": 56.6,
+        "momentum": "stable",
+        "momentum_diff": -1.4,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "1V 2D 2E",
+          "resultados": [
+            "E",
+            "E",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.33,
+          "goles_contra": 2.0,
+          "diferencia": -0.67
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -3.8,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 59.0,
+        "prob_empate": 22.2,
+        "prob_visitante": 18.8
+      },
+      "diff_elo": 42.0,
+      "confianza": 21.0
+    },
+    {
+      "fixture_id": "401880675",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "339",
+        "nombre": "Colchester",
+        "pais": "",
+        "rating": 1356.21,
+        "rd": 79.81,
+        "partidos_jugados": 29,
+        "pj_reales": 29,
+        "form_score": 66.4,
+        "form_local": 73.3,
+        "form_visitante": 0.0,
+        "momentum": "stable",
+        "momentum_diff": 2.1,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 3D",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.93,
+          "goles_contra": 1.13,
+          "diferencia": -0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -2.5,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "402",
+        "nombre": "Rotherham",
+        "pais": "",
+        "rating": 1315.43,
+        "rd": 79.79,
+        "partidos_jugados": 28,
+        "pj_reales": 28,
+        "form_score": 32.9,
+        "form_local": 11.3,
+        "form_visitante": 33.6,
+        "momentum": "stable",
+        "momentum_diff": 1.4,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3D 2E",
+          "resultados": [
+            "E",
+            "E",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.53,
+          "goles_contra": 1.87,
+          "diferencia": -0.34
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -2.0,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 61.7,
+        "prob_empate": 22.2,
+        "prob_visitante": 16.1
+      },
+      "diff_elo": 40.8,
+      "confianza": 20.4
+    },
+    {
+      "fixture_id": "401880674",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "396",
+        "nombre": "Crewe",
+        "pais": "",
+        "rating": 1497.79,
+        "rd": 77.97,
+        "partidos_jugados": 32,
+        "pj_reales": 32,
+        "form_score": 80.8,
+        "form_local": 85.6,
+        "form_visitante": 42.4,
+        "momentum": "stable",
+        "momentum_diff": 3.6,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 3E",
+          "resultados": [
+            "V",
+            "V",
+            "E",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.8,
+          "goles_contra": 1.6,
+          "diferencia": 0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 5.6,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "332",
+        "nombre": "Oldham",
+        "pais": "",
+        "rating": 1402.93,
+        "rd": 77.69,
+        "partidos_jugados": 30,
+        "pj_reales": 30,
+        "form_score": 31.9,
+        "form_local": 95.5,
+        "form_visitante": 20.4,
+        "momentum": "stable",
+        "momentum_diff": -3.9,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "D",
+            "D",
+            "V",
+            "V",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.6,
+          "goles_contra": 1.27,
+          "diferencia": 0.33
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 8.0,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 69.8,
+        "prob_empate": 21.0,
+        "prob_visitante": 9.3
+      },
+      "diff_elo": 94.9,
+      "confianza": 47.4
+    },
+    {
+      "fixture_id": "401880672",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "386",
+        "nombre": "Grimsby",
+        "pais": "",
+        "rating": 1474.48,
+        "rd": 80.44,
+        "partidos_jugados": 29,
+        "pj_reales": 29,
+        "form_score": 80.9,
+        "form_local": 87.9,
+        "form_visitante": 42.3,
+        "momentum": "stable",
+        "momentum_diff": 3.6,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 3E",
+          "resultados": [
+            "V",
+            "V",
+            "E",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.67,
+          "goles_contra": 1.13,
+          "diferencia": 0.54
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 15.2,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "345",
+        "nombre": "Tranmere",
+        "pais": "",
+        "rating": 1511.85,
+        "rd": 80.68,
+        "partidos_jugados": 27,
+        "pj_reales": 27,
+        "form_score": 32.5,
+        "form_local": 100.0,
+        "form_visitante": 22.8,
+        "momentum": "stable",
+        "momentum_diff": -3.9,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "D",
+            "D",
+            "V",
+            "V",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.07,
+          "goles_contra": 0.73,
+          "diferencia": 1.34
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 16.5,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 53.3,
+        "prob_empate": 22.3,
+        "prob_visitante": 24.4
+      },
+      "diff_elo": -37.4,
+      "confianza": 18.7
+    },
+    {
+      "fixture_id": "401880671",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "635",
+        "nombre": "Newport",
+        "pais": "",
+        "rating": 1464.67,
+        "rd": 79.13,
+        "partidos_jugados": 29,
+        "pj_reales": 29,
+        "form_score": 62.2,
+        "form_local": 51.0,
+        "form_visitante": 85.6,
+        "momentum": "stable",
+        "momentum_diff": 0.4,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 3E",
+          "resultados": [
+            "E",
+            "E",
+            "V",
+            "V",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.6,
+          "goles_contra": 1.13,
+          "diferencia": 0.47
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 7.1,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "280",
+        "nombre": "Barnet",
+        "pais": "",
+        "rating": 1559.89,
+        "rd": 83.55,
+        "partidos_jugados": 30,
+        "pj_reales": 30,
+        "form_score": 26.6,
+        "form_local": 76.3,
+        "form_visitante": 20.8,
+        "momentum": "stable",
+        "momentum_diff": -0.9,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 3D",
+          "resultados": [
+            "D",
+            "D",
+            "V",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.4,
+          "goles_contra": 1.33,
+          "diferencia": 0.07
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -0.6,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 44.7,
+        "prob_empate": 20.9,
+        "prob_visitante": 34.3
+      },
+      "diff_elo": -95.2,
+      "confianza": 47.6
+    },
+    {
+      "fixture_id": "401880669",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "348",
+        "nombre": "Port Vale",
+        "pais": "",
+        "rating": 1499.34,
+        "rd": 77.74,
+        "partidos_jugados": 31,
+        "pj_reales": 31,
+        "form_score": 84.7,
+        "form_local": 95.5,
+        "form_visitante": 41.3,
+        "momentum": "stable",
+        "momentum_diff": 2.2,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2E",
+          "resultados": [
+            "V",
+            "V",
+            "E",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.8,
+          "goles_contra": 1.6,
+          "diferencia": 0.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -0.6,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "3891",
+        "nombre": "Fleetwood Town",
+        "pais": "",
+        "rating": 1452.68,
+        "rd": 79.36,
+        "partidos_jugados": 31,
+        "pj_reales": 31,
+        "form_score": 53.5,
+        "form_local": 43.1,
+        "form_visitante": 65.4,
+        "momentum": "stable",
+        "momentum_diff": -0.4,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "1V 4E",
+          "resultados": [
+            "E",
+            "E",
+            "E",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.2,
+          "goles_contra": 1.2,
+          "diferencia": 0.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 7.3,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 62.0,
+        "prob_empate": 22.1,
+        "prob_visitante": 15.9
+      },
+      "diff_elo": 46.7,
+      "confianza": 23.3
+    },
+    {
+      "fixture_id": "401880668",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "303",
+        "nombre": "Rochdale",
+        "pais": "",
+        "rating": 1380.86,
+        "rd": 80.73,
+        "partidos_jugados": 28,
+        "pj_reales": 28,
+        "form_score": 64.0,
+        "form_local": 57.9,
+        "form_visitante": 74.0,
+        "momentum": "stable",
+        "momentum_diff": 1.8,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2E",
+          "resultados": [
+            "E",
+            "E",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.6,
+          "goles_contra": 1.53,
+          "diferencia": 0.07
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 7.4,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "343",
+        "nombre": "Chesterfield",
+        "pais": "",
+        "rating": 1509.68,
+        "rd": 79.14,
+        "partidos_jugados": 31,
+        "pj_reales": 31,
+        "form_score": 27.0,
+        "form_local": 91.4,
+        "form_visitante": 5.8,
+        "momentum": "stable",
+        "momentum_diff": -1.3,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 3D",
+          "resultados": [
+            "D",
+            "D",
+            "V",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.47,
+          "goles_contra": 0.93,
+          "diferencia": 0.54
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -2.6,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 41.6,
+        "prob_empate": 20.2,
+        "prob_visitante": 38.2
+      },
+      "diff_elo": -128.8,
+      "confianza": 64.4
+    },
+    {
+      "fixture_id": "401880667",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "341",
+        "nombre": "Swindon",
+        "pais": "",
+        "rating": 1290.57,
+        "rd": 83.72,
+        "partidos_jugados": 28,
+        "pj_reales": 28,
+        "form_score": 27.5,
+        "form_local": 12.2,
+        "form_visitante": 63.9,
+        "momentum": "stable",
+        "momentum_diff": 0.5,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "D",
+            "D",
+            "V",
+            "V",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.47,
+          "goles_contra": 1.47,
+          "diferencia": -1.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -6.6,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "2594",
+        "nombre": "Crawley",
+        "pais": "",
+        "rating": 1359.44,
+        "rd": 80.91,
+        "partidos_jugados": 30,
+        "pj_reales": 30,
+        "form_score": 14.5,
+        "form_local": 46.2,
+        "form_visitante": 9.8,
+        "momentum": "stable",
+        "momentum_diff": -1.8,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3D 2E",
+          "resultados": [
+            "D",
+            "D",
+            "E",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.07,
+          "goles_contra": 1.93,
+          "diferencia": -0.86
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 2.9,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 45.9,
+        "prob_empate": 21.6,
+        "prob_visitante": 32.5
+      },
+      "diff_elo": -68.9,
+      "confianza": 34.4
+    },
+    {
+      "fixture_id": "401880666",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "401",
+        "nombre": "Walsall",
+        "pais": "",
+        "rating": 1457.63,
+        "rd": 80.55,
+        "partidos_jugados": 29,
+        "pj_reales": 29,
+        "form_score": 90.0,
+        "form_local": 67.0,
+        "form_visitante": 94.6,
+        "momentum": "stable",
+        "momentum_diff": 4.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "4V 1D",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.4,
+          "goles_contra": 1.07,
+          "diferencia": 0.33
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 2.3,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "320",
+        "nombre": "Cheltenham",
+        "pais": "",
+        "rating": 1371.97,
+        "rd": 79.2,
+        "partidos_jugados": 29,
+        "pj_reales": 29,
+        "form_score": 14.9,
+        "form_local": 56.6,
+        "form_visitante": 2.0,
+        "momentum": "stable",
+        "momentum_diff": -2.2,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3D 2E",
+          "resultados": [
+            "D",
+            "D",
+            "E",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.13,
+          "goles_contra": 1.67,
+          "diferencia": -0.54
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -15.3,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 71.5,
+        "prob_empate": 21.2,
+        "prob_visitante": 7.3
+      },
+      "diff_elo": 85.7,
+      "confianza": 42.8
+    },
+    {
+      "fixture_id": "401880665",
+      "fecha": "2027-01-01T10:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "315",
+        "nombre": "York City",
+        "pais": "",
+        "rating": 1441.44,
+        "rd": 79.41,
+        "partidos_jugados": 28,
+        "pj_reales": 28,
+        "form_score": 41.8,
+        "form_local": 67.7,
+        "form_visitante": 3.4,
+        "momentum": "stable",
+        "momentum_diff": -1.4,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "1V 2D 2E",
+          "resultados": [
+            "E",
+            "E",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.53,
+          "goles_contra": 2.0,
+          "diferencia": 0.53
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 7.2,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "4703",
+        "nombre": "Salford City",
+        "pais": "",
+        "rating": 1495.38,
+        "rd": 81.0,
+        "partidos_jugados": 27,
+        "pj_reales": 27,
+        "form_score": 50.9,
+        "form_local": 60.9,
+        "form_visitante": 45.0,
+        "momentum": "stable",
+        "momentum_diff": -1.0,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 6
+        },
+        "ultimos5": {
+          "texto": "5E",
+          "resultados": [
+            "E",
+            "E",
+            "E",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 0.93,
+          "goles_contra": 1.0,
+          "diferencia": -0.07
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -10.2,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 48.2,
+        "prob_empate": 21.9,
+        "prob_visitante": 29.9
+      },
+      "diff_elo": -53.9,
+      "confianza": 27.0
+    },
+    {
+      "fixture_id": "401900840",
+      "fecha": "2027-01-01T11:30:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "11:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "817",
+        "nombre": "Al Nassr",
+        "pais": "",
+        "rating": 1735.69,
+        "rd": 94.49,
+        "partidos_jugados": 25,
+        "pj_reales": 25,
+        "form_score": 36.5,
+        "form_local": 35.6,
+        "form_visitante": 92.8,
+        "momentum": "down",
+        "momentum_diff": -5.3,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2D",
+          "resultados": [
+            "D",
+            "D",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.4,
+          "goles_contra": 1.4,
+          "diferencia": 1.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 9.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "929",
+        "nombre": "Al Hilal",
+        "pais": "",
+        "rating": 1845.42,
+        "rd": 116.82,
+        "partidos_jugados": 22,
+        "pj_reales": 22,
+        "form_score": 95.0,
+        "form_local": 100.0,
+        "form_visitante": 81.8,
+        "momentum": "stable",
+        "momentum_diff": 2.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "4V 1E",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.07,
+          "goles_contra": 0.73,
+          "diferencia": 1.34
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -3.7,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 33.5,
+        "prob_empate": 20.6,
+        "prob_visitante": 45.9
+      },
+      "diff_elo": -109.7,
+      "confianza": 54.9
+    },
+    {
+      "fixture_id": "401879663",
+      "fecha": "2027-01-01T12:30:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "12:30",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "379",
+        "nombre": "Burnley",
+        "pais": "",
+        "rating": 1416.61,
+        "rd": 80.05,
+        "partidos_jugados": 32,
+        "pj_reales": 32,
+        "form_score": 68.4,
+        "form_local": 81.2,
+        "form_visitante": 6.4,
+        "momentum": "stable",
+        "momentum_diff": 3.3,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 2D 1E",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "D",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.13,
+          "goles_contra": 1.6,
+          "diferencia": -0.47
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 7.8,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "398",
+        "nombre": "Sheffield Utd",
+        "pais": "",
+        "rating": 1571.15,
+        "rd": 82.86,
+        "partidos_jugados": 27,
+        "pj_reales": 27,
+        "form_score": 58.9,
+        "form_local": 94.6,
+        "form_visitante": 38.0,
+        "momentum": "stable",
+        "momentum_diff": 0.8,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 1D 2E",
+          "resultados": [
+            "E",
+            "E",
+            "V",
+            "V",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.6,
+          "goles_contra": 1.07,
+          "diferencia": 0.53
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 7.7,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 37.2,
+        "prob_empate": 19.6,
+        "prob_visitante": 43.2
+      },
+      "diff_elo": -154.5,
+      "confianza": 77.3
+    },
+    {
+      "fixture_id": "401879182",
+      "fecha": "2027-01-01T15:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "15:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "357",
+        "nombre": "Leeds",
+        "pais": "",
+        "rating": 1709.75,
+        "rd": 83.09,
+        "partidos_jugados": 28,
+        "pj_reales": 28,
+        "form_score": 74.7,
+        "form_local": 100.0,
+        "form_visitante": 69.0,
+        "momentum": "stable",
+        "momentum_diff": -0.3,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2D",
+          "resultados": [
+            "V",
+            "V",
+            "D",
+            "D",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.87,
+          "goles_contra": 0.73,
+          "diferencia": 1.14
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 7.8,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "368",
+        "nombre": "Everton",
+        "pais": "",
+        "rating": 1604.26,
+        "rd": 85.83,
+        "partidos_jugados": 25,
+        "pj_reales": 25,
+        "form_score": 35.0,
+        "form_local": 38.0,
+        "form_visitante": 23.7,
+        "momentum": "stable",
+        "momentum_diff": -0.6,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3D 2E",
+          "resultados": [
+            "E",
+            "E",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.27,
+          "goles_contra": 1.4,
+          "diferencia": -0.13
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -14.6,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 72.2,
+        "prob_empate": 20.7,
+        "prob_visitante": 7.1
+      },
+      "diff_elo": 105.5,
+      "confianza": 52.7
+    },
+    {
+      "fixture_id": "401892107",
+      "fecha": "2027-01-01T23:00:00-05:00",
+      "fecha_display": "2027-01-01",
+      "hora": "23:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "8352",
+        "nombre": "Wellington",
+        "pais": "",
+        "rating": 1613.75,
+        "rd": 114.33,
+        "partidos_jugados": 13,
+        "pj_reales": 13,
+        "form_score": 100.0,
+        "form_local": 50.0,
+        "form_visitante": 100.0,
+        "momentum": "stable",
+        "momentum_diff": 0.0,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 5
+        },
+        "ultimos5": {
+          "texto": "5V",
+          "resultados": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 3.8,
+          "goles_contra": 0.8,
+          "diferencia": 3.0
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 37.0,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "5323",
+        "nombre": "Newcastle Jets",
+        "pais": "",
+        "rating": 1191.98,
+        "rd": 126.65,
+        "partidos_jugados": 13,
+        "pj_reales": 13,
+        "form_score": 11.7,
+        "form_local": 5.1,
+        "form_visitante": 11.8,
+        "momentum": "stable",
+        "momentum_diff": 1.0,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3D 2E",
+          "resultados": [
+            "D",
+            "D",
+            "E",
+            "E",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.13,
+          "goles_contra": 2.33,
+          "diferencia": -1.2
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -2.3,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 87.2,
+        "prob_empate": 11.9,
+        "prob_visitante": 0.9
+      },
+      "diff_elo": 421.8,
+      "confianza": 100.0
+    }
+  ]
+}
