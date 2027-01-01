@@ -1,0 +1,70 @@
+{
+  "partidos": [
+    {
+      "fixture_id": "401892108",
+      "fecha": "2027-01-01",
+      "fecha_hora_espn": "2027-01-01T08:00Z",
+      "liga_pais": "",
+      "liga_nombre": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "13696",
+        "name": "Western Sydney"
+      },
+      "equipo_visitante": {
+        "id": "19340",
+        "name": "Macarthur"
+      },
+      "goles_local": 3,
+      "goles_visitante": 1,
+      "estadisticas": null,
+      "neutral": false,
+      "prediccion_previa": {
+        "fecha": "2027-01-01T03:00:00-05:00",
+        "prob_local": 60.4,
+        "prob_empate": 22.4,
+        "prob_visitante": 17.2,
+        "diff_elo": 33.2,
+        "pj_h": 26,
+        "pj_a": 8,
+        "rating_local": 1599.45,
+        "rating_visitante": 1566.22,
+        "overperformance_h": 9.0,
+        "overperformance_a": -3.6
+      }
+    },
+    {
+      "fixture_id": "401913209",
+      "fecha": "2027-01-01",
+      "fecha_hora_espn": "2027-01-01T06:00Z",
+      "liga_pais": "",
+      "liga_nombre": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "20287",
+        "name": "Newcastle Jets "
+      },
+      "equipo_visitante": {
+        "id": "21133",
+        "name": "Wellington"
+      },
+      "goles_local": 1,
+      "goles_visitante": 2,
+      "estadisticas": null,
+      "neutral": false,
+      "prediccion_previa": {
+        "fecha": "2027-01-01T01:00:00-05:00",
+        "prob_local": 27.2,
+        "prob_empate": 16.6,
+        "prob_visitante": 56.3,
+        "diff_elo": -284.6,
+        "pj_h": 5,
+        "pj_a": 13,
+        "rating_local": 1329.14,
+        "rating_visitante": 1613.75,
+        "overperformance_h": -7.0,
+        "overperformance_a": -18.9
+      }
+    }
+  ]
+}
