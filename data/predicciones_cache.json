@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T19:26:20.614542Z",
+  "generado": "2027-01-01T01:05:21.250083Z",
   "fecha_consulta": "2026-12-31",
   "total": 11,
   "predicciones": [
@@ -385,34 +385,34 @@
         "rd": 172.9,
         "partidos_jugados": 9,
         "pj_reales": 9,
-        "form_score": 67.7,
+        "form_score": 46.6,
         "form_local": 50.0,
-        "form_visitante": 65.6,
+        "form_visitante": 42.6,
         "momentum": "stable",
-        "momentum_diff": 4.1,
+        "momentum_diff": 1.0,
         "streak": {
           "tipo": "W",
-          "cantidad": 2
+          "cantidad": 1
         },
         "ultimos5": {
-          "texto": "2V 2D 1E",
+          "texto": "1V 3D 1E",
           "resultados": [
             "V",
-            "V",
             "D",
             "D",
-            "E"
+            "E",
+            "D"
           ]
         },
         "goal_trend": {
-          "goles_favor": 0.9,
-          "goles_contra": 1.8,
-          "diferencia": -0.9
+          "goles_favor": 0.78,
+          "goles_contra": 1.89,
+          "diferencia": -1.11
         },
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 3.9,
+        "overperformance": -0.1,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -423,40 +423,40 @@
         "rd": 151.19,
         "partidos_jugados": 13,
         "pj_reales": 13,
-        "form_score": 9.6,
-        "form_local": 18.5,
+        "form_score": 16.0,
+        "form_local": 34.0,
         "form_visitante": 15.2,
         "momentum": "stable",
-        "momentum_diff": -4.8,
+        "momentum_diff": -2.3,
         "streak": {
           "tipo": "L",
-          "cantidad": 3
+          "cantidad": 2
         },
         "ultimos5": {
-          "texto": "4D 1E",
+          "texto": "1V 3D 1E",
           "resultados": [
             "D",
             "D",
-            "D",
             "E",
-            "D"
+            "D",
+            "V"
           ]
         },
         "goal_trend": {
-          "goles_favor": 2.2,
-          "goles_contra": 3.2,
+          "goles_favor": 2.0,
+          "goles_contra": 3.0,
           "diferencia": -1.0
         },
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 0.8,
+        "overperformance": 3.9,
         "vol": 0.06
       },
       "prediccion": {
-        "prob_local": 70.3,
+        "prob_local": 68.9,
         "prob_empate": 20.4,
-        "prob_visitante": 9.3
+        "prob_visitante": 10.7
       },
       "diff_elo": 120.6,
       "confianza": 60.3
@@ -937,34 +937,34 @@
         "rd": 144.37,
         "partidos_jugados": 9,
         "pj_reales": 8,
-        "form_score": 22.5,
+        "form_score": 37.6,
         "form_local": 62.2,
-        "form_visitante": 19.9,
+        "form_visitante": 33.9,
         "momentum": "stable",
-        "momentum_diff": -1.9,
+        "momentum_diff": 2.1,
         "streak": {
           "tipo": "L",
-          "cantidad": 2
+          "cantidad": 1
         },
         "ultimos5": {
-          "texto": "1V 3D 1E",
+          "texto": "2V 2D 1E",
           "resultados": [
-            "D",
             "D",
             "V",
             "E",
-            "D"
+            "D",
+            "V"
           ]
         },
         "goal_trend": {
-          "goles_favor": 1.25,
-          "goles_contra": 2.38,
-          "diferencia": -1.13
+          "goles_favor": 1.43,
+          "goles_contra": 2.29,
+          "diferencia": -0.86
         },
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 3.7,
+        "overperformance": 7.4,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -975,40 +975,40 @@
         "rd": 94.01,
         "partidos_jugados": 23,
         "pj_reales": 21,
-        "form_score": 75.2,
-        "form_local": 75.3,
-        "form_visitante": 45.5,
-        "momentum": "up",
-        "momentum_diff": 6.2,
+        "form_score": 55.3,
+        "form_local": 55.1,
+        "form_visitante": 45.9,
+        "momentum": "stable",
+        "momentum_diff": 0.4,
         "streak": {
           "tipo": "W",
-          "cantidad": 2
+          "cantidad": 1
         },
         "ultimos5": {
-          "texto": "2V 1D 2E",
+          "texto": "1V 3D 1E",
           "resultados": [
             "V",
-            "V",
             "E",
-            "E",
+            "D",
+            "D",
             "D"
           ]
         },
         "goal_trend": {
-          "goles_favor": 1.4,
-          "goles_contra": 1.73,
-          "diferencia": -0.33
+          "goles_favor": 1.67,
+          "goles_contra": 1.8,
+          "diferencia": -0.13
         },
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -9.7,
+        "overperformance": 1.4,
         "vol": 0.06
       },
       "prediccion": {
-        "prob_local": 51.5,
+        "prob_local": 56.3,
         "prob_empate": 22.6,
-        "prob_visitante": 25.9
+        "prob_visitante": 21.2
       },
       "diff_elo": 25.5,
       "confianza": 12.7
