@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-01T10:36:26.951886Z",
+  "generado": "2027-01-01T19:22:25.503544Z",
   "fecha_consulta": "2027-01-02",
   "total": 67,
   "predicciones": [
@@ -15,10 +15,10 @@
         "id": "20285",
         "nombre": "Sydney FC",
         "pais": "",
-        "rating": 1599.45,
-        "rd": 88.95,
-        "partidos_jugados": 26,
-        "pj_reales": 24,
+        "rating": 1617.64,
+        "rd": 87.21,
+        "partidos_jugados": 27,
+        "pj_reales": 25,
         "form_score": 36.1,
         "form_local": 5.1,
         "form_visitante": 100.0,
@@ -46,7 +46,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -14.6,
+        "overperformance": -16.3,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -88,12 +88,12 @@
         "vol": 0.06
       },
       "prediccion": {
-        "prob_local": 61.4,
-        "prob_empate": 20.7,
-        "prob_visitante": 17.9
+        "prob_local": 63.2,
+        "prob_empate": 20.3,
+        "prob_visitante": 16.5
       },
-      "diff_elo": 106.3,
-      "confianza": 53.2
+      "diff_elo": 124.5,
+      "confianza": 62.3
     },
     {
       "fixture_id": "401913207",
@@ -138,7 +138,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -3.3,
+        "overperformance": -3.6,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -176,7 +176,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 5.7,
+        "overperformance": 5.3,
         "vol": 0.06
       },
       "prediccion": {
@@ -230,7 +230,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -6.1,
+        "overperformance": -6.6,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -268,7 +268,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -3.3,
+        "overperformance": -3.8,
         "vol": 0.06
       },
       "prediccion": {
@@ -291,10 +291,10 @@
         "id": "5327",
         "nombre": "Sydney FC",
         "pais": "",
-        "rating": 1599.45,
-        "rd": 88.95,
-        "partidos_jugados": 26,
-        "pj_reales": 24,
+        "rating": 1617.64,
+        "rd": 87.21,
+        "partidos_jugados": 27,
+        "pj_reales": 25,
         "form_score": 64.2,
         "form_local": 70.0,
         "form_visitante": 31.1,
@@ -322,7 +322,7 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": 1.4,
+        "overperformance": -1.1,
         "vol": 0.06
       },
       "equipo_visitante": {
@@ -360,16 +360,16 @@
         "field_tilt": {
           "overall": 50.0
         },
-        "overperformance": -2.2,
+        "overperformance": -1.9,
         "vol": 0.06
       },
       "prediccion": {
-        "prob_local": 67.6,
-        "prob_empate": 20.7,
-        "prob_visitante": 11.7
+        "prob_local": 69.6,
+        "prob_empate": 20.3,
+        "prob_visitante": 10.1
       },
-      "diff_elo": 106.3,
-      "confianza": 53.2
+      "diff_elo": 124.5,
+      "confianza": 62.3
     },
     {
       "fixture_id": "401875057",
@@ -1894,7 +1894,7 @@
         "nombre": "Jordan",
         "pais": "",
         "rating": 1492.04,
-        "rd": 130.35863947009375,
+        "rd": 131.18889140738463,
         "partidos_jugados": 27,
         "pj_reales": 6,
         "form_score": 72.8,
@@ -2763,98 +2763,6 @@
       "confianza": 80.7
     },
     {
-      "fixture_id": "401889409",
-      "fecha": "2027-01-02T10:00:00-05:00",
-      "fecha_display": "2027-01-02",
-      "hora": "10:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "10167",
-        "nombre": "Hornchurh",
-        "pais": "",
-        "rating": 1395.65,
-        "rd": 84.53,
-        "partidos_jugados": 27,
-        "pj_reales": 27,
-        "form_score": 12.3,
-        "form_local": 38.0,
-        "form_visitante": 2.0,
-        "momentum": "stable",
-        "momentum_diff": -4.3,
-        "streak": {
-          "tipo": "L",
-          "cantidad": 2
-        },
-        "ultimos5": {
-          "texto": "4D 1E",
-          "resultados": [
-            "D",
-            "D",
-            "E",
-            "D",
-            "D"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.2,
-          "goles_contra": 1.67,
-          "diferencia": -0.47
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": -1.9,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "323",
-        "nombre": "Hartlepool",
-        "pais": "",
-        "rating": 1486.56,
-        "rd": 87.42,
-        "partidos_jugados": 26,
-        "pj_reales": 26,
-        "form_score": 83.9,
-        "form_local": 67.2,
-        "form_visitante": 78.9,
-        "momentum": "stable",
-        "momentum_diff": 3.1,
-        "streak": {
-          "tipo": "W",
-          "cantidad": 2
-        },
-        "ultimos5": {
-          "texto": "3V 2E",
-          "resultados": [
-            "V",
-            "V",
-            "E",
-            "E",
-            "V"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.73,
-          "goles_contra": 1.4,
-          "diferencia": 0.33
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 8.3,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 37.8,
-        "prob_empate": 21.0,
-        "prob_visitante": 41.1
-      },
-      "diff_elo": -90.9,
-      "confianza": 45.5
-    },
-    {
       "fixture_id": "401889112",
       "fecha": "2027-01-02T10:00:00-05:00",
       "fecha_display": "2027-01-02",
@@ -3221,98 +3129,6 @@
       },
       "diff_elo": -21.6,
       "confianza": 10.8
-    },
-    {
-      "fixture_id": "401889108",
-      "fecha": "2027-01-02T10:00:00-05:00",
-      "fecha_display": "2027-01-02",
-      "hora": "10:00",
-      "liga": "all",
-      "liga_pais": "",
-      "liga_slug": "all",
-      "equipo_local": {
-        "id": "282",
-        "nombre": "Forest Green",
-        "pais": "",
-        "rating": 1530.53,
-        "rd": 81.12,
-        "partidos_jugados": 29,
-        "pj_reales": 29,
-        "form_score": 83.2,
-        "form_local": 75.9,
-        "form_visitante": 70.2,
-        "momentum": "stable",
-        "momentum_diff": 0.9,
-        "streak": {
-          "tipo": "W",
-          "cantidad": 2
-        },
-        "ultimos5": {
-          "texto": "2V 3E",
-          "resultados": [
-            "V",
-            "V",
-            "E",
-            "E",
-            "E"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 2.07,
-          "goles_contra": 1.0,
-          "diferencia": 1.07
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 7.7,
-        "vol": 0.06
-      },
-      "equipo_visitante": {
-        "id": "642",
-        "nombre": "Barrow",
-        "pais": "",
-        "rating": 1690.6,
-        "rd": 88.28,
-        "partidos_jugados": 29,
-        "pj_reales": 29,
-        "form_score": 54.3,
-        "form_local": 55.7,
-        "form_visitante": 67.8,
-        "momentum": "stable",
-        "momentum_diff": -1.2,
-        "streak": {
-          "tipo": "D",
-          "cantidad": 4
-        },
-        "ultimos5": {
-          "texto": "1V 4E",
-          "resultados": [
-            "E",
-            "E",
-            "E",
-            "E",
-            "V"
-          ]
-        },
-        "goal_trend": {
-          "goles_favor": 1.47,
-          "goles_contra": 0.73,
-          "diferencia": 0.74
-        },
-        "field_tilt": {
-          "overall": 50.0
-        },
-        "overperformance": 3.3,
-        "vol": 0.06
-      },
-      "prediccion": {
-        "prob_local": 35.9,
-        "prob_empate": 19.4,
-        "prob_visitante": 44.7
-      },
-      "diff_elo": -160.1,
-      "confianza": 80.0
     },
     {
       "fixture_id": "401889107",
@@ -4141,6 +3957,190 @@
       },
       "diff_elo": -196.3,
       "confianza": 98.2
+    },
+    {
+      "fixture_id": "401889409",
+      "fecha": "2027-01-02T10:00:00-05:00",
+      "fecha_display": "2027-01-02",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "10167",
+        "nombre": "Hornchurh",
+        "pais": "",
+        "rating": 1395.65,
+        "rd": 84.53,
+        "partidos_jugados": 27,
+        "pj_reales": 27,
+        "form_score": 12.3,
+        "form_local": 38.0,
+        "form_visitante": 2.0,
+        "momentum": "stable",
+        "momentum_diff": -4.3,
+        "streak": {
+          "tipo": "L",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "4D 1E",
+          "resultados": [
+            "D",
+            "D",
+            "E",
+            "D",
+            "D"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.2,
+          "goles_contra": 1.67,
+          "diferencia": -0.47
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": -1.9,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "323",
+        "nombre": "Hartlepool",
+        "pais": "",
+        "rating": 1486.56,
+        "rd": 87.42,
+        "partidos_jugados": 26,
+        "pj_reales": 26,
+        "form_score": 83.9,
+        "form_local": 67.2,
+        "form_visitante": 78.9,
+        "momentum": "stable",
+        "momentum_diff": 3.1,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "3V 2E",
+          "resultados": [
+            "V",
+            "V",
+            "E",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.73,
+          "goles_contra": 1.4,
+          "diferencia": 0.33
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 8.3,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 37.8,
+        "prob_empate": 21.0,
+        "prob_visitante": 41.1
+      },
+      "diff_elo": -90.9,
+      "confianza": 45.5
+    },
+    {
+      "fixture_id": "401889108",
+      "fecha": "2027-01-02T10:00:00-05:00",
+      "fecha_display": "2027-01-02",
+      "hora": "10:00",
+      "liga": "all",
+      "liga_pais": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "282",
+        "nombre": "Forest Green",
+        "pais": "",
+        "rating": 1530.53,
+        "rd": 81.12,
+        "partidos_jugados": 29,
+        "pj_reales": 29,
+        "form_score": 83.2,
+        "form_local": 75.9,
+        "form_visitante": 70.2,
+        "momentum": "stable",
+        "momentum_diff": 0.9,
+        "streak": {
+          "tipo": "W",
+          "cantidad": 2
+        },
+        "ultimos5": {
+          "texto": "2V 3E",
+          "resultados": [
+            "V",
+            "V",
+            "E",
+            "E",
+            "E"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 2.07,
+          "goles_contra": 1.0,
+          "diferencia": 1.07
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 7.7,
+        "vol": 0.06
+      },
+      "equipo_visitante": {
+        "id": "642",
+        "nombre": "Barrow",
+        "pais": "",
+        "rating": 1690.6,
+        "rd": 88.28,
+        "partidos_jugados": 29,
+        "pj_reales": 29,
+        "form_score": 54.3,
+        "form_local": 55.7,
+        "form_visitante": 67.8,
+        "momentum": "stable",
+        "momentum_diff": -1.2,
+        "streak": {
+          "tipo": "D",
+          "cantidad": 4
+        },
+        "ultimos5": {
+          "texto": "1V 4E",
+          "resultados": [
+            "E",
+            "E",
+            "E",
+            "E",
+            "V"
+          ]
+        },
+        "goal_trend": {
+          "goles_favor": 1.47,
+          "goles_contra": 0.73,
+          "diferencia": 0.74
+        },
+        "field_tilt": {
+          "overall": 50.0
+        },
+        "overperformance": 3.3,
+        "vol": 0.06
+      },
+      "prediccion": {
+        "prob_local": 35.9,
+        "prob_empate": 19.4,
+        "prob_visitante": 44.7
+      },
+      "diff_elo": -160.1,
+      "confianza": 80.0
     },
     {
       "fixture_id": "401882753",
