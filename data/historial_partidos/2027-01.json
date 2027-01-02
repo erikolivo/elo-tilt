@@ -1154,6 +1154,72 @@
         "overperformance_h": 2.3,
         "overperformance_a": 4.5
       }
+    },
+    {
+      "fixture_id": "401879182",
+      "fecha": "2027-01-01",
+      "fecha_hora_espn": "2027-01-01T20:00Z",
+      "liga_pais": "",
+      "liga_nombre": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "357",
+        "name": "Leeds"
+      },
+      "equipo_visitante": {
+        "id": "368",
+        "name": "Everton"
+      },
+      "goles_local": 3,
+      "goles_visitante": 1,
+      "estadisticas": null,
+      "neutral": false,
+      "prediccion_previa": {
+        "fecha": "2027-01-01T15:00:00-05:00",
+        "prob_local": 70.3,
+        "prob_empate": 20.7,
+        "prob_visitante": 9.0,
+        "diff_elo": 105.5,
+        "pj_h": 28,
+        "pj_a": 25,
+        "rating_local": 1709.75,
+        "rating_visitante": 1604.26,
+        "overperformance_h": 0.4,
+        "overperformance_a": -4.5
+      }
+    },
+    {
+      "fixture_id": "401879663",
+      "fecha": "2027-01-01",
+      "fecha_hora_espn": "2027-01-01T17:30Z",
+      "liga_pais": "",
+      "liga_nombre": "",
+      "liga_slug": "all",
+      "equipo_local": {
+        "id": "379",
+        "name": "Burnley"
+      },
+      "equipo_visitante": {
+        "id": "398",
+        "name": "Sheffield Utd"
+      },
+      "goles_local": 4,
+      "goles_visitante": 2,
+      "estadisticas": null,
+      "neutral": false,
+      "prediccion_previa": {
+        "fecha": "2027-01-01T12:30:00-05:00",
+        "prob_local": 35.9,
+        "prob_empate": 19.6,
+        "prob_visitante": 44.5,
+        "diff_elo": -154.5,
+        "pj_h": 32,
+        "pj_a": 27,
+        "rating_local": 1416.61,
+        "rating_visitante": 1571.15,
+        "overperformance_h": 0.2,
+        "overperformance_a": 3.0
+      }
     }
   ]
 }
